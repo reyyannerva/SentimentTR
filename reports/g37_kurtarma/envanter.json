@@ -1,0 +1,813 @@
+{
+  "kaynak_defter": "06_sentimenttr_advanced_research_colab.ipynb",
+  "kaynak_sha256": "50dc48e7e758b217c7727b929ffebc4a251a2ac757daf12018f0ac048ec08054",
+  "hucre_sayisi": 76,
+  "tablolar": [
+    {
+      "hucre": 5,
+      "bolum": "4. Araştırma hipotezleri",
+      "dosya": "h05_t1.csv",
+      "satir": 11,
+      "sutun": [
+        "Unnamed: 0",
+        "kod",
+        "eksen",
+        "hipotez",
+        "dayanak"
+      ]
+    },
+    {
+      "hucre": 17,
+      "bolum": "11. GPU hız ölçümü ve bütçe tahmini",
+      "dosya": "h17_t1.csv",
+      "satir": 7,
+      "sutun": [
+        "Unnamed: 0",
+        "profil",
+        "açıklama",
+        "pilot",
+        "tam_eğitim",
+        "tohum",
+        "tahmini_dk",
+        "disk_gb"
+      ]
+    },
+    {
+      "hucre": 19,
+      "bolum": "12. Veri setine genel bakış ve sınıf dağılımı",
+      "dosya": "h19_t1.csv",
+      "satir": 3,
+      "sutun": [
+        "Unnamed: 0",
+        "fit",
+        "dev",
+        "val"
+      ]
+    },
+    {
+      "hucre": 19,
+      "bolum": "12. Veri setine genel bakış ve sınıf dağılımı",
+      "dosya": "h19_t2.csv",
+      "satir": 5,
+      "sutun": [
+        "Unnamed: 0",
+        "fit",
+        "dev",
+        "val"
+      ]
+    },
+    {
+      "hucre": 21,
+      "bolum": "13. Metin uzunluğu ve token analizi",
+      "dosya": "h21_t1.csv",
+      "satir": 3,
+      "sutun": [
+        "Unnamed: 0",
+        "sinif",
+        "kayit",
+        "kelime_medyan",
+        "kelime_p90",
+        "karakter_medyan",
+        "karakter_ortalama",
+        "token_medyan",
+        "token_p95",
+        "token_p99",
+        "token_max",
+        "kesilme_72",
+        "kesilme_128"
+      ]
+    },
+    {
+      "hucre": 23,
+      "bolum": "14. Tekrar eden ve çelişkili metinler",
+      "dosya": "h23_t1.csv",
+      "satir": 10,
+      "sutun": [
+        "Unnamed: 0",
+        "group",
+        "n",
+        "entropy_bits",
+        "star_conflict",
+        "sentiment_conflict",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "c0",
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "hucre": 25,
+      "bolum": "15. Nötr sınıfın dilsel örüntüleri",
+      "dosya": "h25_t1.csv",
+      "satir": 15,
+      "sutun": [
+        "Unnamed: 0",
+        "oruntu",
+        "kayit",
+        "pay",
+        "Olumsuz_pay",
+        "Olumsuz_ga95",
+        "Nötr_pay",
+        "Nötr_ga95",
+        "Olumlu_pay",
+        "Olumlu_ga95",
+        "notr_lift"
+      ]
+    },
+    {
+      "hucre": 27,
+      "bolum": "16. Etiket gürültüsü analizi (sınıf-dışı OOF ve güvenli öğrenme)",
+      "dosya": "h27_t1.csv",
+      "satir": 3,
+      "sutun": [
+        "Unnamed: 0",
+        "Olumsuz",
+        "Nötr",
+        "Olumlu"
+      ]
+    },
+    {
+      "hucre": 31,
+      "bolum": "18. Ön işleme görünümleri ve ablasyon tasarımı",
+      "dosya": "h31_t1.csv",
+      "satir": 4,
+      "sutun": [
+        "Unnamed: 0",
+        "changed_share",
+        "mean_chars",
+        "empty_records"
+      ]
+    },
+    {
+      "hucre": 33,
+      "bolum": "19. Dengeleme stratejileri (yalnızca eğitim)",
+      "dosya": "h33_t1.csv",
+      "satir": 6,
+      "sutun": [
+        "Unnamed: 0",
+        "aday",
+        "Olumsuz",
+        "Nötr",
+        "Olumlu",
+        "hibrit_Nötr_tekrar_ort",
+        "hibrit_Olumlu_görülen_pay",
+        "altörnekleme_epok_boyu"
+      ]
+    },
+    {
+      "hucre": 33,
+      "bolum": "19. Dengeleme stratejileri (yalnızca eğitim)",
+      "dosya": "h33_t2.csv",
+      "satir": 6,
+      "sutun": [
+        "Unnamed: 0",
+        "yöntem",
+        "hedef",
+        "etkin",
+        "epok_kaydı",
+        "benzersiz_pay",
+        "Nötr_maks_tekrar",
+        "parti_başı_min"
+      ]
+    },
+    {
+      "hucre": 35,
+      "bolum": "20. Kayıp fonksiyonları: formüller, kaynaklar ve gradyan denetimi",
+      "dosya": "h35_t1.csv",
+      "satir": 9,
+      "sutun": [
+        "Unnamed: 0",
+        "kayıp",
+        "değer",
+        "göreli_gradyan_hatası"
+      ]
+    },
+    {
+      "hucre": 37,
+      "bolum": "21. Kodlayıcı seçenekleri",
+      "dosya": "h37_t1.csv",
+      "satir": 6,
+      "sutun": [
+        "Unnamed: 0",
+        "aday",
+        "hf",
+        "param_m",
+        "sözlük",
+        "lisans",
+        "ön_eğitim",
+        "not"
+      ]
+    },
+    {
+      "hucre": 37,
+      "bolum": "21. Kodlayıcı seçenekleri",
+      "dosya": "h37_t2.csv",
+      "satir": 5,
+      "sutun": [
+        "Unnamed: 0",
+        "deney",
+        "model",
+        "lr",
+        "havuzlama",
+        "öncelik",
+        "açıklama"
+      ]
+    },
+    {
+      "hucre": 39,
+      "bolum": "22. İnce ayar stratejileri",
+      "dosya": "h39_t1.csv",
+      "satir": 8,
+      "sutun": [
+        "Unnamed: 0",
+        "deney",
+        "öncelik",
+        "açıklama",
+        "fark (A00'a göre)"
+      ]
+    },
+    {
+      "hucre": 47,
+      "bolum": "26. Gürültüye dayanıklı eğitim ve veri haritası",
+      "dosya": "h47_t1.csv",
+      "satir": 5,
+      "sutun": [
+        "Unnamed: 0",
+        "deney",
+        "mod",
+        "açıklama"
+      ]
+    },
+    {
+      "hucre": 49,
+      "bolum": "27. Deney kayıt defteri, öncelik tablosu ve reddedilen yaklaşımlar",
+      "dosya": "h49_t1.csv",
+      "satir": 54,
+      "sutun": [
+        "Unnamed: 0",
+        "deney",
+        "aile",
+        "öncelik",
+        "hipotez",
+        "açıklama",
+        "fark"
+      ]
+    },
+    {
+      "hucre": 49,
+      "bolum": "27. Deney kayıt defteri, öncelik tablosu ve reddedilen yaklaşımlar",
+      "dosya": "h49_t2.csv",
+      "satir": 9,
+      "sutun": [
+        "Unnamed: 0",
+        "id",
+        "what",
+        "result",
+        "g37"
+      ]
+    },
+    {
+      "hucre": 49,
+      "bolum": "27. Deney kayıt defteri, öncelik tablosu ve reddedilen yaklaşımlar",
+      "dosya": "h49_t3.csv",
+      "satir": 9,
+      "sutun": [
+        "Unnamed: 0",
+        "id",
+        "what",
+        "reason"
+      ]
+    },
+    {
+      "hucre": 51,
+      "bolum": "28. Eğitimin çalıştırılması (canlı ilerleme)",
+      "dosya": "h51_t1.csv",
+      "satir": 1,
+      "sutun": [
+        "deney",
+        "aşama",
+        "model",
+        "kayıp",
+        "örnekleme",
+        "tohum",
+        "epok",
+        "adım",
+        "eğitim_kaybı",
+        "dev_kaybı",
+        "dev_macro_f1",
+        "F1_Olumsuz",
+        "F1_Nötr",
+        "F1_Olumlu",
+        "lr",
+        "geçen",
+        "kalan",
+        "gpu_gb",
+        "en_iyi"
+      ]
+    },
+    {
+      "hucre": 53,
+      "bolum": "29. Merkezi sonuç tablosu",
+      "dosya": "h53_t1.csv",
+      "satir": 11,
+      "sutun": [
+        "Unnamed: 0",
+        "deney",
+        "açıklama",
+        "dev_macro_f1",
+        "val_macro_f1",
+        "val_f1_Olumsuz",
+        "val_f1_Nötr",
+        "val_f1_Olumlu",
+        "val_balanced_accuracy",
+        "val_accuracy",
+        "val_ece_ts",
+        "genelleme_açığı",
+        "Δdev_macro_f1",
+        "Δval_macro_f1",
+        "Δval_f1_Nötr",
+        "eğitim_dk",
+        "gpu_gb"
+      ]
+    },
+    {
+      "hucre": 55,
+      "bolum": "30. Öğrenme eğrileri ve aşırı öğrenme analizi",
+      "dosya": "h55_t1.csv",
+      "satir": 11,
+      "sutun": [
+        "Unnamed: 0",
+        "deney",
+        "genelleme_açığı",
+        "en_iyi_epok",
+        "adım",
+        "son_adımda_en_iyi",
+        "erken_durdu"
+      ]
+    },
+    {
+      "hucre": 55,
+      "bolum": "30. Öğrenme eğrileri ve aşırı öğrenme analizi",
+      "dosya": "h55_t2.csv",
+      "satir": 3,
+      "sutun": [
+        "region | label_id",
+        "belirsiz",
+        "diğer",
+        "kolay",
+        "zor"
+      ]
+    },
+    {
+      "hucre": 61,
+      "bolum": "33. Karar kuralları (yalnızca dev'de uydurulur)",
+      "dosya": "h61_t1.csv",
+      "satir": 6,
+      "sutun": [
+        "Unnamed: 0",
+        "deney",
+        "kural",
+        "val_macro_f1",
+        "dev_skoru"
+      ]
+    },
+    {
+      "hucre": 63,
+      "bolum": "34. Topluluklar",
+      "dosya": "h63_t1.csv",
+      "satir": 4,
+      "sutun": [
+        "Unnamed: 0",
+        "yöntem",
+        "üyeler",
+        "val_macro_f1"
+      ]
+    },
+    {
+      "hucre": 67,
+      "bolum": "36. Tohum kararlılığı ve istatistiksel testler",
+      "dosya": "h67_t1.csv",
+      "satir": 21,
+      "sutun": [
+        "Unnamed: 0",
+        "aday",
+        "referans",
+        "diff",
+        "ci95",
+        "p_tek_yönlü",
+        "Nötr_farkı",
+        "mcnemar_p (doğruluk)",
+        "p_holm"
+      ]
+    },
+    {
+      "hucre": 67,
+      "bolum": "36. Tohum kararlılığı ve istatistiksel testler",
+      "dosya": "h67_t2.csv",
+      "satir": 2,
+      "sutun": [
+        "Unnamed: 0",
+        "n",
+        "mean",
+        "std",
+        "min",
+        "max"
+      ]
+    },
+    {
+      "hucre": 69,
+      "bolum": "37. Beş yıldız ve sıralı metrikler",
+      "dosya": "h69_t1.csv",
+      "satir": 2,
+      "sutun": [
+        "Unnamed: 0",
+        "deney",
+        "başlık",
+        "acc",
+        "macro_f1",
+        "MAE",
+        "QWK",
+        "QWK_GA",
+        "5→3 Macro-F1"
+      ]
+    },
+    {
+      "hucre": 75,
+      "bolum": "40. Kontrol noktası ve devam (resume) talimatları",
+      "dosya": "h75_t1.csv",
+      "satir": 11,
+      "sutun": [
+        "Unnamed: 0",
+        "koşu",
+        "durum",
+        "kontrol_noktası_adımı"
+      ]
+    }
+  ],
+  "grafikler": [
+    {
+      "hucre": 19,
+      "bolum": "12. Veri setine genel bakış ve sınıf dağılımı",
+      "dosya": "h19_g1.png"
+    },
+    {
+      "hucre": 19,
+      "bolum": "12. Veri setine genel bakış ve sınıf dağılımı",
+      "dosya": "h19_g2.png"
+    },
+    {
+      "hucre": 21,
+      "bolum": "13. Metin uzunluğu ve token analizi",
+      "dosya": "h21_g1.png"
+    },
+    {
+      "hucre": 23,
+      "bolum": "14. Tekrar eden ve çelişkili metinler",
+      "dosya": "h23_g1.png"
+    },
+    {
+      "hucre": 25,
+      "bolum": "15. Nötr sınıfın dilsel örüntüleri",
+      "dosya": "h25_g1.png"
+    },
+    {
+      "hucre": 33,
+      "bolum": "19. Dengeleme stratejileri (yalnızca eğitim)",
+      "dosya": "h33_g1.png"
+    },
+    {
+      "hucre": 35,
+      "bolum": "20. Kayıp fonksiyonları: formüller, kaynaklar ve gradyan denetimi",
+      "dosya": "h35_g1.png"
+    },
+    {
+      "hucre": 53,
+      "bolum": "29. Merkezi sonuç tablosu",
+      "dosya": "h53_g1.png"
+    },
+    {
+      "hucre": 53,
+      "bolum": "29. Merkezi sonuç tablosu",
+      "dosya": "h53_g2.png"
+    },
+    {
+      "hucre": 55,
+      "bolum": "30. Öğrenme eğrileri ve aşırı öğrenme analizi",
+      "dosya": "h55_g1.png"
+    },
+    {
+      "hucre": 55,
+      "bolum": "30. Öğrenme eğrileri ve aşırı öğrenme analizi",
+      "dosya": "h55_g2.png"
+    },
+    {
+      "hucre": 55,
+      "bolum": "30. Öğrenme eğrileri ve aşırı öğrenme analizi",
+      "dosya": "h55_g3.png"
+    },
+    {
+      "hucre": 55,
+      "bolum": "30. Öğrenme eğrileri ve aşırı öğrenme analizi",
+      "dosya": "h55_g4.png"
+    },
+    {
+      "hucre": 55,
+      "bolum": "30. Öğrenme eğrileri ve aşırı öğrenme analizi",
+      "dosya": "h55_g5.png"
+    },
+    {
+      "hucre": 55,
+      "bolum": "30. Öğrenme eğrileri ve aşırı öğrenme analizi",
+      "dosya": "h55_g6.png"
+    },
+    {
+      "hucre": 55,
+      "bolum": "30. Öğrenme eğrileri ve aşırı öğrenme analizi",
+      "dosya": "h55_g7.png"
+    },
+    {
+      "hucre": 57,
+      "bolum": "31. Sınıf bazlı hata analizi",
+      "dosya": "h57_g1.png"
+    },
+    {
+      "hucre": 57,
+      "bolum": "31. Sınıf bazlı hata analizi",
+      "dosya": "h57_g2.png"
+    },
+    {
+      "hucre": 59,
+      "bolum": "32. Kalibrasyon ve seçici tahmin",
+      "dosya": "h59_g1.png"
+    },
+    {
+      "hucre": 59,
+      "bolum": "32. Kalibrasyon ve seçici tahmin",
+      "dosya": "h59_g2.png"
+    },
+    {
+      "hucre": 59,
+      "bolum": "32. Kalibrasyon ve seçici tahmin",
+      "dosya": "h59_g3.png"
+    },
+    {
+      "hucre": 65,
+      "bolum": "35. Ablasyon ve kontrollü birleşimler",
+      "dosya": "h65_g1.png"
+    },
+    {
+      "hucre": 67,
+      "bolum": "36. Tohum kararlılığı ve istatistiksel testler",
+      "dosya": "h67_g1.png"
+    },
+    {
+      "hucre": 67,
+      "bolum": "36. Tohum kararlılığı ve istatistiksel testler",
+      "dosya": "h67_g2.png"
+    },
+    {
+      "hucre": 71,
+      "bolum": "38. Temsil analizi (gömme uzayı)",
+      "dosya": "h71_g1.png"
+    },
+    {
+      "hucre": 71,
+      "bolum": "38. Temsil analizi (gömme uzayı)",
+      "dosya": "h71_g2.png"
+    },
+    {
+      "hucre": 73,
+      "bolum": "39. Çok hedefli model seçimi, sonuç yorumu ve dışa aktarma",
+      "dosya": "h73_g1.png"
+    }
+  ],
+  "hatalar": [],
+  "bolumler": [
+    {
+      "hucre": 5,
+      "bolum": "4. Araştırma hipotezleri",
+      "cikti_sayisi": 1,
+      "execution_count": 36
+    },
+    {
+      "hucre": 9,
+      "bolum": "7. Colab ortamı ve GPU denetimi",
+      "cikti_sayisi": 1,
+      "execution_count": 37
+    },
+    {
+      "hucre": 11,
+      "bolum": "8. Merkezi yapılandırma ve çalışma profilleri",
+      "cikti_sayisi": 1,
+      "execution_count": 38
+    },
+    {
+      "hucre": 13,
+      "bolum": "9. Eğitim paketinin yüklenmesi ve SHA-256 doğrulaması",
+      "cikti_sayisi": 1,
+      "execution_count": 39
+    },
+    {
+      "hucre": 15,
+      "bolum": "10. Google Drive kalıcılığı (isteğe bağlı, kullanıcı onayıyla)",
+      "cikti_sayisi": 1,
+      "execution_count": 40
+    },
+    {
+      "hucre": 17,
+      "bolum": "11. GPU hız ölçümü ve bütçe tahmini",
+      "cikti_sayisi": 5,
+      "execution_count": 41
+    },
+    {
+      "hucre": 19,
+      "bolum": "12. Veri setine genel bakış ve sınıf dağılımı",
+      "cikti_sayisi": 6,
+      "execution_count": 42
+    },
+    {
+      "hucre": 21,
+      "bolum": "13. Metin uzunluğu ve token analizi",
+      "cikti_sayisi": 3,
+      "execution_count": 43
+    },
+    {
+      "hucre": 23,
+      "bolum": "14. Tekrar eden ve çelişkili metinler",
+      "cikti_sayisi": 3,
+      "execution_count": 44
+    },
+    {
+      "hucre": 25,
+      "bolum": "15. Nötr sınıfın dilsel örüntüleri",
+      "cikti_sayisi": 2,
+      "execution_count": 45
+    },
+    {
+      "hucre": 27,
+      "bolum": "16. Etiket gürültüsü analizi (sınıf-dışı OOF ve güvenli öğrenme)",
+      "cikti_sayisi": 3,
+      "execution_count": 46
+    },
+    {
+      "hucre": 29,
+      "bolum": "17. Yıldız–metin uyumsuzluğu ve indirgenemez hata tabanı",
+      "cikti_sayisi": 1,
+      "execution_count": 47
+    },
+    {
+      "hucre": 31,
+      "bolum": "18. Ön işleme görünümleri ve ablasyon tasarımı",
+      "cikti_sayisi": 2,
+      "execution_count": 48
+    },
+    {
+      "hucre": 33,
+      "bolum": "19. Dengeleme stratejileri (yalnızca eğitim)",
+      "cikti_sayisi": 3,
+      "execution_count": 49
+    },
+    {
+      "hucre": 35,
+      "bolum": "20. Kayıp fonksiyonları: formüller, kaynaklar ve gradyan denetimi",
+      "cikti_sayisi": 3,
+      "execution_count": 50
+    },
+    {
+      "hucre": 37,
+      "bolum": "21. Kodlayıcı seçenekleri",
+      "cikti_sayisi": 2,
+      "execution_count": 51
+    },
+    {
+      "hucre": 39,
+      "bolum": "22. İnce ayar stratejileri",
+      "cikti_sayisi": 1,
+      "execution_count": 52
+    },
+    {
+      "hucre": 41,
+      "bolum": "23. Hiyerarşik sınıflandırma",
+      "cikti_sayisi": 1,
+      "execution_count": 53
+    },
+    {
+      "hucre": 43,
+      "bolum": "24. Sıralı ve çok görevli öğrenme",
+      "cikti_sayisi": 1,
+      "execution_count": 54
+    },
+    {
+      "hucre": 45,
+      "bolum": "25. Denetimli karşıtsal öğrenme (SupCon)",
+      "cikti_sayisi": 1,
+      "execution_count": 55
+    },
+    {
+      "hucre": 47,
+      "bolum": "26. Gürültüye dayanıklı eğitim ve veri haritası",
+      "cikti_sayisi": 1,
+      "execution_count": 56
+    },
+    {
+      "hucre": 49,
+      "bolum": "27. Deney kayıt defteri, öncelik tablosu ve reddedilen yaklaşımlar",
+      "cikti_sayisi": 6,
+      "execution_count": 57
+    },
+    {
+      "hucre": 51,
+      "bolum": "28. Eğitimin çalıştırılması (canlı ilerleme)",
+      "cikti_sayisi": 237,
+      "execution_count": 58
+    },
+    {
+      "hucre": 53,
+      "bolum": "29. Merkezi sonuç tablosu",
+      "cikti_sayisi": 4,
+      "execution_count": 59
+    },
+    {
+      "hucre": 55,
+      "bolum": "30. Öğrenme eğrileri ve aşırı öğrenme analizi",
+      "cikti_sayisi": 9,
+      "execution_count": 60
+    },
+    {
+      "hucre": 57,
+      "bolum": "31. Sınıf bazlı hata analizi",
+      "cikti_sayisi": 4,
+      "execution_count": 61
+    },
+    {
+      "hucre": 59,
+      "bolum": "32. Kalibrasyon ve seçici tahmin",
+      "cikti_sayisi": 4,
+      "execution_count": 62
+    },
+    {
+      "hucre": 61,
+      "bolum": "33. Karar kuralları (yalnızca dev'de uydurulur)",
+      "cikti_sayisi": 1,
+      "execution_count": 63
+    },
+    {
+      "hucre": 63,
+      "bolum": "34. Topluluklar",
+      "cikti_sayisi": 2,
+      "execution_count": 64
+    },
+    {
+      "hucre": 65,
+      "bolum": "35. Ablasyon ve kontrollü birleşimler",
+      "cikti_sayisi": 2,
+      "execution_count": 65
+    },
+    {
+      "hucre": 67,
+      "bolum": "36. Tohum kararlılığı ve istatistiksel testler",
+      "cikti_sayisi": 4,
+      "execution_count": 66
+    },
+    {
+      "hucre": 69,
+      "bolum": "37. Beş yıldız ve sıralı metrikler",
+      "cikti_sayisi": 1,
+      "execution_count": 67
+    },
+    {
+      "hucre": 71,
+      "bolum": "38. Temsil analizi (gömme uzayı)",
+      "cikti_sayisi": 4,
+      "execution_count": 68
+    },
+    {
+      "hucre": 73,
+      "bolum": "39. Çok hedefli model seçimi, sonuç yorumu ve dışa aktarma",
+      "cikti_sayisi": 5,
+      "execution_count": 69
+    },
+    {
+      "hucre": 75,
+      "bolum": "40. Kontrol noktası ve devam (resume) talimatları",
+      "cikti_sayisi": 2,
+      "execution_count": 70
+    }
+  ],
+  "kosu_ozeti": {
+    "satir": 69,
+    "pilot": 54,
+    "tam": 11,
+    "tohum": 4
+  },
+  "kurtarilamayanlar": [
+    "Model ağırlıkları / LoRA bağdaştırıcıları (defter çıktısında yok)",
+    "Ham logit ve tahmin dosyaları (dev/val .npy/.parquet) — yalnızca özet metrikler var",
+    "Kontrol noktaları, optimizer/scheduler durumları",
+    "Sonuç ZIP'indeki JSON/CSV dosyalarının, defterde görüntülenmeyen kısımları"
+  ]
+}

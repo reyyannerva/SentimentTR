@@ -1,0 +1,764 @@
+{
+  "stage": "G20–G22 geliştirme analizi (yalnızca dev + validation)",
+  "evaluation_split": "validation (15.949; G09'dan beri tekrar kullanılan geliştirme kümesi)",
+  "test_partition_accessed": false,
+  "generated": "2026-12-13T08:05:52",
+  "recipe_seeds": {
+    "runs": {
+      "T02 (tohum 42, GPU fp16)": {
+        "accuracy": 0.9216,
+        "macro_f1": 0.6922,
+        "balanced_accuracy": 0.7065,
+        "weighted_f1": 0.925,
+        "log_loss": 0.2369,
+        "f1_Olumsuz": 0.7194,
+        "f1_Nötr": 0.3905,
+        "f1_Olumlu": 0.9667,
+        "precision_Olumsuz": 0.7162,
+        "precision_Nötr": 0.3532,
+        "precision_Olumlu": 0.9733,
+        "recall_Olumsuz": 0.7227,
+        "recall_Nötr": 0.4367,
+        "recall_Olumlu": 0.9602,
+        "min_class_f1": 0.3905
+      },
+      "G21-R43 (tohum 43, CPU)": {
+        "accuracy": 0.9177,
+        "macro_f1": 0.6918,
+        "balanced_accuracy": 0.7189,
+        "weighted_f1": 0.9229,
+        "log_loss": 0.2325,
+        "f1_Olumsuz": 0.7281,
+        "f1_Nötr": 0.3831,
+        "f1_Olumlu": 0.9642,
+        "precision_Olumsuz": 0.7007,
+        "precision_Nötr": 0.3359,
+        "precision_Olumlu": 0.9754,
+        "recall_Olumsuz": 0.7576,
+        "recall_Nötr": 0.4457,
+        "recall_Olumlu": 0.9532,
+        "min_class_f1": 0.3831
+      },
+      "G21-R44 (tohum 44, CPU)": {
+        "accuracy": 0.91,
+        "macro_f1": 0.6838,
+        "balanced_accuracy": 0.713,
+        "weighted_f1": 0.9188,
+        "log_loss": 0.2359,
+        "f1_Olumsuz": 0.707,
+        "f1_Nötr": 0.3835,
+        "f1_Olumlu": 0.9609,
+        "precision_Olumsuz": 0.7313,
+        "precision_Nötr": 0.3076,
+        "precision_Olumlu": 0.9765,
+        "recall_Olumsuz": 0.6843,
+        "recall_Nötr": 0.509,
+        "recall_Olumlu": 0.9458,
+        "min_class_f1": 0.3835
+      }
+    },
+    "n_seeds": 3,
+    "mean": {
+      "accuracy": 0.9164,
+      "macro_f1": 0.6893,
+      "balanced_accuracy": 0.7128,
+      "weighted_f1": 0.9222,
+      "log_loss": 0.2351,
+      "f1_Olumsuz": 0.7182,
+      "f1_Nötr": 0.3857,
+      "f1_Olumlu": 0.9639,
+      "precision_Olumsuz": 0.7161,
+      "precision_Nötr": 0.3322,
+      "precision_Olumlu": 0.9751,
+      "recall_Olumsuz": 0.7215,
+      "recall_Nötr": 0.4638,
+      "recall_Olumlu": 0.9531,
+      "min_class_f1": 0.3857
+    },
+    "std": {
+      "accuracy": 0.0059,
+      "macro_f1": 0.0047,
+      "balanced_accuracy": 0.0062,
+      "weighted_f1": 0.0032,
+      "log_loss": 0.0023,
+      "f1_Olumsuz": 0.0106,
+      "f1_Nötr": 0.0042,
+      "f1_Olumlu": 0.0029,
+      "precision_Olumsuz": 0.0153,
+      "precision_Nötr": 0.023,
+      "precision_Olumlu": 0.0016,
+      "recall_Olumsuz": 0.0367,
+      "recall_Nötr": 0.0394,
+      "recall_Olumlu": 0.0072,
+      "min_class_f1": 0.0042
+    },
+    "min": {
+      "accuracy": 0.91,
+      "macro_f1": 0.6838,
+      "balanced_accuracy": 0.7065,
+      "weighted_f1": 0.9188,
+      "log_loss": 0.2325,
+      "f1_Olumsuz": 0.707,
+      "f1_Nötr": 0.3831,
+      "f1_Olumlu": 0.9609,
+      "precision_Olumsuz": 0.7007,
+      "precision_Nötr": 0.3076,
+      "precision_Olumlu": 0.9733,
+      "recall_Olumsuz": 0.6843,
+      "recall_Nötr": 0.4367,
+      "recall_Olumlu": 0.9458,
+      "min_class_f1": 0.3831
+    },
+    "max": {
+      "accuracy": 0.9216,
+      "macro_f1": 0.6922,
+      "balanced_accuracy": 0.7189,
+      "weighted_f1": 0.925,
+      "log_loss": 0.2369,
+      "f1_Olumsuz": 0.7281,
+      "f1_Nötr": 0.3905,
+      "f1_Olumlu": 0.9667,
+      "precision_Olumsuz": 0.7313,
+      "precision_Nötr": 0.3532,
+      "precision_Olumlu": 0.9765,
+      "recall_Olumsuz": 0.7576,
+      "recall_Nötr": 0.509,
+      "recall_Olumlu": 0.9602,
+      "min_class_f1": 0.3905
+    }
+  },
+  "recipe_learning_behaviour": {
+    "T02 (tohum 42, GPU fp16)": {
+      "best_epoch": 2.999,
+      "dev_loss_min_epoch": 1.999,
+      "dev_f1_notr_range": [
+        0.3276,
+        0.3856
+      ],
+      "final_train_monitor_macro_f1": 0.8412,
+      "final_dev_macro_f1": 0.6939
+    },
+    "G21-R43 (tohum 43, CPU)": {
+      "best_epoch": 1.999,
+      "dev_loss_min_epoch": 1.999,
+      "dev_f1_notr_range": [
+        0.3343,
+        0.397
+      ],
+      "final_train_monitor_macro_f1": 0.8512,
+      "final_dev_macro_f1": 0.6992
+    },
+    "G21-R44 (tohum 44, CPU)": {
+      "best_epoch": 1.999,
+      "dev_loss_min_epoch": 1.999,
+      "dev_f1_notr_range": [
+        0.3781,
+        0.4005
+      ],
+      "final_train_monitor_macro_f1": 0.8475,
+      "final_dev_macro_f1": 0.6966
+    }
+  },
+  "candidates": {
+    "G21-ENS (3 tohum olasılık ortalaması)": {
+      "validation": {
+        "accuracy": 0.9195,
+        "macro_f1": 0.6949,
+        "balanced_accuracy": 0.7149,
+        "weighted_f1": 0.9242,
+        "log_loss": 0.225,
+        "f1_Olumsuz": 0.724,
+        "f1_Nötr": 0.3954,
+        "f1_Olumlu": 0.9653,
+        "precision_Olumsuz": 0.722,
+        "precision_Nötr": 0.3452,
+        "precision_Olumlu": 0.9745,
+        "recall_Olumsuz": 0.726,
+        "recall_Nötr": 0.4625,
+        "recall_Olumlu": 0.9563,
+        "min_class_f1": 0.3954
+      },
+      "bootstrap_vs_T02_seed42": {
+        "macro_f1_diff_mean": 0.0026,
+        "macro_f1_diff_ci95": [
+          -0.0037,
+          0.0092
+        ],
+        "class_f1_diff_ci95": {
+          "Olumsuz": [
+            -0.0044,
+            0.014
+          ],
+          "Nötr": [
+            -0.0087,
+            0.0191
+          ],
+          "Olumlu": [
+            -0.0023,
+            -0.0005
+          ]
+        },
+        "share_candidate_better": 0.7745
+      },
+      "promotion": {
+        "macro_f1_threshold": 0.6993,
+        "macro_f1_ok": false,
+        "class_f1_drops": {
+          "Olumsuz": -0.0058,
+          "Nötr": -0.0097,
+          "Olumlu": -0.0014
+        },
+        "class_f1_ok": true,
+        "balanced_accuracy_ok": true,
+        "bootstrap_ci_excludes_zero": false,
+        "promote": false
+      }
+    },
+    "G21-PH (T02 + dev'de seçilen sınıf ofseti)": {
+      "validation": {
+        "accuracy": 0.9201,
+        "macro_f1": 0.6938,
+        "balanced_accuracy": 0.7037,
+        "weighted_f1": 0.9248,
+        "log_loss": 0.2441,
+        "f1_Olumsuz": 0.7099,
+        "f1_Nötr": 0.4051,
+        "f1_Olumlu": 0.9663,
+        "precision_Olumsuz": 0.767,
+        "precision_Nötr": 0.3448,
+        "precision_Olumlu": 0.9734,
+        "recall_Olumsuz": 0.6607,
+        "recall_Nötr": 0.491,
+        "recall_Olumlu": 0.9594,
+        "min_class_f1": 0.4051
+      },
+      "bootstrap_vs_T02_seed42": {
+        "macro_f1_diff_mean": 0.0015,
+        "macro_f1_diff_ci95": [
+          -0.0057,
+          0.0086
+        ],
+        "class_f1_diff_ci95": {
+          "Olumsuz": [
+            -0.0227,
+            0.0027
+          ],
+          "Nötr": [
+            0.0031,
+            0.0269
+          ],
+          "Olumlu": [
+            -0.0007,
+            -0.0
+          ]
+        },
+        "share_candidate_better": 0.6655
+      },
+      "promotion": {
+        "macro_f1_threshold": 0.7022,
+        "macro_f1_ok": false,
+        "class_f1_drops": {
+          "Olumsuz": 0.0083,
+          "Nötr": -0.0194,
+          "Olumlu": -0.0024
+        },
+        "class_f1_ok": true,
+        "balanced_accuracy_ok": false,
+        "bootstrap_ci_excludes_zero": false,
+        "promote": false
+      },
+      "offset": [
+        -1.3,
+        0.1,
+        0.0
+      ],
+      "dev_macro_f1": 0.701
+    },
+    "G21-MT (çok görevli, tohum 42, CPU)": {
+      "validation": {
+        "accuracy": 0.918,
+        "macro_f1": 0.695,
+        "balanced_accuracy": 0.7195,
+        "weighted_f1": 0.9237,
+        "log_loss": 0.2344,
+        "f1_Olumsuz": 0.7199,
+        "f1_Nötr": 0.4004,
+        "f1_Olumlu": 0.9647,
+        "precision_Olumsuz": 0.7183,
+        "precision_Nötr": 0.3419,
+        "precision_Olumlu": 0.9759,
+        "recall_Olumsuz": 0.7215,
+        "recall_Nötr": 0.4832,
+        "recall_Olumlu": 0.9537,
+        "min_class_f1": 0.4004
+      },
+      "bootstrap_vs_T02_seed42": {
+        "macro_f1_diff_mean": 0.0028,
+        "macro_f1_diff_ci95": [
+          -0.0064,
+          0.0112
+        ],
+        "class_f1_diff_ci95": {
+          "Olumsuz": [
+            -0.0117,
+            0.0132
+          ],
+          "Nötr": [
+            -0.0098,
+            0.0291
+          ],
+          "Olumlu": [
+            -0.0034,
+            -0.0007
+          ]
+        },
+        "share_candidate_better": 0.731
+      },
+      "promotion": {
+        "macro_f1_threshold": 0.7022,
+        "macro_f1_ok": false,
+        "class_f1_drops": {
+          "Olumsuz": -0.0017,
+          "Nötr": -0.0147,
+          "Olumlu": -0.0008
+        },
+        "class_f1_ok": true,
+        "balanced_accuracy_ok": true,
+        "bootstrap_ci_excludes_zero": false,
+        "promote": false
+      }
+    }
+  },
+  "decision": {
+    "promoted": [],
+    "action": "T02 korunur",
+    "rule": "docs/g17_deney_protokolu.md §5"
+  },
+  "near_duplicate_subgroup_T02": {
+    "validation_records_with_train_near_duplicate": 2036,
+    "share": 0.1277,
+    "with_near_duplicate": {
+      "accuracy": 0.9479,
+      "macro_f1": 0.6612,
+      "balanced_accuracy": 0.6369,
+      "weighted_f1": 0.9485,
+      "log_loss": 0.1883,
+      "f1_Olumsuz": 0.5806,
+      "f1_Nötr": 0.4268,
+      "f1_Olumlu": 0.9761,
+      "precision_Olumsuz": 0.7826,
+      "precision_Nötr": 0.3889,
+      "precision_Olumlu": 0.9761,
+      "recall_Olumsuz": 0.4615,
+      "recall_Nötr": 0.473,
+      "recall_Olumlu": 0.9761,
+      "min_class_f1": 0.4268
+    },
+    "without_near_duplicate": {
+      "accuracy": 0.9178,
+      "macro_f1": 0.6921,
+      "balanced_accuracy": 0.7084,
+      "weighted_f1": 0.9215,
+      "log_loss": 0.244,
+      "f1_Olumsuz": 0.7244,
+      "f1_Nötr": 0.3867,
+      "f1_Olumlu": 0.9652,
+      "precision_Olumsuz": 0.7144,
+      "precision_Nötr": 0.3495,
+      "precision_Olumlu": 0.9728,
+      "recall_Olumsuz": 0.7347,
+      "recall_Nötr": 0.4329,
+      "recall_Olumlu": 0.9578,
+      "min_class_f1": 0.3867
+    }
+  },
+  "five_star": {
+    "baseline_always_5": {
+      "accuracy": 0.7826822998307104,
+      "macro_f1": 0.17561902082160946,
+      "mae_most_likely": 0.4135682487930278,
+      "mae_expected": 0.4135682487930278,
+      "qwk": 0.0,
+      "adjacent_accuracy": 0.895855539532259,
+      "per_star": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 582
+        },
+        "2": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 305
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 774
+        },
+        "4": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1805
+        },
+        "5": {
+          "precision": 0.7826822998307104,
+          "recall": 1.0,
+          "f1": 0.8780951041080473,
+          "support": 12483
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          582
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          305
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          774
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1805
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12483
+        ]
+      ]
+    },
+    "baseline_train_prior": {
+      "accuracy": 0.7826822998307104,
+      "macro_f1": 0.17561902082160946,
+      "mae_most_likely": 0.4135682487930278,
+      "mae_expected": 0.6492859794576217,
+      "qwk": 0.0,
+      "adjacent_accuracy": 0.895855539532259,
+      "per_star": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 582
+        },
+        "2": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 305
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 774
+        },
+        "4": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1805
+        },
+        "5": {
+          "precision": 0.7826822998307104,
+          "recall": 1.0,
+          "f1": 0.8780951041080473,
+          "support": 12483
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          582
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          305
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          774
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1805
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12483
+        ]
+      ]
+    },
+    "baseline_tfidf_lr_balanced_5class": {
+      "accuracy": 0.6811712333061634,
+      "macro_f1": 0.42085999250000816,
+      "mae_most_likely": 0.44498087654398394,
+      "mae_expected": 0.7288494748729591,
+      "qwk": 0.6185715570913559,
+      "adjacent_accuracy": 0.91303530001881,
+      "per_star": {
+        "1": {
+          "precision": 0.45807259073842305,
+          "recall": 0.6288659793814433,
+          "f1": 0.5300506879073136,
+          "support": 582
+        },
+        "2": {
+          "precision": 0.1671018276762402,
+          "recall": 0.2098360655737705,
+          "f1": 0.18604651162790697,
+          "support": 305
+        },
+        "3": {
+          "precision": 0.21095890410958903,
+          "recall": 0.3979328165374677,
+          "f1": 0.2757385854968666,
+          "support": 774
+        },
+        "4": {
+          "precision": 0.22359843546284225,
+          "recall": 0.3800554016620499,
+          "f1": 0.28155140570490456,
+          "support": 1805
+        },
+        "5": {
+          "precision": 0.9219650356480125,
+          "recall": 0.7562284707201794,
+          "f1": 0.830912771763049,
+          "support": 12483
+        }
+      },
+      "confusion_matrix": [
+        [
+          366,
+          86,
+          80,
+          22,
+          28
+        ],
+        [
+          116,
+          64,
+          72,
+          31,
+          22
+        ],
+        [
+          87,
+          72,
+          308,
+          211,
+          96
+        ],
+        [
+          45,
+          51,
+          370,
+          686,
+          653
+        ],
+        [
+          185,
+          110,
+          630,
+          2118,
+          9440
+        ]
+      ]
+    },
+    "baseline_tfidf_ridge_regression": {
+      "accuracy": 0.7160950529813781,
+      "macro_f1": 0.3622987462132136,
+      "mae_most_likely": 0.34516270612577593,
+      "mae_expected": 0.40368917763029505,
+      "qwk": 0.6500310571145116,
+      "adjacent_accuracy": 0.95084331306038,
+      "per_star": {
+        "1": {
+          "precision": 0.76,
+          "recall": 0.13058419243986255,
+          "f1": 0.22287390029325513,
+          "support": 582
+        },
+        "2": {
+          "precision": 0.20454545454545456,
+          "recall": 0.20655737704918034,
+          "f1": 0.20554649265905384,
+          "support": 305
+        },
+        "3": {
+          "precision": 0.2529488859764089,
+          "recall": 0.24935400516795866,
+          "f1": 0.2511385816525699,
+          "support": 774
+        },
+        "4": {
+          "precision": 0.2112,
+          "recall": 0.3656509695290859,
+          "f1": 0.26774847870182555,
+          "support": 1805
+        },
+        "5": {
+          "precision": 0.8949626705569381,
+          "recall": 0.8354562204598254,
+          "f1": 0.8641862777593636,
+          "support": 12483
+        }
+      },
+      "confusion_matrix": [
+        [
+          76,
+          171,
+          217,
+          94,
+          24
+        ],
+        [
+          15,
+          63,
+          113,
+          97,
+          17
+        ],
+        [
+          5,
+          37,
+          193,
+          381,
+          158
+        ],
+        [
+          2,
+          9,
+          109,
+          660,
+          1025
+        ],
+        [
+          2,
+          28,
+          131,
+          1893,
+          10429
+        ]
+      ],
+      "note": "Regresyon: en olası yıldız = yuvarlanmış tahmin; mae_expected = sürekli tahminin MAE'si."
+    },
+    "G21-MT": {
+      "accuracy": 0.7831211988212428,
+      "macro_f1": 0.5016220251119836,
+      "mae_most_likely": 0.2680418835036679,
+      "mae_expected": 0.40872664320481267,
+      "qwk": 0.7748202351226847,
+      "adjacent_accuracy": 0.9625054862373816,
+      "per_star": {
+        "1": {
+          "precision": 0.6578947368421053,
+          "recall": 0.6443298969072165,
+          "f1": 0.6510416666666666,
+          "support": 582
+        },
+        "2": {
+          "precision": 0.24233128834355827,
+          "recall": 0.25901639344262295,
+          "f1": 0.25039619651347067,
+          "support": 305
+        },
+        "3": {
+          "precision": 0.3558215451577802,
+          "recall": 0.42248062015503873,
+          "f1": 0.38629651506202006,
+          "support": 774
+        },
+        "4": {
+          "precision": 0.30892212480660136,
+          "recall": 0.3318559556786704,
+          "f1": 0.31997863247863245,
+          "support": 1805
+        },
+        "5": {
+          "precision": 0.9110291102911029,
+          "recall": 0.890010414163262,
+          "f1": 0.900397114839128,
+          "support": 12483
+        }
+      },
+      "confusion_matrix": [
+        [
+          375,
+          92,
+          75,
+          12,
+          28
+        ],
+        [
+          92,
+          79,
+          105,
+          19,
+          10
+        ],
+        [
+          44,
+          95,
+          327,
+          182,
+          126
+        ],
+        [
+          15,
+          23,
+          247,
+          599,
+          921
+        ],
+        [
+          44,
+          37,
+          165,
+          1127,
+          11110
+        ]
+      ],
+      "head_consistency_3class_vs_grouped_stars": 0.9789
+    }
+  }
+}

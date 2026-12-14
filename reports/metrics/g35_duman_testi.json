@@ -1,0 +1,338 @@
+{
+ "package_zip_sha256": "5c679a52b2d2ce262a5ddcbffa88c5681530cfc96a971adc88e9d5a2e905ec50",
+ "gpu_training": false,
+ "note": "Küçük rastgele BERT (2 katman, 32 boyut), CPU. Skorlar anlamsızdır; yalnızca boru hattı denetimi.",
+ "package_validation": {
+  "rows": {
+   "train": 74409,
+   "validation": 15949,
+   "dev": 7441
+  },
+  "class_counts": {
+   "fit": {
+    "Olumsuz": 3718,
+    "Nötr": 3249,
+    "Olumlu": 60001
+   },
+   "dev": {
+    "Olumsuz": 413,
+    "Nötr": 361,
+    "Olumlu": 6667
+   },
+   "validation": {
+    "Olumsuz": 887,
+    "Nötr": 774,
+    "Olumlu": 14288
+   }
+  },
+  "overlaps": {
+   "train_validation_groups": 0,
+   "fit_dev_groups": 0,
+   "train_validation_texts": 0
+  },
+  "label_mapping_ok": true,
+  "near_duplicate_keys_train_validation": 271,
+  "near_duplicate_note": "Kısa kalıp ifadeler (ör. 'çok güzel') farklı metin gruplarında doğal olarak tekrar eder; kesin grup sızıntısı yoktur.",
+  "csv_sha256": "275733f3f1c958dfbf55af8d6f92c0b4846f5d3f2cf079d1cccfe65352588161",
+  "assignment_fingerprint": "4aa0b26ace49a6302b1837cd9b7bd46579a6a6fc4d61797593b238081a7f7aaa",
+  "manifest_files_verified": 20
+ },
+ "smoke_profile": [
+  {
+   "deney": "A01-SMOKE",
+   "aile": "A",
+   "açıklama": "T02 tarifi, yeni koşucu, tohum 42 (referans)",
+   "pilot": true,
+   "dev_macro_f1": 0.0308,
+   "val_macro_f1": 0.0309,
+   "val_accuracy": 0.0485,
+   "val_balanced_acc": 0.3333,
+   "val_f1_Olumsuz": 0.0,
+   "val_f1_Nötr": 0.0926,
+   "val_f1_Olumlu": 0.0,
+   "val_ece_ts": 0.3586,
+   "genelleme_acigi": -0.001,
+   "egitim_dk": 0.0,
+   "gpu_bellek_gb": null,
+   "boyut_gb": 0.0042
+  },
+  {
+   "deney": "F01-SMOKE",
+   "aile": "F",
+   "açıklama": "Hiyerarşik: Olumlu / değil → Olumsuz / Nötr",
+   "pilot": true,
+   "dev_macro_f1": 0.315,
+   "val_macro_f1": 0.315,
+   "val_accuracy": 0.8959,
+   "val_balanced_acc": 0.3333,
+   "val_f1_Olumsuz": 0.0,
+   "val_f1_Nötr": 0.0,
+   "val_f1_Olumlu": 0.9451,
+   "val_ece_ts": 0.0001,
+   "genelleme_acigi": -0.0039,
+   "egitim_dk": 0.0,
+   "gpu_bellek_gb": null,
+   "boyut_gb": 0.0042
+  },
+  {
+   "deney": "G01-SMOKE",
+   "aile": "G",
+   "açıklama": "Çok görevli CORAL (5 yıldız ordinal yardımcı) λ=0,5",
+   "pilot": true,
+   "dev_macro_f1": 0.315,
+   "val_macro_f1": 0.315,
+   "val_accuracy": 0.8959,
+   "val_balanced_acc": 0.3333,
+   "val_f1_Olumsuz": 0.0,
+   "val_f1_Nötr": 0.0,
+   "val_f1_Olumlu": 0.9451,
+   "val_ece_ts": 0.0038,
+   "genelleme_acigi": -0.0039,
+   "egitim_dk": 0.0,
+   "gpu_bellek_gb": null,
+   "boyut_gb": 0.0042
+  }
+ ],
+ "smoke_completed": 3,
+ "resume": {
+  "interrupted": true,
+  "interrupted_at_step": 11,
+  "max_abs_logit_diff": 0.0,
+  "identical_predictions": true,
+  "same_best_step": true
+ },
+ "skip_completed": true,
+ "incompatible_rejected": true,
+ "refuses_cpu_training": true,
+ "family_coverage": {
+  "B01": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.189836,
+    0.149477,
+    0.660688
+   ]
+  },
+  "B02": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.167793,
+    0.156532,
+    0.675676
+   ]
+  },
+  "B03": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.165854,
+    0.156098,
+    0.678049
+   ]
+  },
+  "B04": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.100149,
+    0.089686,
+    0.810164
+   ]
+  },
+  "B05": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.167665,
+    0.155689,
+    0.676647
+   ]
+  },
+  "B06": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.333333,
+    0.333333,
+    0.333333
+   ]
+  },
+  "B07": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.167665,
+    0.155689,
+    0.676647
+   ]
+  },
+  "C02": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "C03": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "C04": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "C05": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "C06": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "C08": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "C09": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "C10": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "D01": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "D02": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "D04": {
+   "ok": true,
+   "frozen_parameters": 1036768,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "F02": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "G02": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "I01": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "I02": {
+   "ok": true,
+   "frozen_parameters": 0,
+   "sampling_effective_distribution": [
+    0.055306,
+    0.047833,
+    0.896861
+   ]
+  },
+  "multitask_ce5": {
+   "ok": true
+  }
+ },
+ "family_coverage_all_ok": true,
+ "figures": [
+  "sinif_dagilimi.png",
+  "ogrenme_egrisi_A01-SMOKE.png",
+  "ogrenme_egrisi_F01-SMOKE.png",
+  "ogrenme_egrisi_G01-SMOKE.png",
+  "sinif_f1_karsilastirma.png",
+  "kesinlik_duyarlilik.png",
+  "karisiklik_matrisleri.png",
+  "genelleme_acigi.png",
+  "basarim_maliyet.png",
+  "yildiz_karisiklik_matrisleri.png"
+ ],
+ "export": {
+  "files": 45,
+  "bytes": 5568230
+ },
+ "import_verification": {
+  "ok": true,
+  "problems": [],
+  "experiments": [
+   "A01-SMOKE",
+   "F01-SMOKE",
+   "G01-SMOKE"
+  ]
+ },
+ "seconds": 56.9,
+ "passed": true
+}

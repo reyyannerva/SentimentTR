@@ -1,0 +1,608 @@
+{
+  "pipeline": "SentimentTR G07-G08 baseline experiments",
+  "evaluation_partition": "validation",
+  "test_partition_accessed": false,
+  "primary_metric": "macro_f1",
+  "class_order": [
+    "Olumsuz",
+    "Nötr",
+    "Olumlu"
+  ],
+  "split": {
+    "assignment_fingerprint": "4aa0b26ace49a6302b1837cd9b7bd46579a6a6fc4d61797593b238081a7f7aaa",
+    "record_count": 106304,
+    "partition_counts": {
+      "train": 74409,
+      "validation": 15949,
+      "test": 15946
+    },
+    "train_count": 74409,
+    "validation_count": 15949
+  },
+  "train_class_counts": {
+    "Olumsuz": 4131,
+    "Nötr": 3610,
+    "Olumlu": 66668
+  },
+  "validation_class_counts": {
+    "Olumsuz": 887,
+    "Nötr": 774,
+    "Olumlu": 14288
+  },
+  "random_seed": 42,
+  "thread_limit": 8,
+  "experiments": [
+    {
+      "experiment_id": "E00",
+      "description": "Çoğunluk sınıfı tabanı",
+      "representation": "yok (yalnızca eğitim etiket dağılımı)",
+      "classifier": {
+        "class": "DummyClassifier",
+        "random_state": null,
+        "strategy": "most_frequent"
+      },
+      "train_seconds": 0.102,
+      "validation_inference_seconds": 0.007,
+      "iterations": null,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.895856,
+        "macro_f1": 0.315022,
+        "weighted_f1": 0.846644,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.895856,
+            "recall": 1.0,
+            "f1": 0.945067,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              0,
+              0,
+              887
+            ],
+            [
+              0,
+              0,
+              774
+            ],
+            [
+              0,
+              0,
+              14288
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "experiment_id": "E01",
+      "description": "Kelime TF-IDF + Lojistik Regresyon",
+      "representation": "word",
+      "classifier": {
+        "class": "LogisticRegression",
+        "C": 1.0,
+        "solver": "lbfgs",
+        "max_iter": 1000,
+        "class_weight": null,
+        "random_state": 42
+      },
+      "train_seconds": 10.374,
+      "validation_inference_seconds": 0.011,
+      "iterations": [
+        74
+      ],
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.921437,
+        "macro_f1": 0.600473,
+        "weighted_f1": 0.905854,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.775207,
+            "recall": 0.528749,
+            "f1": 0.628686,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.455319,
+            "recall": 0.138243,
+            "f1": 0.212091,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.934542,
+            "recall": 0.988242,
+            "f1": 0.960642,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              469,
+              35,
+              383
+            ],
+            [
+              61,
+              107,
+              606
+            ],
+            [
+              75,
+              93,
+              14120
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "experiment_id": "E02",
+      "description": "Kelime TF-IDF + Dengeli Lojistik Regresyon",
+      "representation": "word",
+      "classifier": {
+        "class": "LogisticRegression",
+        "C": 1.0,
+        "solver": "lbfgs",
+        "max_iter": 1000,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "train_seconds": 15.268,
+      "validation_inference_seconds": 0.008,
+      "iterations": [
+        104
+      ],
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.856041,
+        "macro_f1": 0.617094,
+        "weighted_f1": 0.880614,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.577376,
+            "recall": 0.719278,
+            "f1": 0.640562,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.19926,
+            "recall": 0.48708,
+            "f1": 0.282821,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.975757,
+            "recall": 0.884518,
+            "f1": 0.9279,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              638,
+              172,
+              77
+            ],
+            [
+              160,
+              377,
+              237
+            ],
+            [
+              307,
+              1343,
+              12638
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "experiment_id": "E03",
+      "description": "Kelime TF-IDF + Multinomial Naive Bayes",
+      "representation": "word",
+      "classifier": {
+        "class": "MultinomialNB",
+        "alpha": 1.0
+      },
+      "train_seconds": 0.564,
+      "validation_inference_seconds": 0.01,
+      "iterations": null,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.901937,
+        "macro_f1": 0.385144,
+        "weighted_f1": 0.861004,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.893805,
+            "recall": 0.113867,
+            "f1": 0.202,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 1.0,
+            "recall": 0.002584,
+            "f1": 0.005155,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.901983,
+            "recall": 0.99958,
+            "f1": 0.948277,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              101,
+              0,
+              786
+            ],
+            [
+              6,
+              2,
+              766
+            ],
+            [
+              6,
+              0,
+              14282
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "experiment_id": "E04",
+      "description": "Karakter TF-IDF + Lojistik Regresyon",
+      "representation": "char",
+      "classifier": {
+        "class": "LogisticRegression",
+        "C": 1.0,
+        "solver": "lbfgs",
+        "max_iter": 1000,
+        "class_weight": null,
+        "random_state": 42
+      },
+      "train_seconds": 42.418,
+      "validation_inference_seconds": 0.05,
+      "iterations": [
+        91
+      ],
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.921124,
+        "macro_f1": 0.590429,
+        "weighted_f1": 0.904557,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.75351,
+            "recall": 0.544532,
+            "f1": 0.632199,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.430693,
+            "recall": 0.112403,
+            "f1": 0.178279,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.934794,
+            "recall": 0.988312,
+            "f1": 0.960808,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              483,
+              29,
+              375
+            ],
+            [
+              77,
+              87,
+              610
+            ],
+            [
+              81,
+              86,
+              14121
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "experiment_id": "E05",
+      "description": "Karakter TF-IDF + Dengeli Lojistik Regresyon",
+      "representation": "char",
+      "classifier": {
+        "class": "LogisticRegression",
+        "C": 1.0,
+        "solver": "lbfgs",
+        "max_iter": 1000,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "train_seconds": 74.113,
+      "validation_inference_seconds": 0.056,
+      "iterations": [
+        167
+      ],
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.848016,
+        "macro_f1": 0.604935,
+        "weighted_f1": 0.875003,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.530988,
+            "recall": 0.714769,
+            "f1": 0.609322,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.196438,
+            "recall": 0.498708,
+            "f1": 0.281855,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.977717,
+            "recall": 0.87521,
+            "f1": 0.923628,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              634,
+              179,
+              74
+            ],
+            [
+              177,
+              386,
+              211
+            ],
+            [
+              383,
+              1400,
+              12505
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "experiment_id": "E06",
+      "description": "Karakter TF-IDF + Multinomial Naive Bayes",
+      "representation": "char",
+      "classifier": {
+        "class": "MultinomialNB",
+        "alpha": 1.0
+      },
+      "train_seconds": 0.54,
+      "validation_inference_seconds": 0.049,
+      "iterations": null,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.899241,
+        "macro_f1": 0.365586,
+        "weighted_f1": 0.856707,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.707071,
+            "recall": 0.078918,
+            "f1": 0.141988,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.6,
+            "recall": 0.003876,
+            "f1": 0.007702,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.900536,
+            "recall": 0.99867,
+            "f1": 0.947068,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              70,
+              0,
+              817
+            ],
+            [
+              12,
+              3,
+              759
+            ],
+            [
+              17,
+              2,
+              14269
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "ranking_by_validation_macro_f1": [
+    "E02",
+    "E05",
+    "E01",
+    "E04",
+    "E03",
+    "E06",
+    "E00"
+  ],
+  "provisional_validation_leader": "E02",
+  "artifacts": {
+    "assignment_fingerprint": "4aa0b26ace49a6302b1837cd9b7bd46579a6a6fc4d61797593b238081a7f7aaa",
+    "random_seed": 42,
+    "vectorizers": {
+      "word": {
+        "path": "vectorizers/word_tfidf.joblib",
+        "bytes": 799563,
+        "vocabulary_size": 77053
+      },
+      "char": {
+        "path": "vectorizers/char_tfidf.joblib",
+        "bytes": 1362823,
+        "vocabulary_size": 162561
+      }
+    },
+    "experiments": {
+      "E00": {
+        "representation": "none",
+        "model_path": "models/E00_majority.joblib",
+        "bytes": 548
+      },
+      "E01": {
+        "representation": "word",
+        "model_path": "models/E01_word_logreg.joblib",
+        "bytes": 1759101
+      },
+      "E02": {
+        "representation": "word",
+        "model_path": "models/E02_word_logreg_balanced.joblib",
+        "bytes": 1759117
+      },
+      "E03": {
+        "representation": "word",
+        "model_path": "models/E03_word_mnb.joblib",
+        "bytes": 1456348
+      },
+      "E04": {
+        "representation": "char",
+        "model_path": "models/E04_char_logreg.joblib",
+        "bytes": 3499558
+      },
+      "E05": {
+        "representation": "char",
+        "model_path": "models/E05_char_logreg_balanced.joblib",
+        "bytes": 3498711
+      },
+      "E06": {
+        "representation": "char",
+        "model_path": "models/E06_char_mnb.joblib",
+        "bytes": 3856245
+      }
+    }
+  },
+  "total_seconds": 197.47
+}

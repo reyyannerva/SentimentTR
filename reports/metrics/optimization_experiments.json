@@ -1,0 +1,6814 @@
+{
+  "pipeline": "SentimentTR G09 optimization",
+  "evaluation_partition": "validation",
+  "test_partition_accessed": false,
+  "primary_metric": "macro_f1",
+  "class_order": [
+    "Olumsuz",
+    "Nötr",
+    "Olumlu"
+  ],
+  "split": {
+    "assignment_fingerprint": "4aa0b26ace49a6302b1837cd9b7bd46579a6a6fc4d61797593b238081a7f7aaa",
+    "record_count": 106304,
+    "partition_counts": {
+      "train": 74409,
+      "validation": 15949,
+      "test": 15946
+    }
+  },
+  "random_seed": 42,
+  "budget": "full",
+  "selection_policy": {
+    "rule": "Seçim kuralı (önceden tanımlı, deterministik):\n\n    1. En yüksek validation Macro-F1.\n    2. Ondan en fazla ``tolerance`` geride kalanlar pratikte eşit sayılır; aralarında sırasıyla\n       Nötr+Olumsuz F1 toplamı (yüksek), train–validation Macro-F1 açığı (düşük),\n       validation çıkarım süresi (düşük) ve aday kimliği ile karar verilir.",
+    "tie_tolerance_macro_f1": 0.005,
+    "final_pool": "Yalnızca S5 grup-ayrık CV sağlamlık değerlendirmesinden geçen adaylar ve OOF ofsetli sürümleri",
+    "offset_selection": "Ofsetler ve güvenilirlik kalibrasyonu yalnızca eğitim bölümünün OOF skorlarıyla seçildi; validation yalnızca ölçüm için kullanıldı."
+  },
+  "candidate_count": {
+    "g09_trained_or_evaluated": 51,
+    "g08_references": 4
+  },
+  "stages": {
+    "S1": {
+      "leader": "G09-002",
+      "carried_spec": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 1.0
+      }
+    },
+    "S2": {
+      "best_word": "word_df1",
+      "best_char": "char",
+      "leader": "G09-023",
+      "selected_representation": "word_df1×0.5+char×1"
+    },
+    "S3": {
+      "best_svc": "G09-043",
+      "best_lr": "G09-035",
+      "boundary_extensions": {
+        "svc": [
+          "G09-041",
+          "G09-042",
+          "G09-043"
+        ],
+        "lr": [
+          "G09-044",
+          "G09-045"
+        ]
+      }
+    },
+    "S5": {
+      "cv_candidates": [
+        "G09-049",
+        "G09-043"
+      ]
+    }
+  },
+  "representations": {
+    "word": {
+      "source": "G08 (yeniden fit edilmedi)",
+      "config": {
+        "analyzer": "word",
+        "token_pattern": "(?u)\\w+|[^\\w\\s]",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "lowercase": false,
+        "dtype": "float32"
+      },
+      "vocabulary_size": 77053,
+      "fit_seconds": null,
+      "train_matrix": {
+        "shape": [
+          74409,
+          77053
+        ],
+        "nnz": 1266367,
+        "density": 0.00022087,
+        "sparsity": 0.99977913,
+        "mean_nnz_per_row": 17.019,
+        "empty_rows": 102
+      },
+      "validation_matrix": {
+        "shape": [
+          15949,
+          77053
+        ],
+        "nnz": 259942,
+        "density": 0.00021152,
+        "sparsity": 0.99978848,
+        "mean_nnz_per_row": 16.298,
+        "empty_rows": 45
+      }
+    },
+    "char": {
+      "source": "G08 (yeniden fit edilmedi)",
+      "config": {
+        "analyzer": "char",
+        "ngram_range": [
+          3,
+          5
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "lowercase": false,
+        "dtype": "float32"
+      },
+      "vocabulary_size": 162561,
+      "fit_seconds": null,
+      "train_matrix": {
+        "shape": [
+          74409,
+          162561
+        ],
+        "nnz": 13808062,
+        "density": 0.00114154,
+        "sparsity": 0.99885846,
+        "mean_nnz_per_row": 185.57,
+        "empty_rows": 14
+      },
+      "validation_matrix": {
+        "shape": [
+          15949,
+          162561
+        ],
+        "nnz": 2944704,
+        "density": 0.00113577,
+        "sparsity": 0.99886423,
+        "mean_nnz_per_row": 184.633,
+        "empty_rows": 4
+      }
+    },
+    "word_1_3": {
+      "source": "G09 (yalnızca train)",
+      "config": {
+        "analyzer": "word",
+        "token_pattern": "(?u)\\w+|[^\\w\\s]",
+        "ngram_range": [
+          1,
+          3
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "lowercase": false,
+        "dtype": "float32"
+      },
+      "vocabulary_size": 126566,
+      "fit_seconds": 2.312,
+      "train_matrix": {
+        "shape": [
+          74409,
+          126566
+        ],
+        "nnz": 1514893,
+        "density": 0.00016086,
+        "sparsity": 0.99983914,
+        "mean_nnz_per_row": 20.359,
+        "empty_rows": 102
+      },
+      "validation_matrix": {
+        "shape": [
+          15949,
+          126566
+        ],
+        "nnz": 302315,
+        "density": 0.00014976,
+        "sparsity": 0.99985024,
+        "mean_nnz_per_row": 18.955,
+        "empty_rows": 45
+      }
+    },
+    "word_df1": {
+      "source": "G09 (yalnızca train)",
+      "config": {
+        "analyzer": "word",
+        "token_pattern": "(?u)\\w+|[^\\w\\s]",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 1,
+        "sublinear_tf": true,
+        "lowercase": false,
+        "dtype": "float32"
+      },
+      "vocabulary_size": 321255,
+      "fit_seconds": 1.764,
+      "train_matrix": {
+        "shape": [
+          74409,
+          321255
+        ],
+        "nnz": 1510569,
+        "density": 6.319e-05,
+        "sparsity": 0.99993681,
+        "mean_nnz_per_row": 20.301,
+        "empty_rows": 0
+      },
+      "validation_matrix": {
+        "shape": [
+          15949,
+          321255
+        ],
+        "nnz": 273549,
+        "density": 5.339e-05,
+        "sparsity": 0.99994661,
+        "mean_nnz_per_row": 17.151,
+        "empty_rows": 31
+      }
+    },
+    "char_wb_2_5": {
+      "source": "G09 (yalnızca train)",
+      "config": {
+        "analyzer": "char_wb",
+        "ngram_range": [
+          2,
+          5
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "lowercase": false,
+        "dtype": "float32"
+      },
+      "vocabulary_size": 84338,
+      "fit_seconds": 7.418,
+      "train_matrix": {
+        "shape": [
+          74409,
+          84338
+        ],
+        "nnz": 14117340,
+        "density": 0.00224959,
+        "sparsity": 0.99775041,
+        "mean_nnz_per_row": 189.726,
+        "empty_rows": 0
+      },
+      "validation_matrix": {
+        "shape": [
+          15949,
+          84338
+        ],
+        "nnz": 3016754,
+        "density": 0.00224276,
+        "sparsity": 0.99775724,
+        "mean_nnz_per_row": 189.15,
+        "empty_rows": 1
+      }
+    }
+  },
+  "experiments": [
+    {
+      "candidate_id": "E01",
+      "is_reference": true,
+      "stage": "G08 referans",
+      "note": "G08 artefaktı yüklendi, yeniden eğitilmedi",
+      "representation": "word",
+      "representation_blocks": [
+        {
+          "name": "word",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 77053,
+      "classifier": {
+        "family": "lr",
+        "C": 1.0,
+        "class_weight_power": 0.0
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 0.0,
+      "validation_inference_seconds": 0.002,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.921437,
+        "macro_f1": 0.600473,
+        "weighted_f1": 0.905854,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.775207,
+            "recall": 0.528749,
+            "f1": 0.628686,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.455319,
+            "recall": 0.138243,
+            "f1": 0.212091,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.934542,
+            "recall": 0.988242,
+            "f1": 0.960642,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              469,
+              35,
+              383
+            ],
+            [
+              61,
+              107,
+              606
+            ],
+            [
+              75,
+              93,
+              14120
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.939886,
+        "macro_f1": 0.68152,
+        "weighted_f1": 0.926305,
+        "per_class_f1": {
+          "Olumsuz": 0.763993,
+          "Nötr": 0.310881,
+          "Olumlu": 0.969687
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.018449,
+        "macro_f1": 0.081047,
+        "per_class_f1": {
+          "Olumsuz": 0.135307,
+          "Nötr": 0.09879,
+          "Olumlu": 0.009045
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 93,
+        "Olumlu→Olumsuz": 75,
+        "Nötr→Olumlu": 606,
+        "Nötr→Olumsuz": 61,
+        "Olumsuz→Olumlu": 383,
+        "Olumsuz→Nötr": 35
+      }
+    },
+    {
+      "candidate_id": "E02",
+      "is_reference": true,
+      "stage": "G08 referans",
+      "note": "G08 artefaktı yüklendi, yeniden eğitilmedi",
+      "representation": "word",
+      "representation_blocks": [
+        {
+          "name": "word",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 77053,
+      "classifier": {
+        "family": "lr",
+        "C": 1.0,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 0.0,
+      "validation_inference_seconds": 0.003,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.856041,
+        "macro_f1": 0.617094,
+        "weighted_f1": 0.880614,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.577376,
+            "recall": 0.719278,
+            "f1": 0.640562,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.19926,
+            "recall": 0.48708,
+            "f1": 0.282821,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.975757,
+            "recall": 0.884518,
+            "f1": 0.9279,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              638,
+              172,
+              77
+            ],
+            [
+              160,
+              377,
+              237
+            ],
+            [
+              307,
+              1343,
+              12638
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.9129,
+        "macro_f1": 0.789853,
+        "weighted_f1": 0.926028,
+        "per_class_f1": {
+          "Olumsuz": 0.854741,
+          "Nötr": 0.564816,
+          "Olumlu": 0.950004
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.056859,
+        "macro_f1": 0.172759,
+        "per_class_f1": {
+          "Olumsuz": 0.214179,
+          "Nötr": 0.281995,
+          "Olumlu": 0.022104
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 1343,
+        "Olumlu→Olumsuz": 307,
+        "Nötr→Olumlu": 237,
+        "Nötr→Olumsuz": 160,
+        "Olumsuz→Olumlu": 77,
+        "Olumsuz→Nötr": 172
+      }
+    },
+    {
+      "candidate_id": "E04",
+      "is_reference": true,
+      "stage": "G08 referans",
+      "note": "G08 artefaktı yüklendi, yeniden eğitilmedi",
+      "representation": "char",
+      "representation_blocks": [
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 162561,
+      "classifier": {
+        "family": "lr",
+        "C": 1.0,
+        "class_weight_power": 0.0
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 0.0,
+      "validation_inference_seconds": 0.014,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.921124,
+        "macro_f1": 0.590429,
+        "weighted_f1": 0.904557,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.75351,
+            "recall": 0.544532,
+            "f1": 0.632199,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.430693,
+            "recall": 0.112403,
+            "f1": 0.178279,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.934794,
+            "recall": 0.988312,
+            "f1": 0.960808,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              483,
+              29,
+              375
+            ],
+            [
+              77,
+              87,
+              610
+            ],
+            [
+              81,
+              86,
+              14121
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.93947,
+        "macro_f1": 0.676696,
+        "weighted_f1": 0.925906,
+        "per_class_f1": {
+          "Olumsuz": 0.762786,
+          "Nötr": 0.297249,
+          "Olumlu": 0.970055
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.018346,
+        "macro_f1": 0.086267,
+        "per_class_f1": {
+          "Olumsuz": 0.130587,
+          "Nötr": 0.11897,
+          "Olumlu": 0.009247
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 86,
+        "Olumlu→Olumsuz": 81,
+        "Nötr→Olumlu": 610,
+        "Nötr→Olumsuz": 77,
+        "Olumsuz→Olumlu": 375,
+        "Olumsuz→Nötr": 29
+      }
+    },
+    {
+      "candidate_id": "E05",
+      "is_reference": true,
+      "stage": "G08 referans",
+      "note": "G08 artefaktı yüklendi, yeniden eğitilmedi",
+      "representation": "char",
+      "representation_blocks": [
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 162561,
+      "classifier": {
+        "family": "lr",
+        "C": 1.0,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 0.0,
+      "validation_inference_seconds": 0.015,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.848016,
+        "macro_f1": 0.604935,
+        "weighted_f1": 0.875003,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.530988,
+            "recall": 0.714769,
+            "f1": 0.609322,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.196438,
+            "recall": 0.498708,
+            "f1": 0.281855,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.977717,
+            "recall": 0.87521,
+            "f1": 0.923628,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              634,
+              179,
+              74
+            ],
+            [
+              177,
+              386,
+              211
+            ],
+            [
+              383,
+              1400,
+              12505
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.896787,
+        "macro_f1": 0.760958,
+        "weighted_f1": 0.913456,
+        "per_class_f1": {
+          "Olumsuz": 0.820317,
+          "Nötr": 0.522142,
+          "Olumlu": 0.940416
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.048771,
+        "macro_f1": 0.156023,
+        "per_class_f1": {
+          "Olumsuz": 0.210995,
+          "Nötr": 0.240287,
+          "Olumlu": 0.016788
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 1400,
+        "Olumlu→Olumsuz": 383,
+        "Nötr→Olumlu": 211,
+        "Nötr→Olumsuz": 177,
+        "Olumsuz→Olumlu": 74,
+        "Olumsuz→Nötr": 179
+      }
+    },
+    {
+      "candidate_id": "G09-001",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "word",
+      "representation_blocks": [
+        {
+          "name": "word",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 77053,
+      "classifier": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 0.0
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 0.629,
+      "validation_inference_seconds": 0.002,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.920685,
+        "macro_f1": 0.595695,
+        "weighted_f1": 0.906546,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.711565,
+            "recall": 0.589628,
+            "f1": 0.644883,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.359073,
+            "recall": 0.120155,
+            "f1": 0.180058,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.940689,
+            "recall": 0.984602,
+            "f1": 0.962145,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              523,
+              61,
+              303
+            ],
+            [
+              97,
+              93,
+              584
+            ],
+            [
+              115,
+              105,
+              14068
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.981669,
+        "macro_f1": 0.922959,
+        "weighted_f1": 0.980562,
+        "per_class_f1": {
+          "Olumsuz": 0.955531,
+          "Nötr": 0.822684,
+          "Olumlu": 0.990662
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.060984,
+        "macro_f1": 0.327264,
+        "per_class_f1": {
+          "Olumsuz": 0.310648,
+          "Nötr": 0.642626,
+          "Olumlu": 0.028517
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 105,
+        "Olumlu→Olumsuz": 115,
+        "Nötr→Olumlu": 584,
+        "Nötr→Olumsuz": 97,
+        "Olumsuz→Olumlu": 303,
+        "Olumsuz→Nötr": 61
+      }
+    },
+    {
+      "candidate_id": "G09-002",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "word",
+      "representation_blocks": [
+        {
+          "name": "word",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 77053,
+      "classifier": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 2.005,
+      "validation_inference_seconds": 0.002,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.908646,
+        "macro_f1": 0.633169,
+        "weighted_f1": 0.908734,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.655889,
+            "recall": 0.640361,
+            "f1": 0.648032,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.290609,
+            "recall": 0.295866,
+            "f1": 0.293214,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.958027,
+            "recall": 0.958497,
+            "f1": 0.958262,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              568,
+              139,
+              180
+            ],
+            [
+              125,
+              229,
+              420
+            ],
+            [
+              173,
+              420,
+              13695
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.984612,
+        "macro_f1": 0.944178,
+        "weighted_f1": 0.984762,
+        "per_class_f1": {
+          "Olumsuz": 0.960361,
+          "Nötr": 0.880239,
+          "Olumlu": 0.991933
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.075966,
+        "macro_f1": 0.311009,
+        "per_class_f1": {
+          "Olumsuz": 0.312329,
+          "Nötr": 0.587025,
+          "Olumlu": 0.033671
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 420,
+        "Olumlu→Olumsuz": 173,
+        "Nötr→Olumlu": 420,
+        "Nötr→Olumsuz": 125,
+        "Olumsuz→Olumlu": 180,
+        "Olumsuz→Nötr": 139
+      }
+    },
+    {
+      "candidate_id": "G09-003",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "char",
+      "representation_blocks": [
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 162561,
+      "classifier": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 0.0
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 3.143,
+      "validation_inference_seconds": 0.015,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.920935,
+        "macro_f1": 0.586316,
+        "weighted_f1": 0.905081,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.708391,
+            "recall": 0.580609,
+            "f1": 0.638166,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.373206,
+            "recall": 0.100775,
+            "f1": 0.158698,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.938853,
+            "recall": 0.986492,
+            "f1": 0.962083,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              515,
+              45,
+              327
+            ],
+            [
+              105,
+              78,
+              591
+            ],
+            [
+              107,
+              86,
+              14095
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.974533,
+        "macro_f1": 0.888393,
+        "weighted_f1": 0.972196,
+        "per_class_f1": {
+          "Olumsuz": 0.9376,
+          "Nötr": 0.740703,
+          "Olumlu": 0.986875
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.053598,
+        "macro_f1": 0.302077,
+        "per_class_f1": {
+          "Olumsuz": 0.299434,
+          "Nötr": 0.582005,
+          "Olumlu": 0.024792
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 86,
+        "Olumlu→Olumsuz": 107,
+        "Nötr→Olumlu": 591,
+        "Nötr→Olumsuz": 105,
+        "Olumsuz→Olumlu": 327,
+        "Olumsuz→Nötr": 45
+      }
+    },
+    {
+      "candidate_id": "G09-004",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "char",
+      "representation_blocks": [
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 162561,
+      "classifier": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 9.783,
+      "validation_inference_seconds": 0.016,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.909148,
+        "macro_f1": 0.633303,
+        "weighted_f1": 0.909089,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.644264,
+            "recall": 0.626832,
+            "f1": 0.635429,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.303959,
+            "recall": 0.307494,
+            "f1": 0.305716,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.958261,
+            "recall": 0.959267,
+            "f1": 0.958763,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              556,
+              129,
+              202
+            ],
+            [
+              141,
+              238,
+              395
+            ],
+            [
+              166,
+              416,
+              13706
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.980352,
+        "macro_f1": 0.930032,
+        "weighted_f1": 0.980631,
+        "per_class_f1": {
+          "Olumsuz": 0.951358,
+          "Nötr": 0.849175,
+          "Olumlu": 0.989563
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.071204,
+        "macro_f1": 0.296729,
+        "per_class_f1": {
+          "Olumsuz": 0.315929,
+          "Nötr": 0.543459,
+          "Olumlu": 0.0308
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 416,
+        "Olumlu→Olumsuz": 166,
+        "Nötr→Olumlu": 395,
+        "Nötr→Olumsuz": 141,
+        "Olumsuz→Olumlu": 202,
+        "Olumsuz→Nötr": 129
+      }
+    },
+    {
+      "candidate_id": "G09-005",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "word×1+char×1",
+      "representation_blocks": [
+        {
+          "name": "word",
+          "weight": 1.0
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 239614,
+      "classifier": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 0.0
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 4.454,
+      "validation_inference_seconds": 0.019,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.921186,
+        "macro_f1": 0.622378,
+        "weighted_f1": 0.911338,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.704427,
+            "recall": 0.609921,
+            "f1": 0.653776,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.376623,
+            "recall": 0.187339,
+            "f1": 0.250216,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.946607,
+            "recall": 0.980263,
+            "f1": 0.963141,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              541,
+              77,
+              269
+            ],
+            [
+              108,
+              145,
+              521
+            ],
+            [
+              119,
+              163,
+              14006
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.990297,
+        "macro_f1": 0.961884,
+        "weighted_f1": 0.989988,
+        "per_class_f1": {
+          "Olumsuz": 0.981486,
+          "Nötr": 0.909281,
+          "Olumlu": 0.994885
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.069111,
+        "macro_f1": 0.339506,
+        "per_class_f1": {
+          "Olumsuz": 0.32771,
+          "Nötr": 0.659065,
+          "Olumlu": 0.031744
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 163,
+        "Olumlu→Olumsuz": 119,
+        "Nötr→Olumlu": 521,
+        "Nötr→Olumsuz": 108,
+        "Olumsuz→Olumlu": 269,
+        "Olumsuz→Nötr": 77
+      }
+    },
+    {
+      "candidate_id": "G09-006",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "word×1+char×1",
+      "representation_blocks": [
+        {
+          "name": "word",
+          "weight": 1.0
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 239614,
+      "classifier": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 15.023,
+      "validation_inference_seconds": 0.019,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.910778,
+        "macro_f1": 0.628297,
+        "weighted_f1": 0.908944,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.657277,
+            "recall": 0.631342,
+            "f1": 0.644048,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.295455,
+            "recall": 0.268734,
+            "f1": 0.281461,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.955881,
+            "recall": 0.962906,
+            "f1": 0.959381,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              560,
+              125,
+              202
+            ],
+            [
+              133,
+              208,
+              433
+            ],
+            [
+              159,
+              371,
+              13758
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.99066,
+        "macro_f1": 0.966155,
+        "weighted_f1": 0.990705,
+        "per_class_f1": {
+          "Olumsuz": 0.982059,
+          "Nötr": 0.921413,
+          "Olumlu": 0.994993
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.079882,
+        "macro_f1": 0.337858,
+        "per_class_f1": {
+          "Olumsuz": 0.338011,
+          "Nötr": 0.639952,
+          "Olumlu": 0.035612
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 371,
+        "Olumlu→Olumsuz": 159,
+        "Nötr→Olumlu": 433,
+        "Nötr→Olumsuz": 133,
+        "Olumsuz→Olumlu": 202,
+        "Olumsuz→Nötr": 125
+      }
+    },
+    {
+      "candidate_id": "G09-007",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "word×1+char×1",
+      "representation_blocks": [
+        {
+          "name": "word",
+          "weight": 1.0
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 239614,
+      "classifier": {
+        "family": "lr",
+        "C": 1.0,
+        "class_weight_power": 0.0
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 12.616,
+      "validation_inference_seconds": 0.019,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.92407,
+        "macro_f1": 0.620077,
+        "weighted_f1": 0.910899,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.762044,
+            "recall": 0.588501,
+            "f1": 0.664122,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.437722,
+            "recall": 0.158915,
+            "f1": 0.233175,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.940599,
+            "recall": 0.986352,
+            "f1": 0.962933,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              522,
+              45,
+              320
+            ],
+            [
+              81,
+              123,
+              570
+            ],
+            [
+              82,
+              113,
+              14093
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.957062,
+        "macro_f1": 0.792007,
+        "weighted_f1": 0.950495,
+        "per_class_f1": {
+          "Olumsuz": 0.860548,
+          "Nötr": 0.537015,
+          "Olumlu": 0.978457
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.032992,
+        "macro_f1": 0.17193,
+        "per_class_f1": {
+          "Olumsuz": 0.196426,
+          "Nötr": 0.30384,
+          "Olumlu": 0.015524
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 113,
+        "Olumlu→Olumsuz": 82,
+        "Nötr→Olumlu": 570,
+        "Nötr→Olumsuz": 81,
+        "Olumsuz→Olumlu": 320,
+        "Olumsuz→Nötr": 45
+      }
+    },
+    {
+      "candidate_id": "G09-008",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "word×1+char×1",
+      "representation_blocks": [
+        {
+          "name": "word",
+          "weight": 1.0
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 239614,
+      "classifier": {
+        "family": "lr",
+        "C": 1.0,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 19.826,
+      "validation_inference_seconds": 0.021,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.868707,
+        "macro_f1": 0.624349,
+        "weighted_f1": 0.888482,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.585594,
+            "recall": 0.70575,
+            "f1": 0.640082,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.217054,
+            "recall": 0.470284,
+            "f1": 0.297022,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.9744,
+            "recall": 0.900406,
+            "f1": 0.935943,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              626,
+              173,
+              88
+            ],
+            [
+              160,
+              364,
+              250
+            ],
+            [
+              283,
+              1140,
+              12865
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.928638,
+        "macro_f1": 0.820485,
+        "weighted_f1": 0.938285,
+        "per_class_f1": {
+          "Olumsuz": 0.882742,
+          "Nötr": 0.619738,
+          "Olumlu": 0.958975
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.059931,
+        "macro_f1": 0.196136,
+        "per_class_f1": {
+          "Olumsuz": 0.24266,
+          "Nötr": 0.322716,
+          "Olumlu": 0.023032
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 1140,
+        "Olumlu→Olumsuz": 283,
+        "Nötr→Olumlu": 250,
+        "Nötr→Olumsuz": 160,
+        "Olumsuz→Olumlu": 88,
+        "Olumsuz→Nötr": 173
+      }
+    },
+    {
+      "candidate_id": "G09-009",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "word",
+      "representation_blocks": [
+        {
+          "name": "word",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 77053,
+      "classifier": {
+        "family": "mnb",
+        "alpha": 0.01
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 0.141,
+      "validation_inference_seconds": 0.004,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.916735,
+        "macro_f1": 0.614723,
+        "weighted_f1": 0.908239,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.697055,
+            "recall": 0.560316,
+            "f1": 0.62125,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.346072,
+            "recall": 0.210594,
+            "f1": 0.261847,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.945547,
+            "recall": 0.977114,
+            "f1": 0.961071,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              497,
+              92,
+              298
+            ],
+            [
+              105,
+              163,
+              506
+            ],
+            [
+              111,
+              216,
+              13961
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.968713,
+        "macro_f1": 0.877627,
+        "weighted_f1": 0.96794,
+        "per_class_f1": {
+          "Olumsuz": 0.893004,
+          "Nötr": 0.755807,
+          "Olumlu": 0.984071
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.051978,
+        "macro_f1": 0.262904,
+        "per_class_f1": {
+          "Olumsuz": 0.271754,
+          "Nötr": 0.49396,
+          "Olumlu": 0.023
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 216,
+        "Olumlu→Olumsuz": 111,
+        "Nötr→Olumlu": 506,
+        "Nötr→Olumsuz": 105,
+        "Olumsuz→Olumlu": 298,
+        "Olumsuz→Nötr": 92
+      }
+    },
+    {
+      "candidate_id": "G09-010",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "word",
+      "representation_blocks": [
+        {
+          "name": "word",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 77053,
+      "classifier": {
+        "family": "mnb",
+        "alpha": 0.1
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 0.137,
+      "validation_inference_seconds": 0.004,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.919305,
+        "macro_f1": 0.588941,
+        "weighted_f1": 0.904625,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.698034,
+            "recall": 0.560316,
+            "f1": 0.621639,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.379032,
+            "recall": 0.121447,
+            "f1": 0.183953,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.938755,
+            "recall": 0.984812,
+            "f1": 0.961232,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              497,
+              53,
+              337
+            ],
+            [
+              99,
+              94,
+              581
+            ],
+            [
+              116,
+              101,
+              14071
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.9585,
+        "macro_f1": 0.827446,
+        "weighted_f1": 0.955815,
+        "per_class_f1": {
+          "Olumsuz": 0.85214,
+          "Nötr": 0.65148,
+          "Olumlu": 0.978719
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.039195,
+        "macro_f1": 0.238505,
+        "per_class_f1": {
+          "Olumsuz": 0.230501,
+          "Nötr": 0.467527,
+          "Olumlu": 0.017487
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 101,
+        "Olumlu→Olumsuz": 116,
+        "Nötr→Olumlu": 581,
+        "Nötr→Olumsuz": 99,
+        "Olumsuz→Olumlu": 337,
+        "Olumsuz→Nötr": 53
+      }
+    },
+    {
+      "candidate_id": "G09-011",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "word",
+      "representation_blocks": [
+        {
+          "name": "word",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 77053,
+      "classifier": {
+        "family": "mnb",
+        "alpha": 0.5
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 0.155,
+      "validation_inference_seconds": 0.004,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.911656,
+        "macro_f1": 0.475405,
+        "weighted_f1": 0.880768,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.816024,
+            "recall": 0.310034,
+            "f1": 0.449346,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.642857,
+            "recall": 0.011628,
+            "f1": 0.022843,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.913963,
+            "recall": 0.99776,
+            "f1": 0.954025,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              275,
+              2,
+              610
+            ],
+            [
+              33,
+              9,
+              732
+            ],
+            [
+              29,
+              3,
+              14256
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.928382,
+        "macro_f1": 0.597239,
+        "weighted_f1": 0.907591,
+        "per_class_f1": {
+          "Olumsuz": 0.67541,
+          "Nötr": 0.153495,
+          "Olumlu": 0.962811
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.016726,
+        "macro_f1": 0.121834,
+        "per_class_f1": {
+          "Olumsuz": 0.226064,
+          "Nötr": 0.130652,
+          "Olumlu": 0.008786
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 3,
+        "Olumlu→Olumsuz": 29,
+        "Nötr→Olumlu": 732,
+        "Nötr→Olumsuz": 33,
+        "Olumsuz→Olumlu": 610,
+        "Olumsuz→Nötr": 2
+      }
+    },
+    {
+      "candidate_id": "G09-012",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "word",
+      "representation_blocks": [
+        {
+          "name": "word",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 77053,
+      "classifier": {
+        "family": "cnb",
+        "alpha": 0.1
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 0.154,
+      "validation_inference_seconds": 0.005,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.872092,
+        "macro_f1": 0.599115,
+        "weighted_f1": 0.887091,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.438107,
+            "recall": 0.81398,
+            "f1": 0.569625,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.247911,
+            "recall": 0.344961,
+            "f1": 0.288493,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.977011,
+            "recall": 0.904255,
+            "f1": 0.939227,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              722,
+              103,
+              62
+            ],
+            [
+              265,
+              267,
+              242
+            ],
+            [
+              661,
+              707,
+              12920
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.912094,
+        "macro_f1": 0.749684,
+        "weighted_f1": 0.921561,
+        "per_class_f1": {
+          "Olumsuz": 0.709584,
+          "Nötr": 0.586635,
+          "Olumlu": 0.952831
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.040002,
+        "macro_f1": 0.150569,
+        "per_class_f1": {
+          "Olumsuz": 0.139959,
+          "Nötr": 0.298142,
+          "Olumlu": 0.013604
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 707,
+        "Olumlu→Olumsuz": 661,
+        "Nötr→Olumlu": 242,
+        "Nötr→Olumsuz": 265,
+        "Olumsuz→Olumlu": 62,
+        "Olumsuz→Nötr": 103
+      }
+    },
+    {
+      "candidate_id": "G09-013",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "word",
+      "representation_blocks": [
+        {
+          "name": "word",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 77053,
+      "classifier": {
+        "family": "cnb",
+        "alpha": 0.5
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 0.149,
+      "validation_inference_seconds": 0.005,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.896984,
+        "macro_f1": 0.617775,
+        "weighted_f1": 0.901537,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.49894,
+            "recall": 0.795941,
+            "f1": 0.61338,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.297372,
+            "recall": 0.277778,
+            "f1": 0.287241,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.969155,
+            "recall": 0.9368,
+            "f1": 0.952703,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              706,
+              75,
+              106
+            ],
+            [
+              239,
+              215,
+              320
+            ],
+            [
+              470,
+              433,
+              13385
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.922173,
+        "macro_f1": 0.750315,
+        "weighted_f1": 0.927474,
+        "per_class_f1": {
+          "Olumsuz": 0.720457,
+          "Nötr": 0.570877,
+          "Olumlu": 0.95961
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.025189,
+        "macro_f1": 0.13254,
+        "per_class_f1": {
+          "Olumsuz": 0.107077,
+          "Nötr": 0.283636,
+          "Olumlu": 0.006907
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 433,
+        "Olumlu→Olumsuz": 470,
+        "Nötr→Olumlu": 320,
+        "Nötr→Olumsuz": 239,
+        "Olumsuz→Olumlu": 106,
+        "Olumsuz→Nötr": 75
+      }
+    },
+    {
+      "candidate_id": "G09-014",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "word",
+      "representation_blocks": [
+        {
+          "name": "word",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 77053,
+      "classifier": {
+        "family": "cnb",
+        "alpha": 1.0
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 0.141,
+      "validation_inference_seconds": 0.005,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.91128,
+        "macro_f1": 0.611655,
+        "weighted_f1": 0.906132,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.558979,
+            "recall": 0.715896,
+            "f1": 0.627781,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.348946,
+            "recall": 0.192506,
+            "f1": 0.248127,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.95579,
+            "recall": 0.962346,
+            "f1": 0.959057,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              635,
+              54,
+              198
+            ],
+            [
+              187,
+              149,
+              438
+            ],
+            [
+              314,
+              224,
+              13750
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.935277,
+        "macro_f1": 0.749017,
+        "weighted_f1": 0.934384,
+        "per_class_f1": {
+          "Olumsuz": 0.753101,
+          "Nötr": 0.526232,
+          "Olumlu": 0.967718
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.023997,
+        "macro_f1": 0.137362,
+        "per_class_f1": {
+          "Olumsuz": 0.12532,
+          "Nötr": 0.278105,
+          "Olumlu": 0.008661
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 224,
+        "Olumlu→Olumsuz": 314,
+        "Nötr→Olumlu": 438,
+        "Nötr→Olumsuz": 187,
+        "Olumsuz→Olumlu": 198,
+        "Olumsuz→Nötr": 54
+      }
+    },
+    {
+      "candidate_id": "G09-015",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "char",
+      "representation_blocks": [
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 162561,
+      "classifier": {
+        "family": "cnb",
+        "alpha": 0.1
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 0.215,
+      "validation_inference_seconds": 0.019,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.847263,
+        "macro_f1": 0.557993,
+        "weighted_f1": 0.868412,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.351364,
+            "recall": 0.842165,
+            "f1": 0.495851,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.225937,
+            "recall": 0.288114,
+            "f1": 0.253265,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.977174,
+            "recall": 0.87787,
+            "f1": 0.924864,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              747,
+              71,
+              69
+            ],
+            [
+              327,
+              223,
+              224
+            ],
+            [
+              1052,
+              693,
+              12543
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.871857,
+        "macro_f1": 0.649469,
+        "weighted_f1": 0.888682,
+        "per_class_f1": {
+          "Olumsuz": 0.571707,
+          "Nötr": 0.444315,
+          "Olumlu": 0.932384
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.024594,
+        "macro_f1": 0.091476,
+        "per_class_f1": {
+          "Olumsuz": 0.075856,
+          "Nötr": 0.19105,
+          "Olumlu": 0.00752
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 693,
+        "Olumlu→Olumsuz": 1052,
+        "Nötr→Olumlu": 224,
+        "Nötr→Olumsuz": 327,
+        "Olumsuz→Olumlu": 69,
+        "Olumsuz→Nötr": 71
+      }
+    },
+    {
+      "candidate_id": "G09-016",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "char",
+      "representation_blocks": [
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 162561,
+      "classifier": {
+        "family": "cnb",
+        "alpha": 0.5
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 0.197,
+      "validation_inference_seconds": 0.019,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.898991,
+        "macro_f1": 0.584889,
+        "weighted_f1": 0.896565,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.489857,
+            "recall": 0.735062,
+            "f1": 0.587917,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.291111,
+            "recall": 0.169251,
+            "f1": 0.214052,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.956733,
+            "recall": 0.948698,
+            "f1": 0.952699,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              652,
+              39,
+              196
+            ],
+            [
+              226,
+              131,
+              417
+            ],
+            [
+              453,
+              280,
+              13555
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.911677,
+        "macro_f1": 0.654616,
+        "weighted_f1": 0.910624,
+        "per_class_f1": {
+          "Olumsuz": 0.645871,
+          "Nötr": 0.361197,
+          "Olumlu": 0.95678
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.012686,
+        "macro_f1": 0.069727,
+        "per_class_f1": {
+          "Olumsuz": 0.057954,
+          "Nötr": 0.147145,
+          "Olumlu": 0.004081
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 280,
+        "Olumlu→Olumsuz": 453,
+        "Nötr→Olumlu": 417,
+        "Nötr→Olumsuz": 226,
+        "Olumsuz→Olumlu": 196,
+        "Olumsuz→Nötr": 39
+      }
+    },
+    {
+      "candidate_id": "G09-017",
+      "is_reference": false,
+      "stage": "S1",
+      "note": "",
+      "representation": "char",
+      "representation_blocks": [
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 162561,
+      "classifier": {
+        "family": "cnb",
+        "alpha": 1.0
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 0.203,
+      "validation_inference_seconds": 0.018,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.907643,
+        "macro_f1": 0.539549,
+        "weighted_f1": 0.890648,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.609329,
+            "recall": 0.471251,
+            "f1": 0.531469,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.304147,
+            "recall": 0.085271,
+            "f1": 0.133199,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.929948,
+            "recall": 0.979283,
+            "f1": 0.953978,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              418,
+              16,
+              453
+            ],
+            [
+              107,
+              66,
+              601
+            ],
+            [
+              161,
+              135,
+              13992
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.917268,
+        "macro_f1": 0.587616,
+        "weighted_f1": 0.902266,
+        "per_class_f1": {
+          "Olumsuz": 0.613003,
+          "Nötr": 0.191147,
+          "Olumlu": 0.958696
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.009625,
+        "macro_f1": 0.048067,
+        "per_class_f1": {
+          "Olumsuz": 0.081534,
+          "Nötr": 0.057948,
+          "Olumlu": 0.004718
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 135,
+        "Olumlu→Olumsuz": 161,
+        "Nötr→Olumlu": 601,
+        "Nötr→Olumsuz": 107,
+        "Olumsuz→Olumlu": 453,
+        "Olumsuz→Nötr": 16
+      }
+    },
+    {
+      "candidate_id": "G09-018",
+      "is_reference": false,
+      "stage": "S2",
+      "note": "",
+      "representation": "word_1_3",
+      "representation_blocks": [
+        {
+          "name": "word_1_3",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 126566,
+      "classifier": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 2.518,
+      "validation_inference_seconds": 0.003,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.909336,
+        "macro_f1": 0.628115,
+        "weighted_f1": 0.908142,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.658169,
+            "recall": 0.640361,
+            "f1": 0.649143,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.285322,
+            "recall": 0.268734,
+            "f1": 0.27678,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.956119,
+            "recall": 0.960736,
+            "f1": 0.958422,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              568,
+              127,
+              192
+            ],
+            [
+              128,
+              208,
+              438
+            ],
+            [
+              167,
+              394,
+              13727
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.988268,
+        "macro_f1": 0.957699,
+        "weighted_f1": 0.988376,
+        "per_class_f1": {
+          "Olumsuz": 0.969639,
+          "Nötr": 0.909658,
+          "Olumlu": 0.993799
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.078932,
+        "macro_f1": 0.329584,
+        "per_class_f1": {
+          "Olumsuz": 0.320496,
+          "Nötr": 0.632878,
+          "Olumlu": 0.035377
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 394,
+        "Olumlu→Olumsuz": 167,
+        "Nötr→Olumlu": 438,
+        "Nötr→Olumsuz": 128,
+        "Olumsuz→Olumlu": 192,
+        "Olumsuz→Nötr": 127
+      }
+    },
+    {
+      "candidate_id": "G09-019",
+      "is_reference": false,
+      "stage": "S2",
+      "note": "",
+      "representation": "word_df1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 321255,
+      "classifier": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 3.27,
+      "validation_inference_seconds": 0.003,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.914227,
+        "macro_f1": 0.634406,
+        "weighted_f1": 0.911044,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.67215,
+            "recall": 0.64487,
+            "f1": 0.658228,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.314063,
+            "recall": 0.25969,
+            "f1": 0.2843,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.955042,
+            "recall": 0.966405,
+            "f1": 0.96069,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              572,
+              116,
+              199
+            ],
+            [
+              122,
+              201,
+              451
+            ],
+            [
+              157,
+              323,
+              13808
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.991238,
+        "macro_f1": 0.967928,
+        "weighted_f1": 0.99124,
+        "per_class_f1": {
+          "Olumsuz": 0.98219,
+          "Nötr": 0.926275,
+          "Olumlu": 0.995319
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.077011,
+        "macro_f1": 0.333522,
+        "per_class_f1": {
+          "Olumsuz": 0.323962,
+          "Nötr": 0.641975,
+          "Olumlu": 0.034629
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 323,
+        "Olumlu→Olumsuz": 157,
+        "Nötr→Olumlu": 451,
+        "Nötr→Olumsuz": 122,
+        "Olumsuz→Olumlu": 199,
+        "Olumsuz→Nötr": 116
+      }
+    },
+    {
+      "candidate_id": "G09-020",
+      "is_reference": false,
+      "stage": "S2",
+      "note": "",
+      "representation": "char_wb_2_5",
+      "representation_blocks": [
+        {
+          "name": "char_wb_2_5",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 84338,
+      "classifier": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 11.991,
+      "validation_inference_seconds": 0.015,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.899304,
+        "macro_f1": 0.621857,
+        "weighted_f1": 0.903251,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.594737,
+            "recall": 0.636979,
+            "f1": 0.615133,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.271168,
+            "recall": 0.326873,
+            "f1": 0.296426,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.961538,
+            "recall": 0.946599,
+            "f1": 0.95401,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              565,
+              150,
+              172
+            ],
+            [
+              152,
+              253,
+              369
+            ],
+            [
+              233,
+              530,
+              13525
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.955987,
+        "macro_f1": 0.842119,
+        "weighted_f1": 0.957637,
+        "per_class_f1": {
+          "Olumsuz": 0.868655,
+          "Nötr": 0.67949,
+          "Olumlu": 0.978212
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.056683,
+        "macro_f1": 0.220262,
+        "per_class_f1": {
+          "Olumsuz": 0.253522,
+          "Nötr": 0.383064,
+          "Olumlu": 0.024202
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 530,
+        "Olumlu→Olumsuz": 233,
+        "Nötr→Olumlu": 369,
+        "Nötr→Olumsuz": 152,
+        "Olumsuz→Olumlu": 172,
+        "Olumsuz→Nötr": 150
+      }
+    },
+    {
+      "candidate_id": "G09-021",
+      "is_reference": false,
+      "stage": "S2",
+      "note": "",
+      "representation": "word_df1×1+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 1.0
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 20.39,
+      "validation_inference_seconds": 0.021,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.912596,
+        "macro_f1": 0.628174,
+        "weighted_f1": 0.909595,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.663484,
+            "recall": 0.626832,
+            "f1": 0.644638,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.304878,
+            "recall": 0.258398,
+            "f1": 0.27972,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.954618,
+            "recall": 0.965775,
+            "f1": 0.960164,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              556,
+              119,
+              212
+            ],
+            [
+              130,
+              200,
+              444
+            ],
+            [
+              152,
+              337,
+              13799
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.99234,
+        "macro_f1": 0.971872,
+        "weighted_f1": 0.992343,
+        "per_class_f1": {
+          "Olumsuz": 0.985871,
+          "Nötr": 0.933832,
+          "Olumlu": 0.995912
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.079744,
+        "macro_f1": 0.343698,
+        "per_class_f1": {
+          "Olumsuz": 0.341233,
+          "Nötr": 0.654112,
+          "Olumlu": 0.035748
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 337,
+        "Olumlu→Olumsuz": 152,
+        "Nötr→Olumlu": 444,
+        "Nötr→Olumsuz": 130,
+        "Olumsuz→Olumlu": 212,
+        "Olumsuz→Nötr": 119
+      }
+    },
+    {
+      "candidate_id": "G09-022",
+      "is_reference": false,
+      "stage": "S2",
+      "note": "",
+      "representation": "word_df1×1+char×0.5",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 1.0
+        },
+        {
+          "name": "char",
+          "weight": 0.5
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 16.822,
+      "validation_inference_seconds": 0.022,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.91523,
+        "macro_f1": 0.637465,
+        "weighted_f1": 0.912372,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.669402,
+            "recall": 0.643743,
+            "f1": 0.656322,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.321593,
+            "recall": 0.271318,
+            "f1": 0.294324,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.956588,
+            "recall": 0.966965,
+            "f1": 0.961749,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              571,
+              119,
+              197
+            ],
+            [
+              134,
+              210,
+              430
+            ],
+            [
+              148,
+              324,
+              13816
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.99156,
+        "macro_f1": 0.969117,
+        "weighted_f1": 0.991567,
+        "per_class_f1": {
+          "Olumsuz": 0.983377,
+          "Nötr": 0.928483,
+          "Olumlu": 0.995491
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.07633,
+        "macro_f1": 0.331652,
+        "per_class_f1": {
+          "Olumsuz": 0.327055,
+          "Nötr": 0.634159,
+          "Olumlu": 0.033742
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 324,
+        "Olumlu→Olumsuz": 148,
+        "Nötr→Olumlu": 430,
+        "Nötr→Olumsuz": 134,
+        "Olumsuz→Olumlu": 197,
+        "Olumsuz→Nötr": 119
+      }
+    },
+    {
+      "candidate_id": "G09-023",
+      "is_reference": false,
+      "stage": "S2",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 15.021,
+      "validation_inference_seconds": 0.022,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.912722,
+        "macro_f1": 0.639425,
+        "weighted_f1": 0.911197,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.660422,
+            "recall": 0.635851,
+            "f1": 0.647904,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.323077,
+            "recall": 0.29845,
+            "f1": 0.310275,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.957024,
+            "recall": 0.963186,
+            "f1": 0.960095,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              564,
+              117,
+              206
+            ],
+            [
+              131,
+              231,
+              412
+            ],
+            [
+              159,
+              367,
+              13762
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.988362,
+        "macro_f1": 0.958018,
+        "weighted_f1": 0.98842,
+        "per_class_f1": {
+          "Olumsuz": 0.972385,
+          "Nötr": 0.907895,
+          "Olumlu": 0.993774
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.07564,
+        "macro_f1": 0.318593,
+        "per_class_f1": {
+          "Olumsuz": 0.324481,
+          "Nötr": 0.59762,
+          "Olumlu": 0.033679
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 367,
+        "Olumlu→Olumsuz": 159,
+        "Nötr→Olumlu": 412,
+        "Nötr→Olumsuz": 131,
+        "Olumsuz→Olumlu": 206,
+        "Olumsuz→Nötr": 117
+      }
+    },
+    {
+      "candidate_id": "G09-024",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 0.1,
+        "class_weight_power": 0.5
+      },
+      "class_weights": {
+        "Olumsuz": 2.45033,
+        "Nötr": 2.62119,
+        "Olumlu": 0.609949
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 2.547,
+      "validation_inference_seconds": 0.022,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.922378,
+        "macro_f1": 0.625126,
+        "weighted_f1": 0.911937,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.692584,
+            "recall": 0.652762,
+            "f1": 0.672084,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.398204,
+            "recall": 0.171835,
+            "f1": 0.240072,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.947222,
+            "recall": 0.979773,
+            "f1": 0.963223,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              579,
+              47,
+              261
+            ],
+            [
+              122,
+              133,
+              519
+            ],
+            [
+              135,
+              154,
+              13999
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.952183,
+        "macro_f1": 0.777622,
+        "weighted_f1": 0.946642,
+        "per_class_f1": {
+          "Olumsuz": 0.834545,
+          "Nötr": 0.521723,
+          "Olumlu": 0.976597
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.029805,
+        "macro_f1": 0.152496,
+        "per_class_f1": {
+          "Olumsuz": 0.162461,
+          "Nötr": 0.281651,
+          "Olumlu": 0.013374
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 154,
+        "Olumlu→Olumsuz": 135,
+        "Nötr→Olumlu": 519,
+        "Nötr→Olumsuz": 122,
+        "Olumsuz→Olumlu": 261,
+        "Olumsuz→Nötr": 47
+      }
+    },
+    {
+      "candidate_id": "G09-025",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 0.1,
+        "class_weight_power": 0.75
+      },
+      "class_weights": {
+        "Olumsuz": 3.835631,
+        "Nötr": 4.24373,
+        "Olumlu": 0.476365
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 2.889,
+      "validation_inference_seconds": 0.022,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.918427,
+        "macro_f1": 0.641942,
+        "weighted_f1": 0.913556,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.666667,
+            "recall": 0.685457,
+            "f1": 0.675931,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.35272,
+            "recall": 0.242894,
+            "f1": 0.287682,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.955047,
+            "recall": 0.969485,
+            "f1": 0.962212,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              608,
+              74,
+              205
+            ],
+            [
+              139,
+              188,
+              447
+            ],
+            [
+              165,
+              271,
+              13852
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.958029,
+        "macro_f1": 0.828319,
+        "weighted_f1": 0.956449,
+        "per_class_f1": {
+          "Olumsuz": 0.860326,
+          "Nötr": 0.645382,
+          "Olumlu": 0.979249
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.039602,
+        "macro_f1": 0.186377,
+        "per_class_f1": {
+          "Olumsuz": 0.184395,
+          "Nötr": 0.3577,
+          "Olumlu": 0.017037
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 271,
+        "Olumlu→Olumsuz": 165,
+        "Nötr→Olumlu": 447,
+        "Nötr→Olumsuz": 139,
+        "Olumsuz→Olumlu": 205,
+        "Olumsuz→Nötr": 74
+      }
+    },
+    {
+      "candidate_id": "G09-026",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 0.1,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 3.501,
+      "validation_inference_seconds": 0.019,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.912346,
+        "macro_f1": 0.647415,
+        "weighted_f1": 0.912572,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.648168,
+            "recall": 0.697858,
+            "f1": 0.672096,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.313907,
+            "recall": 0.306202,
+            "f1": 0.310007,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.961795,
+            "recall": 0.958497,
+            "f1": 0.960143,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              619,
+              108,
+              160
+            ],
+            [
+              153,
+              237,
+              384
+            ],
+            [
+              183,
+              410,
+              13695
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.958338,
+        "macro_f1": 0.847876,
+        "weighted_f1": 0.959015,
+        "per_class_f1": {
+          "Olumsuz": 0.873813,
+          "Nötr": 0.691007,
+          "Olumlu": 0.978806
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.045992,
+        "macro_f1": 0.200461,
+        "per_class_f1": {
+          "Olumsuz": 0.201717,
+          "Nötr": 0.381,
+          "Olumlu": 0.018663
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 410,
+        "Olumlu→Olumsuz": 183,
+        "Nötr→Olumlu": 384,
+        "Nötr→Olumsuz": 153,
+        "Olumsuz→Olumlu": 160,
+        "Olumsuz→Nötr": 108
+      }
+    },
+    {
+      "candidate_id": "G09-027",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 0.25,
+        "class_weight_power": 0.5
+      },
+      "class_weights": {
+        "Olumsuz": 2.45033,
+        "Nötr": 2.62119,
+        "Olumlu": 0.609949
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 3.492,
+      "validation_inference_seconds": 0.023,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.922001,
+        "macro_f1": 0.631616,
+        "weighted_f1": 0.913448,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.688172,
+            "recall": 0.64938,
+            "f1": 0.668213,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.381773,
+            "recall": 0.200258,
+            "f1": 0.262712,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.950224,
+            "recall": 0.978024,
+            "f1": 0.963924,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              576,
+              69,
+              242
+            ],
+            [
+              129,
+              155,
+              490
+            ],
+            [
+              132,
+              182,
+              13974
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.972235,
+        "macro_f1": 0.885402,
+        "weighted_f1": 0.970804,
+        "per_class_f1": {
+          "Olumsuz": 0.917026,
+          "Nötr": 0.753263,
+          "Olumlu": 0.985916
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.050234,
+        "macro_f1": 0.253786,
+        "per_class_f1": {
+          "Olumsuz": 0.248813,
+          "Nötr": 0.490551,
+          "Olumlu": 0.021992
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 182,
+        "Olumlu→Olumsuz": 132,
+        "Nötr→Olumlu": 490,
+        "Nötr→Olumsuz": 129,
+        "Olumsuz→Olumlu": 242,
+        "Olumsuz→Nötr": 69
+      }
+    },
+    {
+      "candidate_id": "G09-028",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 0.25,
+        "class_weight_power": 0.75
+      },
+      "class_weights": {
+        "Olumsuz": 3.835631,
+        "Nötr": 4.24373,
+        "Olumlu": 0.476365
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 4.748,
+      "validation_inference_seconds": 0.022,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.9178,
+        "macro_f1": 0.642249,
+        "weighted_f1": 0.913902,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.659551,
+            "recall": 0.661781,
+            "f1": 0.660664,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.35274,
+            "recall": 0.26615,
+            "f1": 0.303387,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.956477,
+            "recall": 0.968995,
+            "f1": 0.962695,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              587,
+              98,
+              202
+            ],
+            [
+              140,
+              206,
+              428
+            ],
+            [
+              163,
+              280,
+              13845
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.974694,
+        "macro_f1": 0.903319,
+        "weighted_f1": 0.974337,
+        "per_class_f1": {
+          "Olumsuz": 0.924291,
+          "Nötr": 0.798717,
+          "Olumlu": 0.986948
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.056894,
+        "macro_f1": 0.26107,
+        "per_class_f1": {
+          "Olumsuz": 0.263627,
+          "Nötr": 0.49533,
+          "Olumlu": 0.024253
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 280,
+        "Olumlu→Olumsuz": 163,
+        "Nötr→Olumlu": 428,
+        "Nötr→Olumsuz": 140,
+        "Olumsuz→Olumlu": 202,
+        "Olumsuz→Nötr": 98
+      }
+    },
+    {
+      "candidate_id": "G09-029",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 0.25,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 6.197,
+      "validation_inference_seconds": 0.023,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.91291,
+        "macro_f1": 0.646228,
+        "weighted_f1": 0.912674,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.651613,
+            "recall": 0.683202,
+            "f1": 0.667034,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.317631,
+            "recall": 0.30491,
+            "f1": 0.31114,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.960913,
+            "recall": 0.960106,
+            "f1": 0.96051,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              606,
+              116,
+              165
+            ],
+            [
+              145,
+              236,
+              393
+            ],
+            [
+              179,
+              391,
+              13718
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.973229,
+        "macro_f1": 0.904914,
+        "weighted_f1": 0.973704,
+        "per_class_f1": {
+          "Olumsuz": 0.92363,
+          "Nötr": 0.805181,
+          "Olumlu": 0.985932
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.060319,
+        "macro_f1": 0.258686,
+        "per_class_f1": {
+          "Olumsuz": 0.256596,
+          "Nötr": 0.494041,
+          "Olumlu": 0.025422
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 391,
+        "Olumlu→Olumsuz": 179,
+        "Nötr→Olumlu": 393,
+        "Nötr→Olumsuz": 145,
+        "Olumsuz→Olumlu": 165,
+        "Olumsuz→Nötr": 116
+      }
+    },
+    {
+      "candidate_id": "G09-030",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 0.5,
+        "class_weight_power": 0.5
+      },
+      "class_weights": {
+        "Olumsuz": 2.45033,
+        "Nötr": 2.62119,
+        "Olumlu": 0.609949
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 5.032,
+      "validation_inference_seconds": 0.023,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.920183,
+        "macro_f1": 0.630104,
+        "weighted_f1": 0.912687,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.68,
+            "recall": 0.632469,
+            "f1": 0.655374,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.366228,
+            "recall": 0.215762,
+            "f1": 0.271545,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.950914,
+            "recall": 0.976204,
+            "f1": 0.963393,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              561,
+              84,
+              242
+            ],
+            [
+              129,
+              167,
+              478
+            ],
+            [
+              135,
+              205,
+              13948
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.983188,
+        "macro_f1": 0.934265,
+        "weighted_f1": 0.982711,
+        "per_class_f1": {
+          "Olumsuz": 0.954518,
+          "Nötr": 0.857014,
+          "Olumlu": 0.991264
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.063005,
+        "macro_f1": 0.304161,
+        "per_class_f1": {
+          "Olumsuz": 0.299144,
+          "Nötr": 0.585469,
+          "Olumlu": 0.027871
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 205,
+        "Olumlu→Olumsuz": 135,
+        "Nötr→Olumlu": 478,
+        "Nötr→Olumsuz": 129,
+        "Olumsuz→Olumlu": 242,
+        "Olumsuz→Nötr": 84
+      }
+    },
+    {
+      "candidate_id": "G09-031",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 0.5,
+        "class_weight_power": 0.75
+      },
+      "class_weights": {
+        "Olumsuz": 3.835631,
+        "Nötr": 4.24373,
+        "Olumlu": 0.476365
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 7.242,
+      "validation_inference_seconds": 0.022,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.915731,
+        "macro_f1": 0.632801,
+        "weighted_f1": 0.911753,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.658169,
+            "recall": 0.640361,
+            "f1": 0.649143,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.329983,
+            "recall": 0.254522,
+            "f1": 0.287381,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.955207,
+            "recall": 0.968645,
+            "f1": 0.961879,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              568,
+              105,
+              214
+            ],
+            [
+              142,
+              197,
+              435
+            ],
+            [
+              153,
+              295,
+              13840
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.983873,
+        "macro_f1": 0.939883,
+        "weighted_f1": 0.983759,
+        "per_class_f1": {
+          "Olumsuz": 0.956449,
+          "Nötr": 0.871678,
+          "Olumlu": 0.99152
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.068142,
+        "macro_f1": 0.307082,
+        "per_class_f1": {
+          "Olumsuz": 0.307306,
+          "Nötr": 0.584297,
+          "Olumlu": 0.029641
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 295,
+        "Olumlu→Olumsuz": 153,
+        "Nötr→Olumlu": 435,
+        "Nötr→Olumsuz": 142,
+        "Olumsuz→Olumlu": 214,
+        "Olumsuz→Nötr": 105
+      }
+    },
+    {
+      "candidate_id": "G09-032",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 0.5,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 10.161,
+      "validation_inference_seconds": 0.023,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.912471,
+        "macro_f1": 0.641379,
+        "weighted_f1": 0.911748,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.653499,
+            "recall": 0.652762,
+            "f1": 0.65313,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.317997,
+            "recall": 0.303618,
+            "f1": 0.310641,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.959159,
+            "recall": 0.961576,
+            "f1": 0.960366,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              579,
+              120,
+              188
+            ],
+            [
+              142,
+              235,
+              397
+            ],
+            [
+              165,
+              384,
+              13739
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.982314,
+        "macro_f1": 0.936958,
+        "weighted_f1": 0.982497,
+        "per_class_f1": {
+          "Olumsuz": 0.952156,
+          "Nötr": 0.86815,
+          "Olumlu": 0.990569
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.069843,
+        "macro_f1": 0.295579,
+        "per_class_f1": {
+          "Olumsuz": 0.299026,
+          "Nötr": 0.557509,
+          "Olumlu": 0.030203
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 384,
+        "Olumlu→Olumsuz": 165,
+        "Nötr→Olumlu": 397,
+        "Nötr→Olumsuz": 142,
+        "Olumsuz→Olumlu": 188,
+        "Olumsuz→Nötr": 120
+      }
+    },
+    {
+      "candidate_id": "G09-033",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 0.5
+      },
+      "class_weights": {
+        "Olumsuz": 2.45033,
+        "Nötr": 2.62119,
+        "Olumlu": 0.609949
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 8.272,
+      "validation_inference_seconds": 0.021,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.918804,
+        "macro_f1": 0.627693,
+        "weighted_f1": 0.911943,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.679852,
+            "recall": 0.620068,
+            "f1": 0.648585,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.348884,
+            "recall": 0.222222,
+            "f1": 0.271507,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.951185,
+            "recall": 0.975084,
+            "f1": 0.962986,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              550,
+              96,
+              241
+            ],
+            [
+              128,
+              172,
+              474
+            ],
+            [
+              131,
+              225,
+              13932
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.989853,
+        "macro_f1": 0.961423,
+        "weighted_f1": 0.989672,
+        "per_class_f1": {
+          "Olumsuz": 0.976211,
+          "Nötr": 0.913422,
+          "Olumlu": 0.994635
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.071049,
+        "macro_f1": 0.33373,
+        "per_class_f1": {
+          "Olumsuz": 0.327626,
+          "Nötr": 0.641915,
+          "Olumlu": 0.031649
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 225,
+        "Olumlu→Olumsuz": 131,
+        "Nötr→Olumlu": 474,
+        "Nötr→Olumsuz": 128,
+        "Olumsuz→Olumlu": 241,
+        "Olumsuz→Nötr": 96
+      }
+    },
+    {
+      "candidate_id": "G09-034",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 1.0,
+        "class_weight_power": 0.75
+      },
+      "class_weights": {
+        "Olumsuz": 3.835631,
+        "Nötr": 4.24373,
+        "Olumlu": 0.476365
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 11.332,
+      "validation_inference_seconds": 0.023,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.915418,
+        "macro_f1": 0.632741,
+        "weighted_f1": 0.91128,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.673519,
+            "recall": 0.627959,
+            "f1": 0.649942,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.326733,
+            "recall": 0.255814,
+            "f1": 0.286957,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.953775,
+            "recall": 0.968995,
+            "f1": 0.961325,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              557,
+              106,
+              224
+            ],
+            [
+              129,
+              198,
+              447
+            ],
+            [
+              141,
+              302,
+              13845
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.989437,
+        "macro_f1": 0.960859,
+        "weighted_f1": 0.98937,
+        "per_class_f1": {
+          "Olumsuz": 0.974994,
+          "Nötr": 0.913197,
+          "Olumlu": 0.994386
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.074019,
+        "macro_f1": 0.328118,
+        "per_class_f1": {
+          "Olumsuz": 0.325052,
+          "Nötr": 0.62624,
+          "Olumlu": 0.033061
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 302,
+        "Olumlu→Olumsuz": 141,
+        "Nötr→Olumlu": 447,
+        "Nötr→Olumsuz": 129,
+        "Olumsuz→Olumlu": 224,
+        "Olumsuz→Nötr": 106
+      }
+    },
+    {
+      "candidate_id": "G09-035",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "lr",
+        "C": 1.0,
+        "class_weight_power": 0.5
+      },
+      "class_weights": {
+        "Olumsuz": 2.45033,
+        "Nötr": 2.62119,
+        "Olumlu": 0.609949
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 30.434,
+      "validation_inference_seconds": 0.029,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.911468,
+        "macro_f1": 0.646559,
+        "weighted_f1": 0.911656,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.665198,
+            "recall": 0.680947,
+            "f1": 0.672981,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.307494,
+            "recall": 0.307494,
+            "f1": 0.307494,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.959907,
+            "recall": 0.958497,
+            "f1": 0.959202,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              604,
+              106,
+              177
+            ],
+            [
+              141,
+              238,
+              395
+            ],
+            [
+              163,
+              430,
+              13695
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.962706,
+        "macro_f1": 0.866541,
+        "weighted_f1": 0.96338,
+        "per_class_f1": {
+          "Olumsuz": 0.886926,
+          "Nötr": 0.732052,
+          "Olumlu": 0.980643
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.051238,
+        "macro_f1": 0.219982,
+        "per_class_f1": {
+          "Olumsuz": 0.213945,
+          "Nötr": 0.424558,
+          "Olumlu": 0.021441
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 430,
+        "Olumlu→Olumsuz": 163,
+        "Nötr→Olumlu": 395,
+        "Nötr→Olumsuz": 141,
+        "Olumsuz→Olumlu": 177,
+        "Olumsuz→Nötr": 106
+      }
+    },
+    {
+      "candidate_id": "G09-036",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "lr",
+        "C": 1.0,
+        "class_weight_power": 0.75
+      },
+      "class_weights": {
+        "Olumsuz": 3.835631,
+        "Nötr": 4.24373,
+        "Olumlu": 0.476365
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 27.926,
+      "validation_inference_seconds": 0.031,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.890087,
+        "macro_f1": 0.64175,
+        "weighted_f1": 0.901129,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.615836,
+            "recall": 0.710259,
+            "f1": 0.659686,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.255704,
+            "recall": 0.419897,
+            "f1": 0.317848,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.969681,
+            "recall": 0.926722,
+            "f1": 0.947715,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              630,
+              143,
+              114
+            ],
+            [
+              149,
+              325,
+              300
+            ],
+            [
+              244,
+              803,
+              13241
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.947641,
+        "macro_f1": 0.844214,
+        "weighted_f1": 0.952092,
+        "per_class_f1": {
+          "Olumsuz": 0.877723,
+          "Nötr": 0.683683,
+          "Olumlu": 0.971234
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.057554,
+        "macro_f1": 0.202464,
+        "per_class_f1": {
+          "Olumsuz": 0.218037,
+          "Nötr": 0.365835,
+          "Olumlu": 0.023519
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 803,
+        "Olumlu→Olumsuz": 244,
+        "Nötr→Olumlu": 300,
+        "Nötr→Olumsuz": 149,
+        "Olumsuz→Olumlu": 114,
+        "Olumsuz→Nötr": 143
+      }
+    },
+    {
+      "candidate_id": "G09-037",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "lr",
+        "C": 2.0,
+        "class_weight_power": 0.5
+      },
+      "class_weights": {
+        "Olumsuz": 2.45033,
+        "Nötr": 2.62119,
+        "Olumlu": 0.609949
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 42.434,
+      "validation_inference_seconds": 0.031,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.91222,
+        "macro_f1": 0.64579,
+        "weighted_f1": 0.91188,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.664779,
+            "recall": 0.661781,
+            "f1": 0.663277,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.317523,
+            "recall": 0.31137,
+            "f1": 0.314416,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.959041,
+            "recall": 0.960316,
+            "f1": 0.959678,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              587,
+              109,
+              191
+            ],
+            [
+              138,
+              241,
+              395
+            ],
+            [
+              158,
+              409,
+              13721
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.974654,
+        "macro_f1": 0.911356,
+        "weighted_f1": 0.975114,
+        "per_class_f1": {
+          "Olumsuz": 0.927996,
+          "Nötr": 0.81962,
+          "Olumlu": 0.986453
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.062434,
+        "macro_f1": 0.265566,
+        "per_class_f1": {
+          "Olumsuz": 0.264719,
+          "Nötr": 0.505204,
+          "Olumlu": 0.026775
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 409,
+        "Olumlu→Olumsuz": 158,
+        "Nötr→Olumlu": 395,
+        "Nötr→Olumsuz": 138,
+        "Olumsuz→Olumlu": 191,
+        "Olumsuz→Nötr": 109
+      }
+    },
+    {
+      "candidate_id": "G09-038",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "lr",
+        "C": 2.0,
+        "class_weight_power": 0.75
+      },
+      "class_weights": {
+        "Olumsuz": 3.835631,
+        "Nötr": 4.24373,
+        "Olumlu": 0.476365
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 48.223,
+      "validation_inference_seconds": 0.031,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.894852,
+        "macro_f1": 0.638704,
+        "weighted_f1": 0.903235,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.621349,
+            "recall": 0.695603,
+            "f1": 0.656383,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.259194,
+            "recall": 0.382429,
+            "f1": 0.308977,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.967062,
+            "recall": 0.93498,
+            "f1": 0.950751,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              617,
+              137,
+              133
+            ],
+            [
+              156,
+              296,
+              322
+            ],
+            [
+              220,
+              709,
+              13359
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.963109,
+        "macro_f1": 0.886489,
+        "weighted_f1": 0.965513,
+        "per_class_f1": {
+          "Olumsuz": 0.915166,
+          "Nötr": 0.7648,
+          "Olumlu": 0.979501
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.068257,
+        "macro_f1": 0.247785,
+        "per_class_f1": {
+          "Olumsuz": 0.258783,
+          "Nötr": 0.455823,
+          "Olumlu": 0.02875
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 709,
+        "Olumlu→Olumsuz": 220,
+        "Nötr→Olumlu": 322,
+        "Nötr→Olumsuz": 156,
+        "Olumsuz→Olumlu": 133,
+        "Olumsuz→Nötr": 137
+      }
+    },
+    {
+      "candidate_id": "G09-039",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "lr",
+        "C": 4.0,
+        "class_weight_power": 0.5
+      },
+      "class_weights": {
+        "Olumsuz": 2.45033,
+        "Nötr": 2.62119,
+        "Olumlu": 0.609949
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 39.614,
+      "validation_inference_seconds": 0.028,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.910653,
+        "macro_f1": 0.635337,
+        "weighted_f1": 0.909756,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.660487,
+            "recall": 0.642616,
+            "f1": 0.651429,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.301887,
+            "recall": 0.289406,
+            "f1": 0.295515,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.957195,
+            "recall": 0.960946,
+            "f1": 0.959067,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              570,
+              112,
+              205
+            ],
+            [
+              141,
+              224,
+              409
+            ],
+            [
+              152,
+              406,
+              13730
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.981319,
+        "macro_f1": 0.935075,
+        "weighted_f1": 0.981646,
+        "per_class_f1": {
+          "Olumsuz": 0.95228,
+          "Nötr": 0.863057,
+          "Olumlu": 0.989887
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.070666,
+        "macro_f1": 0.299738,
+        "per_class_f1": {
+          "Olumsuz": 0.300851,
+          "Nötr": 0.567542,
+          "Olumlu": 0.03082
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 406,
+        "Olumlu→Olumsuz": 152,
+        "Nötr→Olumlu": 409,
+        "Nötr→Olumsuz": 141,
+        "Olumsuz→Olumlu": 205,
+        "Olumsuz→Nötr": 112
+      }
+    },
+    {
+      "candidate_id": "G09-040",
+      "is_reference": false,
+      "stage": "S3",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "lr",
+        "C": 4.0,
+        "class_weight_power": 0.75
+      },
+      "class_weights": {
+        "Olumsuz": 3.835631,
+        "Nötr": 4.24373,
+        "Olumlu": 0.476365
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 36.449,
+      "validation_inference_seconds": 0.032,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.896232,
+        "macro_f1": 0.634845,
+        "weighted_f1": 0.903234,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.629591,
+            "recall": 0.676437,
+            "f1": 0.652174,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.25759,
+            "recall": 0.361757,
+            "f1": 0.300913,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.964412,
+            "recall": 0.93883,
+            "f1": 0.951449,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              600,
+              135,
+              152
+            ],
+            [
+              151,
+              280,
+              343
+            ],
+            [
+              202,
+              672,
+              13414
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.970434,
+        "macro_f1": 0.906876,
+        "weighted_f1": 0.972045,
+        "per_class_f1": {
+          "Olumsuz": 0.932508,
+          "Nötr": 0.804557,
+          "Olumlu": 0.983564
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.074202,
+        "macro_f1": 0.272031,
+        "per_class_f1": {
+          "Olumsuz": 0.280334,
+          "Nötr": 0.503644,
+          "Olumlu": 0.032115
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 672,
+        "Olumlu→Olumsuz": 202,
+        "Nötr→Olumlu": 343,
+        "Nötr→Olumsuz": 151,
+        "Olumsuz→Olumlu": 152,
+        "Olumsuz→Nötr": 135
+      }
+    },
+    {
+      "candidate_id": "G09-041",
+      "is_reference": false,
+      "stage": "S3b",
+      "note": "Izgara sınırı uzatması (C)",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 0.05,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 3.191,
+      "validation_inference_seconds": 0.023,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.912408,
+        "macro_f1": 0.649794,
+        "weighted_f1": 0.912593,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.651357,
+            "recall": 0.703495,
+            "f1": 0.676423,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.317819,
+            "recall": 0.308786,
+            "f1": 0.313237,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.961374,
+            "recall": 0.958077,
+            "f1": 0.959722,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              624,
+              98,
+              165
+            ],
+            [
+              150,
+              239,
+              385
+            ],
+            [
+              184,
+              415,
+              13689
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.946418,
+        "macro_f1": 0.796496,
+        "weighted_f1": 0.9468,
+        "per_class_f1": {
+          "Olumsuz": 0.826578,
+          "Nötr": 0.589301,
+          "Olumlu": 0.973608
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.03401,
+        "macro_f1": 0.146702,
+        "per_class_f1": {
+          "Olumsuz": 0.150155,
+          "Nötr": 0.276064,
+          "Olumlu": 0.013886
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 415,
+        "Olumlu→Olumsuz": 184,
+        "Nötr→Olumlu": 385,
+        "Nötr→Olumsuz": 150,
+        "Olumsuz→Olumlu": 165,
+        "Olumsuz→Nötr": 98
+      }
+    },
+    {
+      "candidate_id": "G09-042",
+      "is_reference": false,
+      "stage": "S3b",
+      "note": "Izgara sınırı uzatması (C)",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 0.025,
+        "class_weight_power": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 6.004115,
+        "Nötr": 6.870637,
+        "Olumlu": 0.372038
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 2.631,
+      "validation_inference_seconds": 0.021,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.910904,
+        "macro_f1": 0.637364,
+        "weighted_f1": 0.90978,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.653017,
+            "recall": 0.683202,
+            "f1": 0.667769,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.300142,
+            "recall": 0.27261,
+            "f1": 0.285714,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.957606,
+            "recall": 0.959616,
+            "f1": 0.95861,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              606,
+              90,
+              191
+            ],
+            [
+              147,
+              211,
+              416
+            ],
+            [
+              175,
+              402,
+              13711
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.936217,
+        "macro_f1": 0.745985,
+        "weighted_f1": 0.935379,
+        "per_class_f1": {
+          "Olumsuz": 0.781529,
+          "Nötr": 0.487247,
+          "Olumlu": 0.969178
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.025313,
+        "macro_f1": 0.108621,
+        "per_class_f1": {
+          "Olumsuz": 0.11376,
+          "Nötr": 0.201533,
+          "Olumlu": 0.010568
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 402,
+        "Olumlu→Olumsuz": 175,
+        "Nötr→Olumlu": 416,
+        "Nötr→Olumsuz": 147,
+        "Olumsuz→Olumlu": 191,
+        "Olumsuz→Nötr": 90
+      }
+    },
+    {
+      "candidate_id": "G09-043",
+      "is_reference": false,
+      "stage": "S3b",
+      "note": "Izgara sınırı uzatması (ağırlık üssü)",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 0.05,
+        "class_weight_power": 1.25
+      },
+      "class_weights": {
+        "Olumsuz": 9.398559,
+        "Nötr": 11.123623,
+        "Olumlu": 0.290558
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 3.752,
+      "validation_inference_seconds": 0.028,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.902314,
+        "macro_f1": 0.650344,
+        "weighted_f1": 0.90843,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.624148,
+            "recall": 0.722661,
+            "f1": 0.669801,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.286974,
+            "recall": 0.378553,
+            "f1": 0.326462,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.96806,
+            "recall": 0.941839,
+            "f1": 0.95477,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              641,
+              126,
+              120
+            ],
+            [
+              157,
+              293,
+              324
+            ],
+            [
+              229,
+              602,
+              13457
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.941082,
+        "macro_f1": 0.804327,
+        "weighted_f1": 0.944804,
+        "per_class_f1": {
+          "Olumsuz": 0.835406,
+          "Nötr": 0.607741,
+          "Olumlu": 0.969834
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.038768,
+        "macro_f1": 0.153983,
+        "per_class_f1": {
+          "Olumsuz": 0.165605,
+          "Nötr": 0.281279,
+          "Olumlu": 0.015064
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 602,
+        "Olumlu→Olumsuz": 229,
+        "Nötr→Olumlu": 324,
+        "Nötr→Olumsuz": 157,
+        "Olumsuz→Olumlu": 120,
+        "Olumsuz→Nötr": 126
+      }
+    },
+    {
+      "candidate_id": "G09-044",
+      "is_reference": false,
+      "stage": "S3b",
+      "note": "Izgara sınırı uzatması (C)",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "lr",
+        "C": 0.5,
+        "class_weight_power": 0.5
+      },
+      "class_weights": {
+        "Olumsuz": 2.45033,
+        "Nötr": 2.62119,
+        "Olumlu": 0.609949
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 26.365,
+      "validation_inference_seconds": 0.026,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.911907,
+        "macro_f1": 0.645566,
+        "weighted_f1": 0.911539,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.658432,
+            "recall": 0.691094,
+            "f1": 0.674367,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.310719,
+            "recall": 0.295866,
+            "f1": 0.303111,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.959457,
+            "recall": 0.958987,
+            "f1": 0.959222,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              613,
+              94,
+              180
+            ],
+            [
+              146,
+              229,
+              399
+            ],
+            [
+              172,
+              414,
+              13702
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.950463,
+        "macro_f1": 0.813964,
+        "weighted_f1": 0.950852,
+        "per_class_f1": {
+          "Olumsuz": 0.839435,
+          "Nötr": 0.627175,
+          "Olumlu": 0.975283
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.038556,
+        "macro_f1": 0.168398,
+        "per_class_f1": {
+          "Olumsuz": 0.165068,
+          "Nötr": 0.324064,
+          "Olumlu": 0.016061
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 414,
+        "Olumlu→Olumsuz": 172,
+        "Nötr→Olumlu": 399,
+        "Nötr→Olumsuz": 146,
+        "Olumsuz→Olumlu": 180,
+        "Olumsuz→Nötr": 94
+      }
+    },
+    {
+      "candidate_id": "G09-045",
+      "is_reference": false,
+      "stage": "S3b",
+      "note": "Izgara sınırı uzatması (ağırlık üssü)",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "lr",
+        "C": 1.0,
+        "class_weight_power": 0.25
+      },
+      "class_weights": {
+        "Olumsuz": 1.565353,
+        "Nötr": 1.619009,
+        "Olumlu": 0.780992
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 31.591,
+      "validation_inference_seconds": 0.029,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.920559,
+        "macro_f1": 0.629997,
+        "weighted_f1": 0.911916,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.704574,
+            "recall": 0.642616,
+            "f1": 0.67217,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.365385,
+            "recall": 0.196382,
+            "f1": 0.255462,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.948112,
+            "recall": 0.977044,
+            "f1": 0.96236,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              570,
+              56,
+              261
+            ],
+            [
+              119,
+              152,
+              503
+            ],
+            [
+              120,
+              208,
+              13960
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.960112,
+        "macro_f1": 0.827413,
+        "weighted_f1": 0.957133,
+        "per_class_f1": {
+          "Olumsuz": 0.863099,
+          "Nötr": 0.63895,
+          "Olumlu": 0.980189
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.039553,
+        "macro_f1": 0.197416,
+        "per_class_f1": {
+          "Olumsuz": 0.190929,
+          "Nötr": 0.383488,
+          "Olumlu": 0.017829
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 208,
+        "Olumlu→Olumsuz": 120,
+        "Nötr→Olumlu": 503,
+        "Nötr→Olumsuz": 119,
+        "Olumsuz→Olumlu": 261,
+        "Olumsuz→Nötr": 56
+      }
+    },
+    {
+      "candidate_id": "G09-046",
+      "is_reference": false,
+      "stage": "S4",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "nbsvm",
+        "C": 0.1,
+        "class_weight_power": 1.25,
+        "alpha": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 9.398559,
+        "Nötr": 11.123623,
+        "Olumlu": 0.290558
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 33.131,
+      "validation_inference_seconds": 0.276,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.850774,
+        "macro_f1": 0.610849,
+        "weighted_f1": 0.877048,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.572983,
+            "recall": 0.712514,
+            "f1": 0.635176,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.190015,
+            "recall": 0.481912,
+            "f1": 0.272561,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.975239,
+            "recall": 0.879339,
+            "f1": 0.92481,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              632,
+              163,
+              92
+            ],
+            [
+              174,
+              373,
+              227
+            ],
+            [
+              297,
+              1427,
+              12564
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.895658,
+        "macro_f1": 0.776398,
+        "weighted_f1": 0.914829,
+        "per_class_f1": {
+          "Olumsuz": 0.880774,
+          "Nötr": 0.509536,
+          "Olumlu": 0.938886
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.044884,
+        "macro_f1": 0.165549,
+        "per_class_f1": {
+          "Olumsuz": 0.245598,
+          "Nötr": 0.236975,
+          "Olumlu": 0.014076
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 1427,
+        "Olumlu→Olumsuz": 297,
+        "Nötr→Olumlu": 227,
+        "Nötr→Olumsuz": 174,
+        "Olumsuz→Olumlu": 92,
+        "Olumsuz→Nötr": 163
+      }
+    },
+    {
+      "candidate_id": "G09-047",
+      "is_reference": false,
+      "stage": "S4",
+      "note": "",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "nbsvm",
+        "C": 0.5,
+        "class_weight_power": 1.25,
+        "alpha": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 9.398559,
+        "Nötr": 11.123623,
+        "Olumlu": 0.290558
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 173.486,
+      "validation_inference_seconds": 0.663,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.875917,
+        "macro_f1": 0.608926,
+        "weighted_f1": 0.888657,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.611714,
+            "recall": 0.635851,
+            "f1": 0.623549,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.207353,
+            "recall": 0.364341,
+            "f1": 0.264292,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.960269,
+            "recall": 0.918533,
+            "f1": 0.938938,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              564,
+              129,
+              194
+            ],
+            [
+              143,
+              282,
+              349
+            ],
+            [
+              215,
+              949,
+              13124
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.941486,
+        "macro_f1": 0.851763,
+        "weighted_f1": 0.949682,
+        "per_class_f1": {
+          "Olumsuz": 0.940879,
+          "Nötr": 0.647839,
+          "Olumlu": 0.966572
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.065569,
+        "macro_f1": 0.242837,
+        "per_class_f1": {
+          "Olumsuz": 0.31733,
+          "Nötr": 0.383547,
+          "Olumlu": 0.027634
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 949,
+        "Olumlu→Olumsuz": 215,
+        "Nötr→Olumlu": 349,
+        "Nötr→Olumsuz": 143,
+        "Olumsuz→Olumlu": 194,
+        "Olumsuz→Nötr": 129
+      }
+    },
+    {
+      "candidate_id": "G09-048",
+      "is_reference": false,
+      "stage": "S4",
+      "note": "",
+      "representation": "word_df1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 321255,
+      "classifier": {
+        "family": "nbsvm",
+        "C": 0.5,
+        "class_weight_power": 1.25,
+        "alpha": 1.0
+      },
+      "class_weights": {
+        "Olumsuz": 9.398559,
+        "Nötr": 11.123623,
+        "Olumlu": 0.290558
+      },
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 79.881,
+      "validation_inference_seconds": 0.139,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.872782,
+        "macro_f1": 0.596135,
+        "weighted_f1": 0.883973,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.659355,
+            "recall": 0.576099,
+            "f1": 0.614922,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.187734,
+            "recall": 0.324289,
+            "f1": 0.237802,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.950929,
+            "recall": 0.920913,
+            "f1": 0.93568,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              511,
+              113,
+              263
+            ],
+            [
+              107,
+              251,
+              416
+            ],
+            [
+              157,
+              973,
+              13158
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.940894,
+        "macro_f1": 0.852143,
+        "weighted_f1": 0.949508,
+        "per_class_f1": {
+          "Olumsuz": 0.949322,
+          "Nötr": 0.640876,
+          "Olumlu": 0.966231
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.068112,
+        "macro_f1": 0.256008,
+        "per_class_f1": {
+          "Olumsuz": 0.3344,
+          "Nötr": 0.403074,
+          "Olumlu": 0.030551
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 973,
+        "Olumlu→Olumsuz": 157,
+        "Nötr→Olumlu": 416,
+        "Nötr→Olumsuz": 107,
+        "Olumsuz→Olumlu": 263,
+        "Olumsuz→Nötr": 113
+      }
+    },
+    {
+      "candidate_id": "G09-049",
+      "is_reference": false,
+      "stage": "S4",
+      "note": "Standartlaştırılmış skor ortalaması (istatistikler yalnızca train)",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "ensemble",
+        "members": [
+          {
+            "family": "lr",
+            "C": 1.0,
+            "class_weight_power": 0.5
+          },
+          {
+            "family": "svc",
+            "C": 0.05,
+            "class_weight_power": 1.25
+          }
+        ],
+        "member_ids": [
+          "G09-035",
+          "G09-043"
+        ]
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor)",
+        "offsets": null
+      },
+      "train_seconds": 34.827,
+      "validation_inference_seconds": 0.126,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.908207,
+        "macro_f1": 0.653243,
+        "weighted_f1": 0.911516,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.646392,
+            "recall": 0.706877,
+            "f1": 0.675283,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.303097,
+            "recall": 0.354005,
+            "f1": 0.326579,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.965115,
+            "recall": 0.950728,
+            "f1": 0.957868,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              627,
+              120,
+              140
+            ],
+            [
+              149,
+              274,
+              351
+            ],
+            [
+              194,
+              510,
+              13584
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.952183,
+        "macro_f1": 0.835163,
+        "weighted_f1": 0.954176,
+        "per_class_f1": {
+          "Olumsuz": 0.864803,
+          "Nötr": 0.665331,
+          "Olumlu": 0.975354
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.043976,
+        "macro_f1": 0.18192,
+        "per_class_f1": {
+          "Olumsuz": 0.18952,
+          "Nötr": 0.338752,
+          "Olumlu": 0.017486
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 510,
+        "Olumlu→Olumsuz": 194,
+        "Nötr→Olumlu": 351,
+        "Nötr→Olumsuz": 149,
+        "Olumsuz→Olumlu": 140,
+        "Olumsuz→Nötr": 120
+      }
+    },
+    {
+      "candidate_id": "G09-050",
+      "is_reference": false,
+      "stage": "S6",
+      "note": "G09-049 + OOF-train ile seçilmiş ofset",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "ensemble",
+        "members": [
+          {
+            "family": "lr",
+            "C": 1.0,
+            "class_weight_power": 0.5
+          },
+          {
+            "family": "svc",
+            "C": 0.05,
+            "class_weight_power": 1.25
+          }
+        ],
+        "member_ids": [
+          "G09-035",
+          "G09-043"
+        ]
+      },
+      "class_weights": null,
+      "decision_rule": {
+        "type": "argmax(skor + ofset)",
+        "offsets": {
+          "Olumsuz": -0.0,
+          "Nötr": 0.2,
+          "Olumlu": 0.0
+        }
+      },
+      "train_seconds": 34.827,
+      "validation_inference_seconds": 0.126,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.89711,
+        "macro_f1": 0.652197,
+        "weighted_f1": 0.906659,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.682409,
+            "recall": 0.651635,
+            "f1": 0.666667,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.270186,
+            "recall": 0.449612,
+            "f1": 0.337536,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.968727,
+            "recall": 0.93659,
+            "f1": 0.952388,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              578,
+              186,
+              123
+            ],
+            [
+              117,
+              348,
+              309
+            ],
+            [
+              152,
+              754,
+              13382
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.943569,
+        "macro_f1": 0.824549,
+        "weighted_f1": 0.948627,
+        "per_class_f1": {
+          "Olumsuz": 0.870624,
+          "Nötr": 0.632442,
+          "Olumlu": 0.970582
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.046459,
+        "macro_f1": 0.172352,
+        "per_class_f1": {
+          "Olumsuz": 0.203957,
+          "Nötr": 0.294906,
+          "Olumlu": 0.018194
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 754,
+        "Olumlu→Olumsuz": 152,
+        "Nötr→Olumlu": 309,
+        "Nötr→Olumsuz": 117,
+        "Olumsuz→Olumlu": 123,
+        "Olumsuz→Nötr": 186
+      },
+      "base_candidate_id": "G09-049"
+    },
+    {
+      "candidate_id": "G09-051",
+      "is_reference": false,
+      "stage": "S6",
+      "note": "G09-043 + OOF-train ile seçilmiş ofset",
+      "representation": "word_df1×0.5+char×1",
+      "representation_blocks": [
+        {
+          "name": "word_df1",
+          "weight": 0.5
+        },
+        {
+          "name": "char",
+          "weight": 1.0
+        }
+      ],
+      "n_features": 483816,
+      "classifier": {
+        "family": "svc",
+        "C": 0.05,
+        "class_weight_power": 1.25
+      },
+      "class_weights": {
+        "Olumsuz": 9.398559,
+        "Nötr": 11.123623,
+        "Olumlu": 0.290558
+      },
+      "decision_rule": {
+        "type": "argmax(skor + ofset)",
+        "offsets": {
+          "Olumsuz": -0.0,
+          "Nötr": 0.1,
+          "Olumlu": 0.0
+        }
+      },
+      "train_seconds": 3.752,
+      "validation_inference_seconds": 0.028,
+      "convergence": {
+        "initial_warnings": [],
+        "retried_with_max_iter": null,
+        "final_warnings": [],
+        "converged": true
+      },
+      "validation": {
+        "accuracy": 0.89642,
+        "macro_f1": 0.649833,
+        "weighted_f1": 0.905759,
+        "per_class": {
+          "Olumsuz": {
+            "precision": 0.645367,
+            "recall": 0.683202,
+            "f1": 0.663746,
+            "support": 887
+          },
+          "Nötr": {
+            "precision": 0.271916,
+            "recall": 0.432817,
+            "f1": 0.333998,
+            "support": 774
+          },
+          "Olumlu": {
+            "precision": 0.969371,
+            "recall": 0.93477,
+            "f1": 0.951757,
+            "support": 14288
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Olumsuz",
+            "Nötr",
+            "Olumlu"
+          ],
+          "rows": "gerçek sınıf",
+          "columns": "tahmin edilen sınıf",
+          "values": [
+            [
+              606,
+              164,
+              117
+            ],
+            [
+              134,
+              335,
+              305
+            ],
+            [
+              199,
+              733,
+              13356
+            ]
+          ]
+        }
+      },
+      "train": {
+        "accuracy": 0.936526,
+        "macro_f1": 0.800974,
+        "weighted_f1": 0.942132,
+        "per_class_f1": {
+          "Olumsuz": 0.842286,
+          "Nötr": 0.593437,
+          "Olumlu": 0.9672
+        }
+      },
+      "generalization_gap": {
+        "accuracy": 0.040106,
+        "macro_f1": 0.151141,
+        "per_class_f1": {
+          "Olumsuz": 0.17854,
+          "Nötr": 0.259439,
+          "Olumlu": 0.015443
+        }
+      },
+      "error_flows": {
+        "Olumlu→Nötr": 733,
+        "Olumlu→Olumsuz": 199,
+        "Nötr→Olumlu": 305,
+        "Nötr→Olumsuz": 134,
+        "Olumsuz→Olumlu": 117,
+        "Olumsuz→Nötr": 164
+      },
+      "base_candidate_id": "G09-043"
+    }
+  ],
+  "cross_validation": [
+    {
+      "candidate_id": "G09-049",
+      "folds": [
+        {
+          "fold": 0,
+          "fit_records": 49606,
+          "held_out_records": 24803,
+          "accuracy": 0.913357,
+          "macro_f1": 0.652289,
+          "per_class_f1": {
+            "Olumsuz": 0.666899,
+            "Nötr": 0.329156,
+            "Olumlu": 0.96081
+          }
+        },
+        {
+          "fold": 1,
+          "fit_records": 49606,
+          "held_out_records": 24803,
+          "accuracy": 0.912027,
+          "macro_f1": 0.64615,
+          "per_class_f1": {
+            "Olumsuz": 0.681583,
+            "Nötr": 0.297309,
+            "Olumlu": 0.959558
+          }
+        },
+        {
+          "fold": 2,
+          "fit_records": 49606,
+          "held_out_records": 24803,
+          "accuracy": 0.911583,
+          "macro_f1": 0.650879,
+          "per_class_f1": {
+            "Olumsuz": 0.673823,
+            "Nötr": 0.31921,
+            "Olumlu": 0.959604
+          }
+        }
+      ],
+      "macro_f1_mean": 0.6498,
+      "macro_f1_std": 0.0032,
+      "per_class_f1": {
+        "Olumsuz": {
+          "mean": 0.6741,
+          "std": 0.0073
+        },
+        "Nötr": {
+          "mean": 0.3152,
+          "std": 0.0163
+        },
+        "Olumlu": {
+          "mean": 0.96,
+          "std": 0.0007
+        }
+      },
+      "seconds": 219.5,
+      "oof_macro_f1_without_offsets": 0.6498,
+      "oof_selected_offsets": {
+        "Olumsuz": -0.0,
+        "Nötr": 0.2,
+        "Olumlu": 0.0
+      },
+      "oof_macro_f1_with_offsets": 0.6542,
+      "offset_grid": [
+        -1.0,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "candidate_id": "G09-043",
+      "folds": [
+        {
+          "fold": 0,
+          "fit_records": 49606,
+          "held_out_records": 24803,
+          "accuracy": 0.907995,
+          "macro_f1": 0.650812,
+          "per_class_f1": {
+            "Olumsuz": 0.661659,
+            "Nötr": 0.332689,
+            "Olumlu": 0.958088
+          }
+        },
+        {
+          "fold": 1,
+          "fit_records": 49606,
+          "held_out_records": 24803,
+          "accuracy": 0.907552,
+          "macro_f1": 0.648679,
+          "per_class_f1": {
+            "Olumsuz": 0.680419,
+            "Nötr": 0.308053,
+            "Olumlu": 0.957565
+          }
+        },
+        {
+          "fold": 2,
+          "fit_records": 49606,
+          "held_out_records": 24803,
+          "accuracy": 0.907431,
+          "macro_f1": 0.652557,
+          "per_class_f1": {
+            "Olumsuz": 0.671642,
+            "Nötr": 0.328484,
+            "Olumlu": 0.957544
+          }
+        }
+      ],
+      "macro_f1_mean": 0.6507,
+      "macro_f1_std": 0.0019,
+      "per_class_f1": {
+        "Olumsuz": {
+          "mean": 0.6712,
+          "std": 0.0094
+        },
+        "Nötr": {
+          "mean": 0.3231,
+          "std": 0.0132
+        },
+        "Olumlu": {
+          "mean": 0.9577,
+          "std": 0.0003
+        }
+      },
+      "seconds": 48.8,
+      "oof_macro_f1_without_offsets": 0.6507,
+      "oof_selected_offsets": {
+        "Olumsuz": -0.0,
+        "Nötr": 0.1,
+        "Olumlu": 0.0
+      },
+      "oof_macro_f1_with_offsets": 0.6543,
+      "offset_grid": [
+        -1.0,
+        1.0,
+        0.1
+      ]
+    }
+  ],
+  "selected_candidate_id": "G09-050",
+  "improvement_over_g08": {
+    "baseline": "E02",
+    "baseline_macro_f1": 0.617094,
+    "selected_macro_f1": 0.652197,
+    "absolute": 0.035103,
+    "relative_percent": 5.688,
+    "neutral_f1_change": 0.054715,
+    "negative_f1_change": 0.026105,
+    "positive_to_neutral_errors": {
+      "E02": 1343,
+      "selected": 754
+    }
+  },
+  "aspirational_targets_met": {
+    "macro_f1>=0.70": false,
+    "accuracy>=0.92": false,
+    "neutral_f1>=0.40": false,
+    "negative_f1>=0.70": false,
+    "positive_f1>=0.96": false
+  },
+  "resources": {
+    "start": {
+      "free_gib_C": 0.18,
+      "free_gib_D": 399.62,
+      "process_rss_mib": 146.0,
+      "system_available_mib": 5215.2
+    },
+    "end": {
+      "free_gib_C": 2.59,
+      "free_gib_D": 399.59,
+      "process_rss_mib": 625.8,
+      "system_available_mib": 3798.4
+    }
+  },
+  "total_seconds": 1172.9
+}

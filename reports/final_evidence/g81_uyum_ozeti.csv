@@ -1,0 +1,8 @@
+karşılaştırma,referans,n,uyum,uyum_wilson95,cohen_kappa,kappa_boot95,macro_f1,macro_f1_boot95,uyum_ağırlıklı,kappa_ağırlıklı,macro_f1_ağırlıklı
+Yıldız etiketi ↔ insan (dilsel),insan dilsel duygu,60,0.7333,0.6099; 0.8287,0.5767,0.4388; 0.709,0.6482,0.5411; 0.7543,0.9187,0.6204,0.6451
+T02 ↔ insan (dilsel),insan dilsel duygu,60,0.8167,0.7008; 0.8944,0.7084,0.5596; 0.842,0.7524,0.6276; 0.8633,0.9446,0.7619,0.7382
+OOF TF-IDF+LR ↔ insan (dilsel),insan dilsel duygu,60,0.7833,0.6638; 0.8688,0.6475,0.501; 0.7858,0.7176,0.5767; 0.8313,0.9556,0.7842,0.8254
+T02 ↔ yıldız etiketi,yıldız etiketi,60,0.8333,0.7197; 0.9069,0.7396,0.6009; 0.8698,0.8058,0.6953; 0.9022,0.9502,0.7644,0.8002
+OOF TF-IDF+LR ↔ yıldız etiketi,yıldız etiketi,60,0.6667,0.5406; 0.7727,0.4652,0.3157; 0.6133,0.5691,0.4577; 0.6838,0.9248,0.5896,0.6208
+Yıldız etiketi ↔ insan memnuniyet sınıfı,insan memnuniyet sınıfı,59,0.7627,0.6402; 0.8531,0.6245,0.4801; 0.7586,0.6907,0.5695; 0.8059,0.9241,0.6458,0.6816
+İnsan dilsel ↔ insan memnuniyet sınıfı,insan memnuniyet sınıfı,59,0.9492,0.8608; 0.9826,0.9167,0.8261; 1.0,0.923,0.8212; 1.0,0.9766,0.9004,0.8714

@@ -1,0 +1,1047 @@
+{
+  "stage": "G11 hata analizi ve açıklanabilirlik",
+  "model": "G092-T02",
+  "partition": "bağımsız test (G10 tahminleri; model değiştirilmedi)",
+  "subset_definitions": {
+    "Olumsuzluk ifadesi": "değil/yok/hiç/asla veya -mıyor/-maz/-madı türü ekler (sezgisel düzenli ifade)",
+    "Zıtlık bağlacı": "ama, fakat, ancak, lakin, yalnız, sadece, ne var ki",
+    "Emoji": "Unicode emoji blokları",
+    "Tekrarlı harf": "aynı harfin 3+ kez art arda yazılması",
+    "Türkçe karaktersiz yazım": "4+ kelimelik metinde hiç ı/ğ/ş/ç/ö/ü bulunmaması (gayriresmî yazım vekili)",
+    "Çelişkili etiket grubu": "Aynı temizlenmiş metnin farklı duygu etiketleriyle geçtiği gruplar (G04 bayrağı)"
+  },
+  "subsets": [
+    {
+      "group": "Genel",
+      "subset": "Tüm test",
+      "n": 15946,
+      "share": 1.0,
+      "n_Olumsuz": 886,
+      "n_Nötr": 773,
+      "n_Olumlu": 14287,
+      "accuracy": 0.9183,
+      "macro_f1": 0.6773,
+      "f1_Olumsuz": 0.7042,
+      "f1_Nötr": 0.3617,
+      "f1_Olumlu": 0.9659,
+      "accuracy_g091_010": 0.9086,
+      "macro_f1_g091_010": 0.6522,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Uzunluk",
+      "subset": "1–3 kelime",
+      "n": 2927,
+      "share": 0.1836,
+      "n_Olumsuz": 122,
+      "n_Nötr": 164,
+      "n_Olumlu": 2641,
+      "accuracy": 0.9248,
+      "macro_f1": 0.6982,
+      "f1_Olumsuz": 0.6667,
+      "f1_Nötr": 0.4602,
+      "f1_Olumlu": 0.9677,
+      "accuracy_g091_010": 0.9269,
+      "macro_f1_g091_010": 0.7156,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Uzunluk",
+      "subset": "4–8 kelime",
+      "n": 6126,
+      "share": 0.3842,
+      "n_Olumsuz": 257,
+      "n_Nötr": 254,
+      "n_Olumlu": 5615,
+      "accuracy": 0.9277,
+      "macro_f1": 0.6657,
+      "f1_Olumsuz": 0.6932,
+      "f1_Nötr": 0.3345,
+      "f1_Olumlu": 0.9694,
+      "accuracy_g091_010": 0.9169,
+      "macro_f1_g091_010": 0.6382,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Uzunluk",
+      "subset": "9–20 kelime",
+      "n": 5093,
+      "share": 0.3194,
+      "n_Olumsuz": 359,
+      "n_Nötr": 258,
+      "n_Olumlu": 4476,
+      "accuracy": 0.9097,
+      "macro_f1": 0.6614,
+      "f1_Olumsuz": 0.7067,
+      "f1_Nötr": 0.3135,
+      "f1_Olumlu": 0.9641,
+      "accuracy_g091_010": 0.8975,
+      "macro_f1_g091_010": 0.6385,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Uzunluk",
+      "subset": "21+ kelime",
+      "n": 1800,
+      "share": 0.1129,
+      "n_Olumsuz": 148,
+      "n_Nötr": 97,
+      "n_Olumlu": 1555,
+      "accuracy": 0.9006,
+      "macro_f1": 0.6986,
+      "f1_Olumsuz": 0.7438,
+      "f1_Nötr": 0.3966,
+      "f1_Olumlu": 0.9554,
+      "accuracy_g091_010": 0.8822,
+      "macro_f1_g091_010": 0.6328,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Olumsuzluk ifadesi",
+      "subset": "Olumsuzluk ifadesi: var",
+      "n": 2982,
+      "share": 0.187,
+      "n_Olumsuz": 476,
+      "n_Nötr": 273,
+      "n_Olumlu": 2233,
+      "accuracy": 0.841,
+      "macro_f1": 0.6878,
+      "f1_Olumsuz": 0.7563,
+      "f1_Nötr": 0.3797,
+      "f1_Olumlu": 0.9275,
+      "accuracy_g091_010": 0.8072,
+      "macro_f1_g091_010": 0.6483,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Olumsuzluk ifadesi",
+      "subset": "Olumsuzluk ifadesi: yok",
+      "n": 12964,
+      "share": 0.813,
+      "n_Olumsuz": 410,
+      "n_Nötr": 500,
+      "n_Olumlu": 12054,
+      "accuracy": 0.9361,
+      "macro_f1": 0.6552,
+      "f1_Olumsuz": 0.6416,
+      "f1_Nötr": 0.3513,
+      "f1_Olumlu": 0.9728,
+      "accuracy_g091_010": 0.932,
+      "macro_f1_g091_010": 0.6375,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Zıtlık bağlacı (ama, fakat…)",
+      "subset": "Zıtlık bağlacı (ama, fakat…): var",
+      "n": 2021,
+      "share": 0.1267,
+      "n_Olumsuz": 167,
+      "n_Nötr": 243,
+      "n_Olumlu": 1611,
+      "accuracy": 0.7848,
+      "macro_f1": 0.6174,
+      "f1_Olumsuz": 0.6057,
+      "f1_Nötr": 0.3562,
+      "f1_Olumlu": 0.8903,
+      "accuracy_g091_010": 0.7348,
+      "macro_f1_g091_010": 0.569,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Zıtlık bağlacı (ama, fakat…)",
+      "subset": "Zıtlık bağlacı (ama, fakat…): yok",
+      "n": 13925,
+      "share": 0.8733,
+      "n_Olumsuz": 719,
+      "n_Nötr": 530,
+      "n_Olumlu": 12676,
+      "accuracy": 0.9377,
+      "macro_f1": 0.6892,
+      "f1_Olumsuz": 0.7278,
+      "f1_Nötr": 0.3648,
+      "f1_Olumlu": 0.9751,
+      "accuracy_g091_010": 0.9339,
+      "macro_f1_g091_010": 0.6699,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Emoji",
+      "subset": "Emoji: var",
+      "n": 1361,
+      "share": 0.0854,
+      "n_Olumsuz": 29,
+      "n_Nötr": 21,
+      "n_Olumlu": 1311,
+      "accuracy": 0.9691,
+      "macro_f1": 0.594,
+      "f1_Olumsuz": 0.6765,
+      "f1_Nötr": 0.1176,
+      "f1_Olumlu": 0.9878,
+      "accuracy_g091_010": 0.9647,
+      "macro_f1_g091_010": 0.6158,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Emoji",
+      "subset": "Emoji: yok",
+      "n": 14585,
+      "share": 0.9146,
+      "n_Olumsuz": 857,
+      "n_Nötr": 752,
+      "n_Olumlu": 12976,
+      "accuracy": 0.9136,
+      "macro_f1": 0.6785,
+      "f1_Olumsuz": 0.7053,
+      "f1_Nötr": 0.3666,
+      "f1_Olumlu": 0.9637,
+      "accuracy_g091_010": 0.9034,
+      "macro_f1_g091_010": 0.6524,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Tekrarlı harf (çoook)",
+      "subset": "Tekrarlı harf (çoook): var",
+      "n": 368,
+      "share": 0.0231,
+      "n_Olumsuz": 10,
+      "n_Nötr": 6,
+      "n_Olumlu": 352,
+      "accuracy": 0.9728,
+      "macro_f1": 0.6576,
+      "f1_Olumsuz": 0.7619,
+      "f1_Nötr": 0.2222,
+      "f1_Olumlu": 0.9887,
+      "accuracy_g091_010": 0.9674,
+      "macro_f1_g091_010": 0.6557,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Tekrarlı harf (çoook)",
+      "subset": "Tekrarlı harf (çoook): yok",
+      "n": 15578,
+      "share": 0.9769,
+      "n_Olumsuz": 876,
+      "n_Nötr": 767,
+      "n_Olumlu": 13935,
+      "accuracy": 0.9171,
+      "macro_f1": 0.6771,
+      "f1_Olumsuz": 0.7035,
+      "f1_Nötr": 0.3625,
+      "f1_Olumlu": 0.9653,
+      "accuracy_g091_010": 0.9072,
+      "macro_f1_g091_010": 0.6517,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Türkçe karaktersiz yazım",
+      "subset": "Türkçe karaktersiz yazım: var",
+      "n": 667,
+      "share": 0.0418,
+      "n_Olumsuz": 44,
+      "n_Nötr": 39,
+      "n_Olumlu": 584,
+      "accuracy": 0.8831,
+      "macro_f1": 0.6144,
+      "f1_Olumsuz": 0.5682,
+      "f1_Nötr": 0.3226,
+      "f1_Olumlu": 0.9523,
+      "accuracy_g091_010": 0.8741,
+      "macro_f1_g091_010": 0.5661,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Türkçe karaktersiz yazım",
+      "subset": "Türkçe karaktersiz yazım: yok",
+      "n": 15279,
+      "share": 0.9582,
+      "n_Olumsuz": 842,
+      "n_Nötr": 734,
+      "n_Olumlu": 13703,
+      "accuracy": 0.9199,
+      "macro_f1": 0.6805,
+      "f1_Olumsuz": 0.7111,
+      "f1_Nötr": 0.364,
+      "f1_Olumlu": 0.9665,
+      "accuracy_g091_010": 0.9101,
+      "macro_f1_g091_010": 0.6565,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Çelişkili etiket grubu",
+      "subset": "Çelişkili etiket grubu: var",
+      "n": 659,
+      "share": 0.0413,
+      "n_Olumsuz": 18,
+      "n_Nötr": 94,
+      "n_Olumlu": 547,
+      "accuracy": 0.8498,
+      "macro_f1": 0.5898,
+      "f1_Olumsuz": 0.32,
+      "f1_Nötr": 0.5306,
+      "f1_Olumlu": 0.9189,
+      "accuracy_g091_010": 0.8483,
+      "macro_f1_g091_010": 0.548,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Çelişkili etiket grubu",
+      "subset": "Çelişkili etiket grubu: yok",
+      "n": 15287,
+      "share": 0.9587,
+      "n_Olumsuz": 868,
+      "n_Nötr": 679,
+      "n_Olumlu": 13740,
+      "accuracy": 0.9213,
+      "macro_f1": 0.6725,
+      "f1_Olumsuz": 0.7096,
+      "f1_Nötr": 0.3401,
+      "f1_Olumlu": 0.9678,
+      "accuracy_g091_010": 0.9112,
+      "macro_f1_g091_010": 0.6458,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Yıldız",
+      "subset": "1 yıldız",
+      "n": 577,
+      "share": 0.0362,
+      "n_Olumsuz": 577,
+      "n_Nötr": 0,
+      "n_Olumlu": 0,
+      "accuracy": 0.7955,
+      "macro_f1": NaN,
+      "f1_Olumsuz": NaN,
+      "f1_Nötr": NaN,
+      "f1_Olumlu": NaN,
+      "accuracy_g091_010": 0.7556,
+      "macro_f1_g091_010": NaN,
+      "macro_f1_defined_over": 0
+    },
+    {
+      "group": "Yıldız",
+      "subset": "2 yıldız",
+      "n": 309,
+      "share": 0.0194,
+      "n_Olumsuz": 309,
+      "n_Nötr": 0,
+      "n_Olumlu": 0,
+      "accuracy": 0.5793,
+      "macro_f1": NaN,
+      "f1_Olumsuz": NaN,
+      "f1_Nötr": NaN,
+      "f1_Olumlu": NaN,
+      "accuracy_g091_010": 0.5566,
+      "macro_f1_g091_010": NaN,
+      "macro_f1_defined_over": 0
+    },
+    {
+      "group": "Yıldız",
+      "subset": "3 yıldız",
+      "n": 773,
+      "share": 0.0485,
+      "n_Olumsuz": 0,
+      "n_Nötr": 773,
+      "n_Olumlu": 0,
+      "accuracy": 0.4036,
+      "macro_f1": NaN,
+      "f1_Olumsuz": NaN,
+      "f1_Nötr": NaN,
+      "f1_Olumlu": NaN,
+      "accuracy_g091_010": 0.3752,
+      "macro_f1_g091_010": NaN,
+      "macro_f1_defined_over": 0
+    },
+    {
+      "group": "Yıldız",
+      "subset": "4 yıldız",
+      "n": 1864,
+      "share": 0.1169,
+      "n_Olumsuz": 0,
+      "n_Nötr": 0,
+      "n_Olumlu": 1864,
+      "accuracy": 0.8262,
+      "macro_f1": NaN,
+      "f1_Olumsuz": NaN,
+      "f1_Nötr": NaN,
+      "f1_Olumlu": NaN,
+      "accuracy_g091_010": 0.8176,
+      "macro_f1_g091_010": NaN,
+      "macro_f1_defined_over": 0
+    },
+    {
+      "group": "Yıldız",
+      "subset": "5 yıldız",
+      "n": 12423,
+      "share": 0.7791,
+      "n_Olumsuz": 0,
+      "n_Nötr": 0,
+      "n_Olumlu": 12423,
+      "accuracy": 0.9783,
+      "macro_f1": NaN,
+      "f1_Olumsuz": NaN,
+      "f1_Nötr": NaN,
+      "f1_Olumlu": NaN,
+      "accuracy_g091_010": 0.9713,
+      "macro_f1_g091_010": NaN,
+      "macro_f1_defined_over": 0
+    },
+    {
+      "group": "Güven düzeyi",
+      "subset": "Güven: Yüksek",
+      "n": 13757,
+      "share": 0.8627,
+      "n_Olumsuz": 567,
+      "n_Nötr": 342,
+      "n_Olumlu": 12848,
+      "accuracy": 0.9673,
+      "macro_f1": 0.7083,
+      "f1_Olumsuz": 0.8264,
+      "f1_Nötr": 0.3121,
+      "f1_Olumlu": 0.9864,
+      "accuracy_g091_010": 0.9558,
+      "macro_f1_g091_010": 0.6829,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Güven düzeyi",
+      "subset": "Güven: Orta",
+      "n": 688,
+      "share": 0.0431,
+      "n_Olumsuz": 75,
+      "n_Nötr": 109,
+      "n_Olumlu": 504,
+      "accuracy": 0.7515,
+      "macro_f1": 0.6178,
+      "f1_Olumsuz": 0.5359,
+      "f1_Nötr": 0.4444,
+      "f1_Olumlu": 0.873,
+      "accuracy_g091_010": 0.7267,
+      "macro_f1_g091_010": 0.5768,
+      "macro_f1_defined_over": 3
+    },
+    {
+      "group": "Güven düzeyi",
+      "subset": "Güven: Düşük",
+      "n": 1501,
+      "share": 0.0941,
+      "n_Olumsuz": 244,
+      "n_Nötr": 322,
+      "n_Olumlu": 935,
+      "accuracy": 0.5463,
+      "macro_f1": 0.4906,
+      "f1_Olumsuz": 0.4167,
+      "f1_Nötr": 0.3636,
+      "f1_Olumlu": 0.6916,
+      "accuracy_g091_010": 0.5596,
+      "macro_f1_g091_010": 0.4951,
+      "macro_f1_defined_over": 3
+    }
+  ],
+  "errors": {
+    "total_errors": 1302,
+    "error_rate": 0.0817,
+    "flows": {
+      "Olumsuz→Olumlu": {
+        "n": 72,
+        "share_of_errors": 0.0553,
+        "high_confidence_share": 0.6528,
+        "conflict_group_share": 0.0694,
+        "rating_counts": {
+          "1": 42,
+          "2": 30
+        }
+      },
+      "Olumlu→Olumsuz": {
+        "n": 129,
+        "share_of_errors": 0.0991,
+        "high_confidence_share": 0.5271,
+        "conflict_group_share": 0.0155,
+        "rating_counts": {
+          "4": 48,
+          "5": 81
+        }
+      },
+      "Nötr→Olumsuz": {
+        "n": 159,
+        "share_of_errors": 0.1221,
+        "high_confidence_share": 0.5346,
+        "conflict_group_share": 0.0063,
+        "rating_counts": {
+          "3": 159
+        }
+      },
+      "Nötr→Olumlu": {
+        "n": 302,
+        "share_of_errors": 0.232,
+        "high_confidence_share": 0.5993,
+        "conflict_group_share": 0.1358,
+        "rating_counts": {
+          "3": 302
+        }
+      },
+      "Olumsuz→Nötr": {
+        "n": 176,
+        "share_of_errors": 0.1352,
+        "high_confidence_share": 0.0739,
+        "conflict_group_share": 0.0511,
+        "rating_counts": {
+          "1": 76,
+          "2": 100
+        }
+      },
+      "Olumlu→Nötr": {
+        "n": 464,
+        "share_of_errors": 0.3564,
+        "high_confidence_share": 0.1207,
+        "conflict_group_share": 0.0884,
+        "rating_counts": {
+          "4": 276,
+          "5": 188
+        }
+      }
+    },
+    "categories": {
+      "Düşük güvenli belirsiz tahmin": {
+        "n": 658,
+        "share": 0.5054
+      },
+      "Yüksek güvenli uyuşmazlık (etiket veya model; insan incelemesi gerekir)": {
+        "n": 383,
+        "share": 0.2942
+      },
+      "Orta güvenli hata (olası model hatası)": {
+        "n": 162,
+        "share": 0.1244
+      },
+      "Çelişkili etiket grubu (zayıf etiket şüphesi)": {
+        "n": 99,
+        "share": 0.076
+      }
+    },
+    "note": "Kategoriler otomatik ve sezgiseldir. 'Doğrulanmış model hatası' ancak insan etiketlemesiyle belirlenebilir; bu projede insan etiketlemesi yapılmamıştır."
+  },
+  "explainability": {
+    "transformer": {
+      "method": "Kelime çıkarma (occlusion) duyarlılığı",
+      "sample_per_predicted_class": 120,
+      "min_documents_per_word": 8,
+      "top_words": {
+        "Olumsuz": [
+          {
+            "word": "değil",
+            "mean_importance": 0.4133,
+            "documents": 10
+          },
+          {
+            "word": "beğenmedim",
+            "mean_importance": 0.3158,
+            "documents": 8
+          },
+          {
+            "word": "bile",
+            "mean_importance": 0.1177,
+            "documents": 9
+          },
+          {
+            "word": "beden",
+            "mean_importance": 0.1147,
+            "documents": 13
+          },
+          {
+            "word": "hiç",
+            "mean_importance": 0.1127,
+            "documents": 10
+          },
+          {
+            "word": "iade",
+            "mean_importance": 0.0703,
+            "documents": 15
+          },
+          {
+            "word": "çok",
+            "mean_importance": 0.0615,
+            "documents": 25
+          },
+          {
+            "word": "daha",
+            "mean_importance": 0.0606,
+            "documents": 10
+          },
+          {
+            "word": "gibi",
+            "mean_importance": 0.0259,
+            "documents": 17
+          },
+          {
+            "word": "ve",
+            "mean_importance": 0.0127,
+            "documents": 13
+          },
+          {
+            "word": "bu",
+            "mean_importance": 0.0087,
+            "documents": 14
+          },
+          {
+            "word": "kadar",
+            "mean_importance": 0.0086,
+            "documents": 8
+          }
+        ],
+        "Nötr": [
+          {
+            "word": "idare",
+            "mean_importance": 0.2864,
+            "documents": 16
+          },
+          {
+            "word": "geldi",
+            "mean_importance": 0.1729,
+            "documents": 22
+          },
+          {
+            "word": "büyük",
+            "mean_importance": 0.1664,
+            "documents": 15
+          },
+          {
+            "word": "eder",
+            "mean_importance": 0.1397,
+            "documents": 15
+          },
+          {
+            "word": "ama",
+            "mean_importance": 0.1321,
+            "documents": 35
+          },
+          {
+            "word": "gibi",
+            "mean_importance": 0.1118,
+            "documents": 13
+          },
+          {
+            "word": "değil",
+            "mean_importance": 0.0999,
+            "documents": 15
+          },
+          {
+            "word": "için",
+            "mean_importance": 0.0735,
+            "documents": 10
+          },
+          {
+            "word": "küçük",
+            "mean_importance": 0.0732,
+            "documents": 9
+          },
+          {
+            "word": "bir",
+            "mean_importance": 0.064,
+            "documents": 19
+          },
+          {
+            "word": "iade",
+            "mean_importance": 0.0505,
+            "documents": 8
+          },
+          {
+            "word": "daha",
+            "mean_importance": 0.05,
+            "documents": 10
+          }
+        ],
+        "Olumlu": [
+          {
+            "word": "güzel",
+            "mean_importance": 0.0741,
+            "documents": 35
+          },
+          {
+            "word": "iyi",
+            "mean_importance": 0.0514,
+            "documents": 16
+          },
+          {
+            "word": "ürün",
+            "mean_importance": 0.0402,
+            "documents": 26
+          },
+          {
+            "word": "teşekkür",
+            "mean_importance": 0.0379,
+            "documents": 8
+          },
+          {
+            "word": "çok",
+            "mean_importance": 0.0226,
+            "documents": 64
+          },
+          {
+            "word": "beğendim",
+            "mean_importance": 0.0219,
+            "documents": 13
+          },
+          {
+            "word": "da",
+            "mean_importance": 0.0094,
+            "documents": 8
+          },
+          {
+            "word": "tam",
+            "mean_importance": 0.0071,
+            "documents": 9
+          },
+          {
+            "word": "ve",
+            "mean_importance": 0.0053,
+            "documents": 24
+          },
+          {
+            "word": "kullanışlı",
+            "mean_importance": 0.0034,
+            "documents": 9
+          },
+          {
+            "word": "aldım",
+            "mean_importance": 0.0031,
+            "documents": 10
+          },
+          {
+            "word": "kullanıyorum",
+            "mean_importance": 0.0025,
+            "documents": 9
+          }
+        ]
+      },
+      "synthetic_examples": [
+        {
+          "text": "Ürün çok kaliteli, paketleme özenliydi ve kargo hızlı geldi.",
+          "target": "Olumlu",
+          "base_probability": 0.9919,
+          "words": [
+            {
+              "word": "Ürün",
+              "importance": -0.0004
+            },
+            {
+              "word": "çok",
+              "importance": 0.0045
+            },
+            {
+              "word": "kaliteli,",
+              "importance": 0.0068
+            },
+            {
+              "word": "paketleme",
+              "importance": 0.0005
+            },
+            {
+              "word": "özenliydi",
+              "importance": -0.0008
+            },
+            {
+              "word": "ve",
+              "importance": 0.0013
+            },
+            {
+              "word": "kargo",
+              "importance": -0.0007
+            },
+            {
+              "word": "hızlı",
+              "importance": 0.001
+            },
+            {
+              "word": "geldi.",
+              "importance": 0.0002
+            }
+          ]
+        },
+        {
+          "text": "Kumaşı berbat, ilk yıkamada çekti. Kesinlikle tavsiye etmiyorum.",
+          "target": "Olumsuz",
+          "base_probability": 0.9897,
+          "words": [
+            {
+              "word": "Kumaşı",
+              "importance": -0.0007
+            },
+            {
+              "word": "berbat,",
+              "importance": 0.003
+            },
+            {
+              "word": "ilk",
+              "importance": 0.0005
+            },
+            {
+              "word": "yıkamada",
+              "importance": 0.001
+            },
+            {
+              "word": "çekti.",
+              "importance": 0.001
+            },
+            {
+              "word": "Kesinlikle",
+              "importance": 0.0008
+            },
+            {
+              "word": "tavsiye",
+              "importance": 0.0004
+            },
+            {
+              "word": "etmiyorum.",
+              "importance": 0.7732
+            }
+          ]
+        },
+        {
+          "text": "Fiyatına göre idare eder ama beklediğim kadar iyi değil.",
+          "target": "Nötr",
+          "base_probability": 0.9329,
+          "words": [
+            {
+              "word": "Fiyatına",
+              "importance": 0.0044
+            },
+            {
+              "word": "göre",
+              "importance": -0.0019
+            },
+            {
+              "word": "idare",
+              "importance": 0.013
+            },
+            {
+              "word": "eder",
+              "importance": 0.0169
+            },
+            {
+              "word": "ama",
+              "importance": -0.0104
+            },
+            {
+              "word": "beklediğim",
+              "importance": 0.0001
+            },
+            {
+              "word": "kadar",
+              "importance": 0.038
+            },
+            {
+              "word": "iyi",
+              "importance": 0.0069
+            },
+            {
+              "word": "değil.",
+              "importance": 0.8128
+            }
+          ]
+        },
+        {
+          "text": "Rengi güzel ama bedeni küçük geldi, iade edeceğim.",
+          "target": "Nötr",
+          "base_probability": 0.6683,
+          "words": [
+            {
+              "word": "Rengi",
+              "importance": 0.2578
+            },
+            {
+              "word": "güzel",
+              "importance": -0.1078
+            },
+            {
+              "word": "ama",
+              "importance": 0.1396
+            },
+            {
+              "word": "bedeni",
+              "importance": -0.1254
+            },
+            {
+              "word": "küçük",
+              "importance": -0.1041
+            },
+            {
+              "word": "geldi,",
+              "importance": 0.0857
+            },
+            {
+              "word": "iade",
+              "importance": -0.1371
+            },
+            {
+              "word": "edeceğim.",
+              "importance": -0.038
+            }
+          ]
+        }
+      ],
+      "caveat": "Duyarlılık ölçüsüdür; nedensellik veya modelin 'gerekçesi' olarak yorumlanmamalıdır."
+    },
+    "lexical": {
+      "model": "G091-010 (LR üyesi, kelime bloğu ×0,5)",
+      "top_positive_weights": {
+        "Olumsuz": [
+          {
+            "feature": "kalitesiz",
+            "weight": 1.0858
+          },
+          {
+            "feature": "kötü",
+            "weight": 0.9387
+          },
+          {
+            "feature": "etmiyorum",
+            "weight": 0.8965
+          },
+          {
+            "feature": "almayın",
+            "weight": 0.8807
+          },
+          {
+            "feature": "iade",
+            "weight": 0.8101
+          },
+          {
+            "feature": "tavsiye etmiyorum",
+            "weight": 0.7893
+          },
+          {
+            "feature": "hiç",
+            "weight": 0.7651
+          },
+          {
+            "feature": "kotu",
+            "weight": 0.7456
+          },
+          {
+            "feature": "bile",
+            "weight": 0.7389
+          },
+          {
+            "feature": "aldım ama",
+            "weight": 0.7227
+          },
+          {
+            "feature": "değil",
+            "weight": 0.6997
+          },
+          {
+            "feature": "yok",
+            "weight": 0.6414
+          }
+        ],
+        "Nötr": [
+          {
+            "feature": "ama",
+            "weight": 1.0858
+          },
+          {
+            "feature": "güzel kullanışlı",
+            "weight": 0.8294
+          },
+          {
+            "feature": "pek",
+            "weight": 0.8054
+          },
+          {
+            "feature": "yani",
+            "weight": 0.7555
+          },
+          {
+            "feature": "ince",
+            "weight": 0.753
+          },
+          {
+            "feature": "az geldi",
+            "weight": 0.7435
+          },
+          {
+            "feature": "orta",
+            "weight": 0.7211
+          },
+          {
+            "feature": "küçük alın",
+            "weight": 0.6781
+          },
+          {
+            "feature": "idare",
+            "weight": 0.6667
+          },
+          {
+            "feature": "iyi",
+            "weight": 0.6425
+          },
+          {
+            "feature": "guzel beyendim",
+            "weight": 0.6253
+          },
+          {
+            "feature": "dar",
+            "weight": 0.617
+          }
+        ],
+        "Olumlu": [
+          {
+            "feature": "çok iyi",
+            "weight": 1.0118
+          },
+          {
+            "feature": "harika",
+            "weight": 0.8941
+          },
+          {
+            "feature": "güzel",
+            "weight": 0.8163
+          },
+          {
+            "feature": "iyi geldi",
+            "weight": 0.7303
+          },
+          {
+            "feature": "kaliteli",
+            "weight": 0.6954
+          },
+          {
+            "feature": "memnunum",
+            "weight": 0.693
+          },
+          {
+            "feature": "cok guzel",
+            "weight": 0.6922
+          },
+          {
+            "feature": "denemedim",
+            "weight": 0.6699
+          },
+          {
+            "feature": "gayet",
+            "weight": 0.633
+          },
+          {
+            "feature": "hoş",
+            "weight": 0.6193
+          },
+          {
+            "feature": "tam",
+            "weight": 0.5857
+          },
+          {
+            "feature": "rahat",
+            "weight": 0.5353
+          }
+        ]
+      },
+      "caveat": "Doğrusal katsayılar sınıf skoruna katkıdır; korelasyonu yansıtır."
+    }
+  },
+  "human_review_worksheet": {
+    "path": "artifacts/evaluation/g11/insan_inceleme_formu.csv",
+    "rows": 60,
+    "status": "Hazırlandı; insan etiketlemesi henüz yapılmadı.",
+    "in_git": false
+  }
+}

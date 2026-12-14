@@ -1,0 +1,230 @@
+{
+  "registry_version": 1,
+  "frozen_utc": "2026-12-11T19:19:26Z",
+  "selected_model_id": "G092-T02",
+  "display_name": "SentimentTR BERTurk (sınıf ağırlıklı ince ayar)",
+  "model_family": "Transformer ince ayarı (BERT-base, 3 sınıflı başlık)",
+  "base_model": {
+    "id": "dbmdz/bert-base-turkish-cased",
+    "revision": "b6e1de16c983e0f2c70664591ea3f22810072608",
+    "license": "MIT"
+  },
+  "artifact_dir": "artifacts/models/g092/T02",
+  "artifact_sha256": {
+    "model/model.safetensors": "f35375362b6203eafacd020361fd34c75a367aa1210043f34eccf5b3e113b233",
+    "model/config.json": "0607264bc48be204e09dcd83a71b3f34ff41bb9b105bccacfd4beb35b25edc17",
+    "tokenizer/tokenizer.json": "e82f3a65aa9fd24f6fa15d48fa477c77e5f523c7966c5aba7f1cc1b5f50f2588",
+    "tokenizer/vocab.txt": "ca72d2012b1e46ed42f5df2dc9675f9da0b37a481601785cb4dff91f67fcca65",
+    "tokenizer/tokenizer_config.json": "a863b0d6fdec6d084c23c89f7d814cabbb263676e2717c3b300dd2084c79652c",
+    "tokenizer/special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "training_config.json": "efb28581ed6dfe043cb38487caf67ee7607dc8d13443bba9cb16f188b271f05b",
+    "label_map.json": "7ad2291e2dc51d2623bd92f51b95fb2d2f77e6e00dee208f301929ae678efa4f",
+    "reliability_calibrator.joblib": "665ec4446608927a1321a34893363c4002a3d98176ad71fa3c323d14121d051c"
+  },
+  "artifact_bytes": 443872018,
+  "selection_rationale": "T02 ve T04 validation Macro-F1'de 0,005 eşitlik aralığında (0,6922 / 0,6925). Nötr+Olumsuz F1 toplamındaki farkın %95 bootstrap aralığı [-0.019, 0.0167] sıfırı içerdiği için fark ölçüm çözünürlüğünün altındadır; politikanın sonraki ölçütü olan çıkarım maliyeti ve karmaşıklık tek modelli T02'yi gösterir (T04 ek bir TF-IDF modeli ve iki ön işleme yolu gerektirir, ölçülen kazanç yoktur).",
+  "selection_policy": "En yüksek validation Macro-F1; 0,005 içinde eşitlik; Nötr+Olumsuz F1, |açık|, çıkarım maliyeti.",
+  "preprocessing": {
+    "function": "sentimenttr.features.prepare_inference_texts (G04, sürüm 1)",
+    "additional": "sentimenttr.transformer_integration.mask_mentions (@kullanıcı → <mention>)"
+  },
+  "tokenizer": {
+    "type": "WordPiece (BertTokenizerFast)",
+    "cased": true,
+    "max_length": 72,
+    "truncation": true
+  },
+  "training": {
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "max_epochs": 3,
+    "batch_size": 32,
+    "max_grad_norm": 1.0,
+    "dropout": 0.1,
+    "patience": 2,
+    "fp16": true,
+    "class_weight_power": 0.5,
+    "class_weights": [
+      2.450295,
+      2.621188,
+      0.609949
+    ],
+    "seed": 42
+  },
+  "training_environment": {
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "python": "3.13.18"
+  },
+  "label_map": {
+    "Olumsuz": 0,
+    "Nötr": 1,
+    "Olumlu": 2
+  },
+  "dataset": {
+    "raw_sha256": "ff7bc62104b7351484a97e139df5d362b5a5284bdb31a46436056b19087f6b18",
+    "export_csv_sha256": "275733f3f1c958dfbf55af8d6f92c0b4846f5d3f2cf079d1cccfe65352588161"
+  },
+  "split": {
+    "assignment_fingerprint": "4aa0b26ace49a6302b1837cd9b7bd46579a6a6fc4d61797593b238081a7f7aaa",
+    "train": 74409,
+    "validation": 15949,
+    "test": 15946
+  },
+  "validation_metrics": {
+    "accuracy": 0.921625,
+    "macro_f1": 0.692217,
+    "weighted_f1": 0.924993,
+    "macro_precision": 0.680882,
+    "macro_recall": 0.706533,
+    "balanced_accuracy": 0.706533,
+    "per_class": {
+      "Olumsuz": {
+        "precision": 0.716201,
+        "recall": 0.722661,
+        "f1": 0.719416,
+        "support": 887
+      },
+      "Nötr": {
+        "precision": 0.353187,
+        "recall": 0.436693,
+        "f1": 0.390526,
+        "support": 774
+      },
+      "Olumlu": {
+        "precision": 0.973257,
+        "recall": 0.960246,
+        "f1": 0.966708,
+        "support": 14288
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Olumsuz",
+        "Nötr",
+        "Olumlu"
+      ],
+      "rows": "gerçek sınıf",
+      "columns": "tahmin edilen sınıf",
+      "values": [
+        [
+          641,
+          171,
+          75
+        ],
+        [
+          134,
+          338,
+          302
+        ],
+        [
+          120,
+          448,
+          13720
+        ]
+      ]
+    }
+  },
+  "dev_holdout_metrics": {
+    "accuracy": 0.92501,
+    "macro_f1": 0.693937,
+    "weighted_f1": 0.926313,
+    "macro_precision": 0.68627,
+    "macro_recall": 0.702096,
+    "balanced_accuracy": 0.702096,
+    "per_class": {
+      "Olumsuz": {
+        "precision": 0.721963,
+        "recall": 0.748184,
+        "f1": 0.734839,
+        "support": 413
+      },
+      "Nötr": {
+        "precision": 0.365979,
+        "recall": 0.393352,
+        "f1": 0.379172,
+        "support": 361
+      },
+      "Olumlu": {
+        "precision": 0.970868,
+        "recall": 0.964752,
+        "f1": 0.9678,
+        "support": 6667
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Olumsuz",
+        "Nötr",
+        "Olumlu"
+      ],
+      "rows": "gerçek sınıf",
+      "columns": "tahmin edilen sınıf",
+      "values": [
+        [
+          309,
+          65,
+          39
+        ],
+        [
+          65,
+          142,
+          154
+        ],
+        [
+          54,
+          181,
+          6432
+        ]
+      ]
+    }
+  },
+  "calibration": {
+    "method": "İzotonik regresyon: en yüksek softmax olasılığı → doğruluk; yalnızca train içi dev ayrımında fit edildi",
+    "validation_ece_raw": 0.0258,
+    "validation_ece_calibrated": 0.0069,
+    "interpretation": "Tahminin doğru olma olasılığının tahmini; sınıf olasılık dağılımı softmax çıktısıdır."
+  },
+  "cpu_runtime": {
+    "threads": 8,
+    "model_rss_mb": 260.6,
+    "process_rss_after_inference_mb": 868.4,
+    "load_seconds": 3.43,
+    "batch_texts_per_second": 31.3,
+    "single_prediction_ms_median": 28.5
+  },
+  "cpu_parity_full_validation": {
+    "records": 15949,
+    "argmax_agreement": 0.999937,
+    "label_disagreements": 1,
+    "max_abs_logit_difference": 0.01081,
+    "max_abs_probability_difference": 0.00198,
+    "cpu_seconds": 323.0,
+    "cpu_texts_per_second": 49.4
+  },
+  "dependencies_inference": {
+    "python": "3.12.3",
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.8.0"
+  },
+  "runtime_requirements": "CPU, ≈0,9 GB RAM süreç belleği, ≈424 MB disk; internet gerekmez.",
+  "lightweight_alternative": {
+    "model_id": "G091-010",
+    "artifact_dir": "artifacts/models/g091",
+    "artifact_sha256": "4500cc608f31b49a7e15910a21870d18c79e9087e51bfc94d53756682306dd8b",
+    "validation_macro_f1": 0.657076
+  },
+  "known_limitations": [
+    "Etiketler yıldız puanından türetilmiş zayıf etiketlerdir; insan doğrulaması yapılmamıştır.",
+    "Nötr sınıfı F1 ≈ 0,39; Nötr tahminleri düşük güvenilirliklidir.",
+    "Validation 75'ten fazla yapılandırmada kullanıldı; validation skorları iyimser olabilir.",
+    "Model tek bir e-ticaret platformu ve ürün yelpazesiyle eğitildi; alan dışı genelleme ölçülmedi.",
+    "Eğitim GPU'da fp16 ile yapıldı; CPU çıkarımı fp32'dir (tam validation eşitliği raporlandı)."
+  ],
+  "test_partition_accessed_before_freeze": false
+}

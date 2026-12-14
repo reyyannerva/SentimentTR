@@ -1,0 +1,932 @@
+{
+ "protokol": "dev 5-kat grup-ayrık dış çapraz uydurma; iç katlarda hiperparametre; ofsetler dev'de; val bir kez; test yok",
+ "üyeler": [
+  "T02",
+  "G21-R43",
+  "G21-R44",
+  "G21-MT",
+  "K1b",
+  "K2",
+  "K2-S43",
+  "K3",
+  "LEX",
+  "MT5"
+ ],
+ "özellik_adları": {
+  "meta": [
+   "ent_mean",
+   "margin_mean",
+   "std_p_neg",
+   "std_p_neu",
+   "std_p_pos",
+   "vote_neg",
+   "vote_neu",
+   "vote_pos",
+   "disagree",
+   "mean_member_entropy",
+   "exp_star",
+   "var_star",
+   "p_star3"
+  ],
+  "text": [
+   "len_char",
+   "len_word",
+   "ttr",
+   "neg_word",
+   "neg_suffix",
+   "contrast",
+   "emoji",
+   "exclaim",
+   "question",
+   "ellipsis",
+   "repeat",
+   "upper_share",
+   "no_tr_char"
+  ]
+ },
+ "referans_T02": {
+  "dev_cf": {
+   "macro_f1": 0.6807,
+   "accuracy": 0.9168,
+   "balanced_accuracy": 0.693,
+   "min_class_f1": 0.375,
+   "f1_Olumsuz": 0.702,
+   "f1_Nötr": 0.375,
+   "f1_Olumlu": 0.9651,
+   "precision_Nötr": 0.3221,
+   "recall_Nötr": 0.4488,
+   "nll": 0.2269,
+   "ece": 0.0228
+  },
+  "val_offset": {
+   "macro_f1": 0.6938,
+   "accuracy": 0.9201,
+   "balanced_accuracy": 0.7037,
+   "min_class_f1": 0.4051,
+   "f1_Olumsuz": 0.7099,
+   "f1_Nötr": 0.4051,
+   "f1_Olumlu": 0.9663,
+   "precision_Nötr": 0.3448,
+   "recall_Nötr": 0.491,
+   "nll": 0.2369,
+   "ece": 0.0258
+  }
+ },
+ "dev_sıralaması": [
+  "M9_olceksiz_yigin+belirsizlik",
+  "M0_G70_yigin",
+  "M5_anlasmazlik_kapili_uzmanlar",
+  "M4_sinifa_ozel_kisitli_fuzyon",
+  "M6_ikili_sinir_uzmanlari",
+  "M1_yigin+belirsizlik",
+  "M3_sig_gradyan_artirma",
+  "M2_yigin+belirsizlik+metin",
+  "M8_grup_yumusak_hedef_meta",
+  "M7_guvenilirlik_agirlikli_meta"
+ ],
+ "adaylar": {
+  "M0_G70_yigin": {
+   "hipotez": "G70 referansı: log-olasılıklar üzerinde çok terimli LR",
+   "yeni_mi": false,
+   "cfg": {
+    "özellik": "BASE",
+    "C": 0.01
+   },
+   "dev_cf": {
+    "macro_f1": 0.7113,
+    "accuracy": 0.9277,
+    "balanced_accuracy": 0.7243,
+    "min_class_f1": 0.4021,
+    "f1_Olumsuz": 0.763,
+    "f1_Nötr": 0.4021,
+    "f1_Olumlu": 0.9687,
+    "precision_Nötr": 0.378,
+    "recall_Nötr": 0.4294,
+    "nll": 0.1869,
+    "ece": 0.0054
+   },
+   "val_raw": {
+    "macro_f1": 0.6514,
+    "accuracy": 0.9306,
+    "balanced_accuracy": 0.6423,
+    "min_class_f1": 0.2487,
+    "f1_Olumsuz": 0.7359,
+    "f1_Nötr": 0.2487,
+    "f1_Olumlu": 0.9697,
+    "precision_Nötr": 0.3917,
+    "recall_Nötr": 0.1822,
+    "nll": 0.1927,
+    "ece": 0.0033
+   },
+   "val_offset": {
+    "macro_f1": 0.6999,
+    "accuracy": 0.9229,
+    "balanced_accuracy": 0.7139,
+    "min_class_f1": 0.4016,
+    "f1_Olumsuz": 0.7308,
+    "f1_Nötr": 0.4016,
+    "f1_Olumlu": 0.9672,
+    "precision_Nötr": 0.3579,
+    "recall_Nötr": 0.4574,
+    "nll": 0.1927,
+    "ece": 0.0033
+   },
+   "offsets": [
+    0.5,
+    0.9,
+    0.0
+   ],
+   "val_confusion_offset": [
+    [
+     642,
+     174,
+     71
+    ],
+    [
+     125,
+     354,
+     295
+    ],
+    [
+     103,
+     461,
+     13724
+    ]
+   ],
+   "vs_T02": {
+    "diff": 0.0061,
+    "ci95": [
+     -0.0035,
+     0.0158
+    ],
+    "p_holm": 0.922
+   }
+  },
+  "M9_olceksiz_yigin+belirsizlik": {
+   "hipotez": "Belirsizlik/anlaşmazlık özetleri, G70 ile aynı ölçeksiz LR'ye eklenince bilgi katar (M1'deki düşüş standartlaştırmadan kaynaklanıyordu; G74 ablasyonu)",
+   "yeni_mi": true,
+   "cfg": {
+    "özellik": "META",
+    "seçilen": "C=0.01",
+    "iç_skorlar": {
+     "C=0.003": 0.704,
+     "C=0.01": 0.7098,
+     "C=0.03": 0.6962,
+     "C=0.1": 0.7,
+     "C=0.3": 0.7023,
+     "C=1.0": 0.7034
+    },
+    "sure_sn": 6.3,
+    "kaynak": "G74 ablasyonu (dev)"
+   },
+   "dev_cf": {
+    "macro_f1": 0.7141,
+    "accuracy": 0.9317,
+    "balanced_accuracy": 0.7165,
+    "min_class_f1": 0.4078,
+    "f1_Olumsuz": 0.7641,
+    "f1_Nötr": 0.4078,
+    "f1_Olumlu": 0.9706,
+    "precision_Nötr": 0.4083,
+    "recall_Nötr": 0.4072,
+    "nll": 0.1869,
+    "ece": 0.0055
+   },
+   "val_raw": {
+    "macro_f1": 0.6511,
+    "accuracy": 0.9307,
+    "balanced_accuracy": 0.6423,
+    "min_class_f1": 0.2482,
+    "f1_Olumsuz": 0.7354,
+    "f1_Nötr": 0.2482,
+    "f1_Olumlu": 0.9697,
+    "precision_Nötr": 0.3955,
+    "recall_Nötr": 0.1809,
+    "nll": 0.1927,
+    "ece": 0.0039
+   },
+   "val_offset": {
+    "macro_f1": 0.7004,
+    "accuracy": 0.9233,
+    "balanced_accuracy": 0.7144,
+    "min_class_f1": 0.4032,
+    "f1_Olumsuz": 0.7307,
+    "f1_Nötr": 0.4032,
+    "f1_Olumlu": 0.9674,
+    "precision_Nötr": 0.3605,
+    "recall_Nötr": 0.4574,
+    "nll": 0.1927,
+    "ece": 0.0039
+   },
+   "offsets": [
+    0.5,
+    0.9,
+    0.0
+   ],
+   "val_confusion_offset": [
+    [
+     643,
+     173,
+     71
+    ],
+    [
+     126,
+     354,
+     294
+    ],
+    [
+     104,
+     455,
+     13729
+    ]
+   ],
+   "vs_T02": {
+    "diff": 0.0067,
+    "ci95": [
+     -0.003,
+     0.0164
+    ],
+    "p_holm": 0.8546
+   }
+  },
+  "M1_yigin+belirsizlik": {
+   "hipotez": "Güven, marj ve modeller arası anlaşmazlık özetleri doğrusal yığına bilgi ekler",
+   "yeni_mi": true,
+   "cfg": {
+    "özellik": "META",
+    "seçilen": "C=0.3",
+    "iç_skorlar": {
+     "C=0.003": 0.7,
+     "C=0.01": 0.7078,
+     "C=0.03": 0.7072,
+     "C=0.1": 0.7031,
+     "C=0.3": 0.7105,
+     "C=1.0": 0.708
+    },
+    "sure_sn": 5.5
+   },
+   "dev_cf": {
+    "macro_f1": 0.6971,
+    "accuracy": 0.9238,
+    "balanced_accuracy": 0.7084,
+    "min_class_f1": 0.3966,
+    "f1_Olumsuz": 0.7264,
+    "f1_Nötr": 0.3966,
+    "f1_Olumlu": 0.9682,
+    "precision_Nötr": 0.357,
+    "recall_Nötr": 0.446,
+    "nll": 0.1901,
+    "ece": 0.0069
+   },
+   "val_raw": {
+    "macro_f1": 0.6567,
+    "accuracy": 0.9305,
+    "balanced_accuracy": 0.6463,
+    "min_class_f1": 0.273,
+    "f1_Olumsuz": 0.7278,
+    "f1_Nötr": 0.273,
+    "f1_Olumlu": 0.9695,
+    "precision_Nötr": 0.4228,
+    "recall_Nötr": 0.2016,
+    "nll": 0.1954,
+    "ece": 0.0048
+   },
+   "val_offset": {
+    "macro_f1": 0.6987,
+    "accuracy": 0.9219,
+    "balanced_accuracy": 0.7167,
+    "min_class_f1": 0.4091,
+    "f1_Olumsuz": 0.7199,
+    "f1_Nötr": 0.4091,
+    "f1_Olumlu": 0.967,
+    "precision_Nötr": 0.3598,
+    "recall_Nötr": 0.4742,
+    "nll": 0.1954,
+    "ece": 0.0048
+   },
+   "offsets": [
+    0.7,
+    1.1,
+    0.0
+   ],
+   "val_confusion_offset": [
+    [
+     636,
+     186,
+     65
+    ],
+    [
+     124,
+     367,
+     283
+    ],
+    [
+     120,
+     467,
+     13701
+    ]
+   ],
+   "vs_T02": {
+    "diff": 0.0049,
+    "ci95": [
+     -0.0054,
+     0.0163
+    ],
+    "p_holm": 1.0
+   }
+  },
+  "M2_yigin+belirsizlik+metin": {
+   "hipotez": "Dilsel özellikler (uzunluk, olumsuzlama, karşıtlık, emoji, noktalama) hangi modele güvenileceğini belirlemeye yardım eder",
+   "yeni_mi": true,
+   "cfg": {
+    "özellik": "FULL",
+    "seçilen": "C=0.3",
+    "iç_skorlar": {
+     "C=0.003": 0.7042,
+     "C=0.01": 0.7033,
+     "C=0.03": 0.6988,
+     "C=0.1": 0.7006,
+     "C=0.3": 0.7054,
+     "C=1.0": 0.7006
+    },
+    "sure_sn": 5.7
+   },
+   "dev_cf": {
+    "macro_f1": 0.6915,
+    "accuracy": 0.9239,
+    "balanced_accuracy": 0.6959,
+    "min_class_f1": 0.3823,
+    "f1_Olumsuz": 0.7239,
+    "f1_Nötr": 0.3823,
+    "f1_Olumlu": 0.9682,
+    "precision_Nötr": 0.352,
+    "recall_Nötr": 0.4183,
+    "nll": 0.1932,
+    "ece": 0.0078
+   },
+   "val_raw": {
+    "macro_f1": 0.6566,
+    "accuracy": 0.9297,
+    "balanced_accuracy": 0.6459,
+    "min_class_f1": 0.2835,
+    "f1_Olumsuz": 0.7168,
+    "f1_Nötr": 0.2835,
+    "f1_Olumlu": 0.9696,
+    "precision_Nötr": 0.4134,
+    "recall_Nötr": 0.2158,
+    "nll": 0.1975,
+    "ece": 0.0061
+   },
+   "val_offset": {
+    "macro_f1": 0.6909,
+    "accuracy": 0.9169,
+    "balanced_accuracy": 0.7231,
+    "min_class_f1": 0.3889,
+    "f1_Olumsuz": 0.7196,
+    "f1_Nötr": 0.3889,
+    "f1_Olumlu": 0.9644,
+    "precision_Nötr": 0.3362,
+    "recall_Nötr": 0.4612,
+    "nll": 0.1975,
+    "ece": 0.0061
+   },
+   "offsets": [
+    1.2,
+    1.3,
+    0.0
+   ],
+   "val_confusion_offset": [
+    [
+     671,
+     161,
+     55
+    ],
+    [
+     159,
+     357,
+     258
+    ],
+    [
+     148,
+     544,
+     13596
+    ]
+   ],
+   "vs_T02": {
+    "diff": -0.0028,
+    "ci95": [
+     -0.0133,
+     0.009
+    ],
+    "p_holm": 1.0
+   }
+  },
+  "M3_sig_gradyan_artirma": {
+   "hipotez": "Sığ, düzenlileştirilmiş gradyan artırma doğrusal olmayan etkileşimleri yakalar",
+   "yeni_mi": true,
+   "cfg": {
+    "özellik": "FULL",
+    "seçilen": "d=2,it=150",
+    "iç_skorlar": {
+     "d=2,it=150": 0.6888,
+     "d=2,it=300": 0.6833,
+     "d=3,it=150": 0.6885,
+     "d=3,it=300": 0.6884
+    },
+    "sure_sn": 18.1
+   },
+   "dev_cf": {
+    "macro_f1": 0.6952,
+    "accuracy": 0.9207,
+    "balanced_accuracy": 0.7082,
+    "min_class_f1": 0.4023,
+    "f1_Olumsuz": 0.7161,
+    "f1_Nötr": 0.4023,
+    "f1_Olumlu": 0.9671,
+    "precision_Nötr": 0.3424,
+    "recall_Nötr": 0.4875,
+    "nll": 0.1949,
+    "ece": 0.0063
+   },
+   "val_raw": {
+    "macro_f1": 0.6549,
+    "accuracy": 0.9315,
+    "balanced_accuracy": 0.6416,
+    "min_class_f1": 0.2636,
+    "f1_Olumsuz": 0.7311,
+    "f1_Nötr": 0.2636,
+    "f1_Olumlu": 0.9701,
+    "precision_Nötr": 0.4241,
+    "recall_Nötr": 0.1912,
+    "nll": 0.1972,
+    "ece": 0.0045
+   },
+   "val_offset": {
+    "macro_f1": 0.6935,
+    "accuracy": 0.9152,
+    "balanced_accuracy": 0.7208,
+    "min_class_f1": 0.3953,
+    "f1_Olumsuz": 0.7215,
+    "f1_Nötr": 0.3953,
+    "f1_Olumlu": 0.9636,
+    "precision_Nötr": 0.3248,
+    "recall_Nötr": 0.5052,
+    "nll": 0.1972,
+    "ece": 0.0045
+   },
+   "offsets": [
+    0.8,
+    1.3,
+    0.0
+   ],
+   "val_confusion_offset": [
+    [
+     627,
+     207,
+     53
+    ],
+    [
+     120,
+     391,
+     263
+    ],
+    [
+     104,
+     606,
+     13578
+    ]
+   ],
+   "vs_T02": {
+    "diff": -0.0003,
+    "ci95": [
+     -0.0099,
+     0.0102
+    ],
+    "p_holm": 1.0
+   }
+  },
+  "M4_sinifa_ozel_kisitli_fuzyon": {
+   "hipotez": "Sınıfa özel kısıtlı logit ağırlıkları küçük dev'de yığından daha az varyanslıdır",
+   "yeni_mi": true,
+   "cfg": {
+    "özellik": "LOGP3",
+    "seçilen": "l2=0.001",
+    "iç_skorlar": {
+     "l2=0.0001": 0.6979,
+     "l2=0.001": 0.7035,
+     "l2=0.01": 0.7031
+    },
+    "sure_sn": 5.4
+   },
+   "dev_cf": {
+    "macro_f1": 0.7022,
+    "accuracy": 0.9266,
+    "balanced_accuracy": 0.7055,
+    "min_class_f1": 0.4046,
+    "f1_Olumsuz": 0.7327,
+    "f1_Nötr": 0.4046,
+    "f1_Olumlu": 0.9693,
+    "precision_Nötr": 0.3721,
+    "recall_Nötr": 0.4432,
+    "nll": 0.1886,
+    "ece": 0.0056
+   },
+   "val_raw": {
+    "macro_f1": 0.6704,
+    "accuracy": 0.9307,
+    "balanced_accuracy": 0.6582,
+    "min_class_f1": 0.3088,
+    "f1_Olumsuz": 0.7323,
+    "f1_Nötr": 0.3088,
+    "f1_Olumlu": 0.97,
+    "precision_Nötr": 0.4055,
+    "recall_Nötr": 0.2494,
+    "nll": 0.1935,
+    "ece": 0.0069
+   },
+   "val_offset": {
+    "macro_f1": 0.6981,
+    "accuracy": 0.9191,
+    "balanced_accuracy": 0.7154,
+    "min_class_f1": 0.4042,
+    "f1_Olumsuz": 0.7248,
+    "f1_Nötr": 0.4042,
+    "f1_Olumlu": 0.9651,
+    "precision_Nötr": 0.3429,
+    "recall_Nötr": 0.4922,
+    "nll": 0.1935,
+    "ece": 0.0069
+   },
+   "offsets": [
+    0.5,
+    1.1,
+    0.0
+   ],
+   "val_confusion_offset": [
+    [
+     619,
+     194,
+     74
+    ],
+    [
+     109,
+     381,
+     284
+    ],
+    [
+     93,
+     536,
+     13659
+    ]
+   ],
+   "vs_T02": {
+    "diff": 0.0043,
+    "ci95": [
+     -0.0038,
+     0.0125
+    ],
+    "p_holm": 1.0
+   }
+  },
+  "M5_anlasmazlik_kapili_uzmanlar": {
+   "hipotez": "Modellerin anlaştığı ve anlaşmadığı bölgeler farklı birleştirme kuralı gerektirir (sert kapılı uzmanlar karışımı)",
+   "yeni_mi": true,
+   "cfg": {
+    "özellik": "FULL",
+    "seçilen": "C=0.01",
+    "iç_skorlar": {
+     "C=0.003": 0.7101,
+     "C=0.01": 0.7199,
+     "C=0.03": 0.7105,
+     "C=0.1": 0.6969,
+     "C=0.3": 0.6873,
+     "C=1.0": 0.683
+    },
+    "sure_sn": 9.4,
+    "kapı": "disagree"
+   },
+   "dev_cf": {
+    "macro_f1": 0.7078,
+    "accuracy": 0.9288,
+    "balanced_accuracy": 0.7112,
+    "min_class_f1": 0.4174,
+    "f1_Olumsuz": 0.7357,
+    "f1_Nötr": 0.4174,
+    "f1_Olumlu": 0.9704,
+    "precision_Nötr": 0.3881,
+    "recall_Nötr": 0.4515,
+    "nll": 0.1877,
+    "ece": 0.0057
+   },
+   "val_raw": {
+    "macro_f1": 0.6561,
+    "accuracy": 0.9311,
+    "balanced_accuracy": 0.6441,
+    "min_class_f1": 0.2733,
+    "f1_Olumsuz": 0.7246,
+    "f1_Nötr": 0.2733,
+    "f1_Olumlu": 0.9703,
+    "precision_Nötr": 0.4187,
+    "recall_Nötr": 0.2028,
+    "nll": 0.1932,
+    "ece": 0.0032
+   },
+   "val_offset": {
+    "macro_f1": 0.6978,
+    "accuracy": 0.9205,
+    "balanced_accuracy": 0.7128,
+    "min_class_f1": 0.4162,
+    "f1_Olumsuz": 0.7105,
+    "f1_Nötr": 0.4162,
+    "f1_Olumlu": 0.9667,
+    "precision_Nötr": 0.3514,
+    "recall_Nötr": 0.5103,
+    "nll": 0.1932,
+    "ece": 0.0032
+   },
+   "offsets": [
+    0.5,
+    1.1,
+    0.0
+   ],
+   "val_confusion_offset": [
+    [
+     594,
+     230,
+     63
+    ],
+    [
+     94,
+     395,
+     285
+    ],
+    [
+     97,
+     499,
+     13692
+    ]
+   ],
+   "vs_T02": {
+    "diff": 0.004,
+    "ci95": [
+     -0.0062,
+     0.0138
+    ],
+    "p_holm": 1.0
+   }
+  },
+  "M6_ikili_sinir_uzmanlari": {
+   "hipotez": "Olumsuz/Nötr ve Nötr/Olumlu sınırları ayrı uzmanlarla öğrenilir; çift birleştirme (Wu-Lin-Weng) olasılık tutarlılığını korur",
+   "yeni_mi": true,
+   "cfg": {
+    "özellik": "FULL",
+    "seçilen": "C=0.01",
+    "iç_skorlar": {
+     "C=0.003": 0.7032,
+     "C=0.01": 0.7123,
+     "C=0.03": 0.7018,
+     "C=0.1": 0.7031,
+     "C=0.3": 0.6997,
+     "C=1.0": 0.7018
+    },
+    "sure_sn": 4.7
+   },
+   "dev_cf": {
+    "macro_f1": 0.7007,
+    "accuracy": 0.9202,
+    "balanced_accuracy": 0.7194,
+    "min_class_f1": 0.4014,
+    "f1_Olumsuz": 0.7347,
+    "f1_Nötr": 0.4014,
+    "f1_Olumlu": 0.9659,
+    "precision_Nötr": 0.3411,
+    "recall_Nötr": 0.4875,
+    "nll": 0.4183,
+    "ece": 0.0644
+   },
+   "val_raw": {
+    "macro_f1": 0.6526,
+    "accuracy": 0.8477,
+    "balanced_accuracy": 0.7566,
+    "min_class_f1": 0.3084,
+    "f1_Olumsuz": 0.7274,
+    "f1_Nötr": 0.3084,
+    "f1_Olumlu": 0.922,
+    "precision_Nötr": 0.2018,
+    "recall_Nötr": 0.6537,
+    "nll": 0.4307,
+    "ece": 0.0499
+   },
+   "val_offset": {
+    "macro_f1": 0.695,
+    "accuracy": 0.9157,
+    "balanced_accuracy": 0.7268,
+    "min_class_f1": 0.3946,
+    "f1_Olumsuz": 0.7267,
+    "f1_Nötr": 0.3946,
+    "f1_Olumlu": 0.9636,
+    "precision_Nötr": 0.3287,
+    "recall_Nötr": 0.4935,
+    "nll": 0.4307,
+    "ece": 0.0499
+   },
+   "offsets": [
+    -1.7,
+    -1.6,
+    0.0
+   ],
+   "val_confusion_offset": [
+    [
+     654,
+     181,
+     52
+    ],
+    [
+     139,
+     382,
+     253
+    ],
+    [
+     120,
+     599,
+     13569
+    ]
+   ],
+   "vs_T02": {
+    "diff": 0.0012,
+    "ci95": [
+     -0.0084,
+     0.0117
+    ],
+    "p_holm": 1.0
+   }
+  },
+  "M7_guvenilirlik_agirlikli_meta": {
+   "hipotez": "Sınıf toplamını koruyan, eğitim-içi OOF güvenilirlik ağırlıkları olası gürültülü kayıtların meta-model üzerindeki etkisini azaltır",
+   "yeni_mi": true,
+   "cfg": {
+    "özellik": "FULL",
+    "seçilen": "C=0.3",
+    "iç_skorlar": {
+     "C=0.3": 0.6976
+    },
+    "sure_sn": 8.2,
+    "C_M2_den": 0.3,
+    "floor": 0.3,
+    "q": 0.2
+   },
+   "dev_cf": {
+    "macro_f1": 0.6822,
+    "accuracy": 0.9234,
+    "balanced_accuracy": 0.6764,
+    "min_class_f1": 0.3826,
+    "f1_Olumsuz": 0.695,
+    "f1_Nötr": 0.3826,
+    "f1_Olumlu": 0.969,
+    "precision_Nötr": 0.3468,
+    "recall_Nötr": 0.4266,
+    "nll": 0.2023,
+    "ece": 0.0151
+   },
+   "val_raw": {
+    "macro_f1": 0.6837,
+    "accuracy": 0.9278,
+    "balanced_accuracy": 0.6813,
+    "min_class_f1": 0.3591,
+    "f1_Olumsuz": 0.7223,
+    "f1_Nötr": 0.3591,
+    "f1_Olumlu": 0.9696,
+    "precision_Nötr": 0.3858,
+    "recall_Nötr": 0.3359,
+    "nll": 0.2077,
+    "ece": 0.0162
+   },
+   "val_offset": {
+    "macro_f1": 0.6928,
+    "accuracy": 0.9175,
+    "balanced_accuracy": 0.7187,
+    "min_class_f1": 0.4008,
+    "f1_Olumsuz": 0.7123,
+    "f1_Nötr": 0.4008,
+    "f1_Olumlu": 0.9652,
+    "precision_Nötr": 0.3381,
+    "recall_Nötr": 0.4922,
+    "nll": 0.2077,
+    "ece": 0.0162
+   },
+   "offsets": [
+    0.7,
+    1.0,
+    0.0
+   ],
+   "val_confusion_offset": [
+    [
+     630,
+     202,
+     55
+    ],
+    [
+     131,
+     381,
+     262
+    ],
+    [
+     121,
+     544,
+     13623
+    ]
+   ],
+   "vs_T02": {
+    "diff": -0.001,
+    "ci95": [
+     -0.0115,
+     0.0107
+    ],
+    "p_holm": 1.0
+   }
+  },
+  "M8_grup_yumusak_hedef_meta": {
+   "hipotez": "Aynı metin grubundaki çelişkili etiketlerin ampirik dağılımı meta-modelde yumuşak hedef olarak kullanılır (etiket değişmez)",
+   "yeni_mi": true,
+   "cfg": {
+    "özellik": "FULL",
+    "seçilen": "C=0.3",
+    "iç_skorlar": {
+     "C=0.3": 0.7078
+    },
+    "sure_sn": 2.7,
+    "C_M2_den": 0.3
+   },
+   "dev_cf": {
+    "macro_f1": 0.6904,
+    "accuracy": 0.9235,
+    "balanced_accuracy": 0.695,
+    "min_class_f1": 0.3808,
+    "f1_Olumsuz": 0.7223,
+    "f1_Nötr": 0.3808,
+    "f1_Olumlu": 0.9681,
+    "precision_Nötr": 0.3495,
+    "recall_Nötr": 0.4183,
+    "nll": 0.1933,
+    "ece": 0.0076
+   },
+   "val_raw": {
+    "macro_f1": 0.6562,
+    "accuracy": 0.9297,
+    "balanced_accuracy": 0.6458,
+    "min_class_f1": 0.2818,
+    "f1_Olumsuz": 0.7171,
+    "f1_Nötr": 0.2818,
+    "f1_Olumlu": 0.9696,
+    "precision_Nötr": 0.4109,
+    "recall_Nötr": 0.2145,
+    "nll": 0.1975,
+    "ece": 0.0059
+   },
+   "val_offset": {
+    "macro_f1": 0.6879,
+    "accuracy": 0.9252,
+    "balanced_accuracy": 0.7002,
+    "min_class_f1": 0.3731,
+    "f1_Olumsuz": 0.7218,
+    "f1_Nötr": 0.3731,
+    "f1_Olumlu": 0.9686,
+    "precision_Nötr": 0.3729,
+    "recall_Nötr": 0.3734,
+    "nll": 0.1975,
+    "ece": 0.0059
+   },
+   "offsets": [
+    0.8,
+    0.8,
+    0.0
+   ],
+   "val_confusion_offset": [
+    [
+     676,
+     136,
+     75
+    ],
+    [
+     163,
+     289,
+     322
+    ],
+    [
+     147,
+     350,
+     13791
+    ]
+   ],
+   "vs_T02": {
+    "diff": -0.0059,
+    "ci95": [
+     -0.0178,
+     0.0057
+    ],
+    "p_holm": 1.0
+   }
+  }
+ },
+ "sure_sn": 144.3
+}

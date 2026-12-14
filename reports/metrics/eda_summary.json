@@ -1,0 +1,656 @@
+{
+  "class_imbalance": {
+    "majority_class": "Olumlu",
+    "majority_to_negative_ratio": 16.5406,
+    "majority_to_neutral_ratio": 18.8397,
+    "minority_to_minority_ratio": 1.139,
+    "theoretical_raw_distribution_baseline": {
+      "accuracy": 0.898,
+      "macro_f1": 0.3154,
+      "prediction": "Her örneği en sık sınıf olarak tahmin et",
+      "trained_model_result": false
+    }
+  },
+  "dataset": {
+    "blank_values_by_column": {
+      "product_name": 0,
+      "review_body": 0,
+      "review_rating": 0
+    },
+    "column_count": 3,
+    "columns": [
+      "product_name",
+      "review_rating",
+      "review_body"
+    ],
+    "csv_storage_types": {
+      "product_name": "string",
+      "review_body": "string",
+      "review_rating": "string"
+    },
+    "invalid_rating_count": 0,
+    "labels_are_rating_derived_not_human_annotated": true,
+    "logical_types": {
+      "product_name": "string",
+      "review_body": "string",
+      "review_rating": "integer-like rating validated from text"
+    },
+    "missing_values_by_column": {
+      "product_name": 0,
+      "review_body": 0,
+      "review_rating": 0
+    },
+    "rating_value_types": {
+      "integer": 110180,
+      "non_integer_or_non_numeric": 0,
+      "out_of_range": 0
+    },
+    "row_count": 110180,
+    "unexpected_columns": [],
+    "whitespace_only_values_by_column": {
+      "product_name": 0,
+      "review_body": 0,
+      "review_rating": 0
+    }
+  },
+  "diagnostic_normalization": {
+    "description": "NFC, Türkçe I/İ küçük harf eşlemesi, baş/son boşluk kırpma ve ardışık boşlukları birleştirme.",
+    "distinct_nonblank_normalized_texts": 95365,
+    "distinct_nonblank_raw_texts": 97073,
+    "distinct_texts_collapsed": 1708,
+    "empty_after_normalization_rows": 0,
+    "rows_changed_by_diagnostic_normalization": 62736,
+    "used_only_for_diagnostics": true
+  },
+  "duplicate_definitions": [
+    {
+      "affected_rows": 7494,
+      "affected_rows_by_sentiment": {
+        "Nötr": 189,
+        "Olumlu": 7149,
+        "Olumsuz": 156
+      },
+      "conflicting_sentiment_rows_by_sentiment": {
+        "Nötr": 0,
+        "Olumlu": 0,
+        "Olumsuz": 0
+      },
+      "definition": "A: Tüm özgün sütunlarda tam satır",
+      "different_rating_rows_by_sentiment": {
+        "Nötr": 0,
+        "Olumlu": 0,
+        "Olumsuz": 0
+      },
+      "group_count": 3618,
+      "groups_with_conflicting_sentiment": 0,
+      "groups_with_different_ratings": 0,
+      "redundant_rows_beyond_first": 3876,
+      "rows_in_conflicting_sentiment_groups": 0,
+      "rows_in_different_rating_groups": 0
+    },
+    {
+      "affected_rows": 18375,
+      "affected_rows_by_sentiment": {
+        "Nötr": 603,
+        "Olumlu": 17455,
+        "Olumsuz": 317
+      },
+      "conflicting_sentiment_rows_by_sentiment": {
+        "Nötr": 406,
+        "Olumlu": 3493,
+        "Olumsuz": 81
+      },
+      "definition": "B: Ürünler arasında birebir ham yorum metni",
+      "different_rating_rows_by_sentiment": {
+        "Nötr": 406,
+        "Olumlu": 7486,
+        "Olumsuz": 109
+      },
+      "group_count": 5268,
+      "groups_with_conflicting_sentiment": 269,
+      "groups_with_different_ratings": 925,
+      "redundant_rows_beyond_first": 13107,
+      "rows_in_conflicting_sentiment_groups": 3980,
+      "rows_in_different_rating_groups": 8001
+    },
+    {
+      "affected_rows": 7970,
+      "affected_rows_by_sentiment": {
+        "Nötr": 251,
+        "Olumlu": 7542,
+        "Olumsuz": 177
+      },
+      "conflicting_sentiment_rows_by_sentiment": {
+        "Nötr": 69,
+        "Olumlu": 108,
+        "Olumsuz": 21
+      },
+      "definition": "C: Aynı ürün içinde birebir ham yorum metni",
+      "different_rating_rows_by_sentiment": {
+        "Nötr": 69,
+        "Olumlu": 687,
+        "Olumsuz": 23
+      },
+      "group_count": 3795,
+      "groups_with_conflicting_sentiment": 76,
+      "groups_with_different_ratings": 290,
+      "redundant_rows_beyond_first": 4175,
+      "rows_in_conflicting_sentiment_groups": 198,
+      "rows_in_different_rating_groups": 779
+    },
+    {
+      "affected_rows": 20136,
+      "affected_rows_by_sentiment": {
+        "Nötr": 670,
+        "Olumlu": 19080,
+        "Olumsuz": 386
+      },
+      "conflicting_sentiment_rows_by_sentiment": {
+        "Nötr": 479,
+        "Olumlu": 4653,
+        "Olumsuz": 113
+      },
+      "definition": "D: Ürünler arasında tanısal normalize metin",
+      "different_rating_rows_by_sentiment": {
+        "Nötr": 479,
+        "Olumlu": 9054,
+        "Olumsuz": 155
+      },
+      "group_count": 5321,
+      "groups_with_conflicting_sentiment": 310,
+      "groups_with_different_ratings": 987,
+      "redundant_rows_beyond_first": 14815,
+      "rows_in_conflicting_sentiment_groups": 5245,
+      "rows_in_different_rating_groups": 9688
+    },
+    {
+      "affected_rows": 8934,
+      "affected_rows_by_sentiment": {
+        "Nötr": 286,
+        "Olumlu": 8464,
+        "Olumsuz": 184
+      },
+      "conflicting_sentiment_rows_by_sentiment": {
+        "Nötr": 99,
+        "Olumlu": 190,
+        "Olumsuz": 28
+      },
+      "definition": "E: Aynı ürün içinde tanısal normalize metin",
+      "different_rating_rows_by_sentiment": {
+        "Nötr": 99,
+        "Olumlu": 1114,
+        "Olumsuz": 30
+      },
+      "group_count": 4073,
+      "groups_with_conflicting_sentiment": 105,
+      "groups_with_different_ratings": 407,
+      "redundant_rows_beyond_first": 4861,
+      "rows_in_conflicting_sentiment_groups": 317,
+      "rows_in_different_rating_groups": 1243
+    }
+  ],
+  "duplicate_policy_impacts": [
+    {
+      "description": "Aynı ürün, puan ve metindeki fazla satırları sil; kalan metin gruplarını G06'da bölme.",
+      "original_rows_by_sentiment": {
+        "Nötr": 5252,
+        "Olumlu": 98946,
+        "Olumsuz": 5982
+      },
+      "policy": "Yalnız tam satır tekrarlarını kaldır",
+      "policy_id": "1_exact_rows_only",
+      "removed_percent_by_sentiment": {
+        "Nötr": 1.8088,
+        "Olumlu": 3.7424,
+        "Olumsuz": 1.3039
+      },
+      "removed_rows_by_sentiment": {
+        "Nötr": 95,
+        "Olumlu": 3703,
+        "Olumsuz": 78
+      },
+      "removed_rows_total": 3876,
+      "retained_rows_by_sentiment": {
+        "Nötr": 5157,
+        "Olumlu": 95243,
+        "Olumsuz": 5904
+      },
+      "retained_rows_total": 106304
+    },
+    {
+      "description": "Tutarlı duygu etiketli her normalize metinden bir satır tut; çelişkili grupları karantinaya al.",
+      "original_rows_by_sentiment": {
+        "Nötr": 5252,
+        "Olumlu": 98946,
+        "Olumsuz": 5982
+      },
+      "policy": "Tutarlı normalize metinde tek temsilci",
+      "policy_id": "2_one_normalized_representative",
+      "removed_percent_by_sentiment": {
+        "Nötr": 10.9482,
+        "Olumlu": 14.4412,
+        "Olumsuz": 4.3631
+      },
+      "removed_rows_by_sentiment": {
+        "Nötr": 575,
+        "Olumlu": 14289,
+        "Olumsuz": 261
+      },
+      "removed_rows_total": 15125,
+      "retained_rows_by_sentiment": {
+        "Nötr": 4677,
+        "Olumlu": 84657,
+        "Olumsuz": 5721
+      },
+      "retained_rows_total": 95055
+    },
+    {
+      "description": "Kayıt silme; aynı normalize metin grubunu tek veri bölümünde tut.",
+      "original_rows_by_sentiment": {
+        "Nötr": 5252,
+        "Olumlu": 98946,
+        "Olumsuz": 5982
+      },
+      "policy": "Tüm kayıtları koru, normalize grubu bölme",
+      "policy_id": "3_group_aware_split",
+      "removed_percent_by_sentiment": {
+        "Nötr": 0.0,
+        "Olumlu": 0.0,
+        "Olumsuz": 0.0
+      },
+      "removed_rows_by_sentiment": {
+        "Nötr": 0,
+        "Olumlu": 0,
+        "Olumsuz": 0
+      },
+      "removed_rows_total": 0,
+      "retained_rows_by_sentiment": {
+        "Nötr": 5252,
+        "Olumlu": 98946,
+        "Olumsuz": 5982
+      },
+      "retained_rows_total": 110180
+    },
+    {
+      "description": "Tutarlı tekrarları koru; farklı türetilmiş sınıfları olan grupları modelleme öncesi ayır.",
+      "original_rows_by_sentiment": {
+        "Nötr": 5252,
+        "Olumlu": 98946,
+        "Olumsuz": 5982
+      },
+      "policy": "Yalnız duygu çelişkili grupları karantinaya al",
+      "policy_id": "4_quarantine_conflicting_sentiment",
+      "removed_percent_by_sentiment": {
+        "Nötr": 9.1203,
+        "Olumlu": 4.7026,
+        "Olumsuz": 1.889
+      },
+      "removed_rows_by_sentiment": {
+        "Nötr": 479,
+        "Olumlu": 4653,
+        "Olumsuz": 113
+      },
+      "removed_rows_total": 5245,
+      "retained_rows_by_sentiment": {
+        "Nötr": 4773,
+        "Olumlu": 94293,
+        "Olumsuz": 5869
+      },
+      "retained_rows_total": 104935
+    },
+    {
+      "description": "Kayıt silme; çelişkili metin gruplarını tek parça halinde yalnız eğitim bölümüne ata.",
+      "original_rows_by_sentiment": {
+        "Nötr": 5252,
+        "Olumlu": 98946,
+        "Olumsuz": 5982
+      },
+      "policy": "Çelişkili grupları yalnız eğitimde tut",
+      "policy_id": "5_conflicts_train_only",
+      "removed_percent_by_sentiment": {
+        "Nötr": 0.0,
+        "Olumlu": 0.0,
+        "Olumsuz": 0.0
+      },
+      "removed_rows_by_sentiment": {
+        "Nötr": 0,
+        "Olumlu": 0,
+        "Olumsuz": 0
+      },
+      "removed_rows_total": 0,
+      "retained_rows_by_sentiment": {
+        "Nötr": 5252,
+        "Olumlu": 98946,
+        "Olumsuz": 5982
+      },
+      "retained_rows_total": 110180
+    }
+  ],
+  "generated_outputs": {
+    "aggregate_tables": [
+      "reports/metrics/eda_rating_distribution.csv",
+      "reports/metrics/eda_sentiment_distribution.csv",
+      "reports/metrics/eda_review_length_by_sentiment.csv",
+      "reports/metrics/eda_duplicate_definitions.csv",
+      "reports/metrics/eda_duplicate_policy_impact.csv",
+      "reports/metrics/eda_product_review_frequency.csv"
+    ],
+    "figures": [
+      "reports/figures/eda/01_yildiz_puani_dagilimi.png",
+      "reports/figures/eda/02_duygu_sinifi_dagilimi.png",
+      "reports/figures/eda/03_siniflara_gore_yorum_uzunlugu.png",
+      "reports/figures/eda/04_yorum_uzunlugu_dagilimi.png",
+      "reports/figures/eda/05_urun_basina_yorum_sayisi.png",
+      "reports/figures/eda/06_tekrarlı_ve_celiskili_kayitlar.png",
+      "reports/figures/eda/07_tekillestirme_politikalarinin_etkisi.png"
+    ],
+    "summary": "reports/metrics/eda_summary.json"
+  },
+  "interpretation_limits": [
+    "Duygu sınıfları yıldız puanından türetilen vekil etiketlerdir; insan anotasyonu değildir.",
+    "Dil ve kişisel bilgi göstergeleri hafif sezgisel taramalardır; tam tespit garantisi vermez.",
+    "Tam veri kümesindeki sınıf koşullu sözcük istatistikleri özellik seçimi veya model ayarı için kullanılmadı.",
+    "Bu görevde TF-IDF, veri bölme, metin temizleme veya model eğitimi yapılmadı."
+  ],
+  "linguistic_heuristics": {
+    "common_term_counts_are_unconditioned_and_not_used_for_feature_selection": true,
+    "fixed_common_turkish_term_occurrences": {
+      "ama": 11828,
+      "bir": 24352,
+      "bu": 7530,
+      "daha": 7748,
+      "fakat": 1399,
+      "ile": 1805,
+      "için": 14488,
+      "var": 3420,
+      "ve": 18902,
+      "çok": 51287,
+      "ürün": 20713
+    },
+    "heuristics_are_approximate": true,
+    "identification_completeness_claimed": false,
+    "predefined_negation_expression_review_counts": {
+      "asla": 1044,
+      "beğenmedim_türü": 477,
+      "değil": 3024,
+      "hiç": 2054,
+      "olmadı": 706,
+      "olmamış": 40,
+      "yok": 2443
+    },
+    "review_counts": {
+      "digits": 11821,
+      "email_heuristic": 0,
+      "emoji_heuristic": 9056,
+      "lowercase_letters": 109621,
+      "punctuation": 33183,
+      "repeated_character_runs": 3829,
+      "turkish_phone_heuristic": 0,
+      "turkish_specific_characters": 101988,
+      "uppercase_letters": 62729,
+      "url_heuristic": 0
+    },
+    "review_percentages": {
+      "digits": 10.7288,
+      "email_heuristic": 0.0,
+      "emoji_heuristic": 8.2193,
+      "lowercase_letters": 99.4926,
+      "punctuation": 30.1171,
+      "repeated_character_runs": 3.4752,
+      "turkish_phone_heuristic": 0.0,
+      "turkish_specific_characters": 92.5649,
+      "uppercase_letters": 56.9332,
+      "url_heuristic": 0.0
+    },
+    "reviews_with_both_positive_and_negative_cues": 3647
+  },
+  "products": {
+    "frequency_bins": [
+      {
+        "product_count": 8,
+        "review_count": 8,
+        "reviews_per_product_bin": "1"
+      },
+      {
+        "product_count": 20,
+        "review_count": 74,
+        "reviews_per_product_bin": "2–5"
+      },
+      {
+        "product_count": 24,
+        "review_count": 184,
+        "reviews_per_product_bin": "6–10"
+      },
+      {
+        "product_count": 56,
+        "review_count": 916,
+        "reviews_per_product_bin": "11–25"
+      },
+      {
+        "product_count": 100,
+        "review_count": 3622,
+        "reviews_per_product_bin": "26–50"
+      },
+      {
+        "product_count": 193,
+        "review_count": 13492,
+        "reviews_per_product_bin": "51–100"
+      },
+      {
+        "product_count": 334,
+        "review_count": 91884,
+        "reviews_per_product_bin": ">100"
+      }
+    ],
+    "review_count_per_product": {
+      "maximum": 1338,
+      "mean": 149.9048,
+      "median": 90.0,
+      "minimum": 1,
+      "percentiles": {
+        "p25": 42.0,
+        "p50": 90.0,
+        "p75": 191.5,
+        "p90": 343.0,
+        "p95": 493.3,
+        "p99": 866.6
+      }
+    },
+    "review_share_by_top_product_groups": {
+      "top_10_percent_review_share": 37.6275,
+      "top_1_percent_review_share": 7.3607,
+      "top_5_percent_review_share": 23.6232
+    },
+    "unique_product_count": 735
+  },
+  "rating_distribution": [
+    {
+      "count": 3974,
+      "percentage": 3.6068,
+      "rating": 1
+    },
+    {
+      "count": 2008,
+      "percentage": 1.8225,
+      "rating": 2
+    },
+    {
+      "count": 5252,
+      "percentage": 4.7667,
+      "rating": 3
+    },
+    {
+      "count": 12646,
+      "percentage": 11.4776,
+      "rating": 4
+    },
+    {
+      "count": 86300,
+      "percentage": 78.3264,
+      "rating": 5
+    }
+  ],
+  "raw_dataset_modified": false,
+  "report_schema_version": 1,
+  "review_length": {
+    "by_sentiment": [
+      {
+        "character_count": {
+          "maximum": 350,
+          "mean": 85.6182,
+          "median": 64.0,
+          "minimum": 3,
+          "percentiles": {
+            "p25": 33.0,
+            "p50": 64.0,
+            "p75": 113.0,
+            "p90": 183.9,
+            "p95": 246.9,
+            "p99": 349.0
+          }
+        },
+        "row_count": 5982,
+        "sentiment": "Olumsuz",
+        "very_short_at_most_3_words": 842,
+        "very_short_at_most_5_characters": 8,
+        "word_count": {
+          "maximum": 58,
+          "mean": 12.8465,
+          "median": 10.0,
+          "minimum": 1,
+          "percentiles": {
+            "p25": 5.0,
+            "p50": 10.0,
+            "p75": 17.0,
+            "p90": 27.0,
+            "p95": 36.0,
+            "p99": 50.0
+          }
+        }
+      },
+      {
+        "character_count": {
+          "maximum": 350,
+          "mean": 69.8791,
+          "median": 49.0,
+          "minimum": 3,
+          "percentiles": {
+            "p25": 26.0,
+            "p50": 49.0,
+            "p75": 90.0,
+            "p90": 150.9,
+            "p95": 202.45,
+            "p99": 329.49
+          }
+        },
+        "row_count": 5252,
+        "sentiment": "Nötr",
+        "very_short_at_most_3_words": 967,
+        "very_short_at_most_5_characters": 10,
+        "word_count": {
+          "maximum": 60,
+          "mean": 10.6906,
+          "median": 8.0,
+          "minimum": 1,
+          "percentiles": {
+            "p25": 4.0,
+            "p50": 8.0,
+            "p75": 14.0,
+            "p90": 23.0,
+            "p95": 30.0,
+            "p99": 48.0
+          }
+        }
+      },
+      {
+        "character_count": {
+          "maximum": 358,
+          "mean": 67.4824,
+          "median": 47.0,
+          "minimum": 1,
+          "percentiles": {
+            "p25": 26.0,
+            "p50": 47.0,
+            "p75": 87.0,
+            "p90": 145.0,
+            "p95": 192.0,
+            "p99": 333.0
+          }
+        },
+        "row_count": 98946,
+        "sentiment": "Olumlu",
+        "very_short_at_most_3_words": 19595,
+        "very_short_at_most_5_characters": 240,
+        "word_count": {
+          "maximum": 70,
+          "mean": 10.0039,
+          "median": 7.0,
+          "minimum": 1,
+          "percentiles": {
+            "p25": 4.0,
+            "p50": 7.0,
+            "p75": 13.0,
+            "p90": 21.0,
+            "p95": 28.0,
+            "p99": 47.0
+          }
+        }
+      }
+    ],
+    "characters": {
+      "maximum": 358,
+      "mean": 68.5813,
+      "median": 48.0,
+      "minimum": 1,
+      "percentiles": {
+        "p25": 26.0,
+        "p50": 48.0,
+        "p75": 89.0,
+        "p90": 147.0,
+        "p95": 196.0,
+        "p99": 337.0
+      }
+    },
+    "empty_after_diagnostic_normalization_count": 0,
+    "extremely_long_review_count": 1095,
+    "extremely_long_threshold_characters_strictly_greater_than_p99": 337.0,
+    "very_short_at_most_3_words": 21404,
+    "very_short_at_most_5_characters": 258,
+    "whitespace_based_words": {
+      "maximum": 70,
+      "mean": 10.191,
+      "median": 7.0,
+      "minimum": 1,
+      "percentiles": {
+        "p25": 4.0,
+        "p50": 7.0,
+        "p75": 13.0,
+        "p90": 22.0,
+        "p95": 29.0,
+        "p99": 47.0
+      }
+    }
+  },
+  "sentiment_distribution": [
+    {
+      "count": 5982,
+      "percentage": 5.4293,
+      "sentiment": "Olumsuz"
+    },
+    {
+      "count": 5252,
+      "percentage": 4.7667,
+      "sentiment": "Nötr"
+    },
+    {
+      "count": 98946,
+      "percentage": 89.804,
+      "sentiment": "Olumlu"
+    }
+  ],
+  "source": {
+    "filename": "trendyol.csv",
+    "g02_verification_report": "reports/metrics/dataset_verification.json",
+    "sha256": "ff7bc62104b7351484a97e139df5d362b5a5284bdb31a46436056b19087f6b18"
+  }
+}

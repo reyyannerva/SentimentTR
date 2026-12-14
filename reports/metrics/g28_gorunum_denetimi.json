@@ -1,0 +1,253 @@
+{
+  "stage": "G28 görünüm denetimi",
+  "run": "2026-12-13T08:31:49",
+  "browser": "Microsoft Edge (başsız)",
+  "screenshots": ".tmp/g28/ekran (Git dışı)",
+  "rows": [
+    {
+      "viewport": "1440×960",
+      "device": "masaüstü",
+      "page": "genel-bakis",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": true,
+      "load_seconds": 3.5
+    },
+    {
+      "viewport": "1440×960",
+      "device": "masaüstü",
+      "page": "yorum-analizi",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": true,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "1440×960",
+      "device": "masaüstü",
+      "page": "toplu-analiz",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": true,
+      "load_seconds": 3.5
+    },
+    {
+      "viewport": "1440×960",
+      "device": "masaüstü",
+      "page": "urun-analitigi",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": true,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "1440×960",
+      "device": "masaüstü",
+      "page": "model-laboratuvari",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": true,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "1440×960",
+      "device": "masaüstü",
+      "page": "sistem",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": true,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "1024×768",
+      "device": "küçük dizüstü",
+      "page": "genel-bakis",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": true,
+      "load_seconds": 3.5
+    },
+    {
+      "viewport": "1024×768",
+      "device": "küçük dizüstü",
+      "page": "yorum-analizi",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": true,
+      "load_seconds": 3.5
+    },
+    {
+      "viewport": "1024×768",
+      "device": "küçük dizüstü",
+      "page": "toplu-analiz",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": true,
+      "load_seconds": 3.5
+    },
+    {
+      "viewport": "1024×768",
+      "device": "küçük dizüstü",
+      "page": "urun-analitigi",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": true,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "1024×768",
+      "device": "küçük dizüstü",
+      "page": "model-laboratuvari",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 3,
+      "error_boxes": 0,
+      "sidebar_open": true,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "1024×768",
+      "device": "küçük dizüstü",
+      "page": "sistem",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": true,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "768×1024",
+      "device": "tablet",
+      "page": "genel-bakis",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": false,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "768×1024",
+      "device": "tablet",
+      "page": "yorum-analizi",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": false,
+      "load_seconds": 3.5
+    },
+    {
+      "viewport": "768×1024",
+      "device": "tablet",
+      "page": "toplu-analiz",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": false,
+      "load_seconds": 3.5
+    },
+    {
+      "viewport": "768×1024",
+      "device": "tablet",
+      "page": "urun-analitigi",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": false,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "768×1024",
+      "device": "tablet",
+      "page": "model-laboratuvari",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 3,
+      "error_boxes": 0,
+      "sidebar_open": false,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "768×1024",
+      "device": "tablet",
+      "page": "sistem",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": false,
+      "load_seconds": 3.5
+    },
+    {
+      "viewport": "390×844",
+      "device": "mobil",
+      "page": "genel-bakis",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": false,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "390×844",
+      "device": "mobil",
+      "page": "yorum-analizi",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": false,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "390×844",
+      "device": "mobil",
+      "page": "toplu-analiz",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": false,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "390×844",
+      "device": "mobil",
+      "page": "urun-analitigi",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": false,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "390×844",
+      "device": "mobil",
+      "page": "model-laboratuvari",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 15,
+      "error_boxes": 0,
+      "sidebar_open": false,
+      "load_seconds": 3.6
+    },
+    {
+      "viewport": "390×844",
+      "device": "mobil",
+      "page": "sistem",
+      "horizontal_overflow_px": 0,
+      "elements_beyond_viewport": 0,
+      "error_boxes": 0,
+      "sidebar_open": false,
+      "load_seconds": 3.6
+    }
+  ],
+  "summary": {
+    "pages_with_overflow": 0,
+    "pages_with_errors": 0,
+    "mobile_sidebar_open_on_load": []
+  }
+}

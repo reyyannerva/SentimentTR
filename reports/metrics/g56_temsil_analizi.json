@@ -1,0 +1,295 @@
+{
+ "kapsam": "Dondurulmuş T02 temsilleri; kodlayıcı eğitimi yok; seçim dev'de; validation bir kez; test yok.",
+ "fit_uzerinde_t02": {
+  "macro_f1": 0.8353,
+  "f1_Olumsuz": 0.8844,
+  "f1_Nötr": 0.6412,
+  "f1_Olumlu": 0.9802
+ },
+ "dev_uzerinde_t02": {
+  "macro_f1": 0.6939,
+  "f1_Olumsuz": 0.7348,
+  "f1_Nötr": 0.3792,
+  "f1_Olumlu": 0.9678
+ },
+ "val_uzerinde_t02": {
+  "macro_f1": 0.6921,
+  "f1_Olumsuz": 0.7194,
+  "f1_Nötr": 0.3903,
+  "f1_Olumlu": 0.9667
+ },
+ "ayrisma": {
+  "fit": {
+   "cift": {
+    "Olumsuz–Nötr": {
+     "merkez_kosinus": 0.3592,
+     "merkez_uzaklik_bolu_yayilim": 1.787
+    },
+    "Nötr–Olumlu": {
+     "merkez_kosinus": 0.6057,
+     "merkez_uzaklik_bolu_yayilim": 1.719
+    },
+    "Olumsuz–Olumlu": {
+     "merkez_kosinus": -0.0977,
+     "merkez_uzaklik_bolu_yayilim": 3.344
+    }
+   },
+   "siluet_sinif_ort": {
+    "Olumsuz": 0.5616,
+    "Nötr": 0.1048,
+    "Olumlu": 0.7655
+   }
+  },
+  "val": {
+   "cift": {
+    "Olumsuz–Nötr": {
+     "merkez_kosinus": 0.5732,
+     "merkez_uzaklik_bolu_yayilim": 1.075
+    },
+    "Nötr–Olumlu": {
+     "merkez_kosinus": 0.7122,
+     "merkez_uzaklik_bolu_yayilim": 1.303
+    },
+    "Olumsuz–Olumlu": {
+     "merkez_kosinus": 0.0712,
+     "merkez_uzaklik_bolu_yayilim": 2.408
+    }
+   },
+   "siluet_sinif_ort": {
+    "Olumsuz": 0.2988,
+    "Nötr": -0.2013,
+    "Olumlu": 0.6911
+   }
+  }
+ },
+ "yildiz_merkez_kosinus_val": {
+  "1★–2★": 0.9208,
+  "2★–3★": 0.7523,
+  "3★–4★": 0.8525,
+  "4★–5★": 0.9558,
+  "2★–4★": 0.3649,
+  "1★–5★": -0.0121
+ },
+ "knn_komsu_dagilimi_val": {
+  "Olumsuz": [
+   0.6600000262260437,
+   0.16459999978542328,
+   0.17550000548362732
+  ],
+  "Nötr": [
+   0.15839999914169312,
+   0.310699999332428,
+   0.5307999849319458
+  ],
+  "Olumlu": [
+   0.009399999864399433,
+   0.029600000008940697,
+   0.9610000252723694
+  ]
+ },
+ "knn_tek_basina": {
+  "dev_ofsetli": 0.70037,
+  "ofset": [
+   -0.6,
+   0.8,
+   0.0
+  ],
+  "val": {
+   "macro_f1": 0.6913,
+   "f1_Olumsuz": 0.7034,
+   "f1_Nötr": 0.4031,
+   "f1_Olumlu": 0.9673
+  },
+  "val_ham": {
+   "macro_f1": 0.6768,
+   "f1_Olumsuz": 0.7227,
+   "f1_Nötr": 0.3396,
+   "f1_Olumlu": 0.968
+  }
+ },
+ "knn_model_karisimi": {
+  "lambda_dev": 0.5,
+  "dev_ofsetli": 0.70262,
+  "ofset": [
+   -0.9,
+   0.6,
+   0.0
+  ],
+  "val": {
+   "macro_f1": 0.6918,
+   "f1_Olumsuz": 0.7034,
+   "f1_Nötr": 0.4059,
+   "f1_Olumlu": 0.9662
+  },
+  "val_ham": {
+   "macro_f1": 0.6921,
+   "f1_Olumsuz": 0.7235,
+   "f1_Nötr": 0.385,
+   "f1_Olumlu": 0.9679
+  }
+ },
+ "t02_dev_ofsetli_referans": {
+  "dev_ofsetli": 0.70077,
+  "ofset": [
+   -1.1,
+   0.1,
+   0.0
+  ],
+  "val": {
+   "macro_f1": 0.6937,
+   "f1_Olumsuz": 0.7099,
+   "f1_Nötr": 0.4049,
+   "f1_Olumlu": 0.9663
+  },
+  "val_ham": {
+   "macro_f1": 0.6921,
+   "f1_Olumsuz": 0.7194,
+   "f1_Nötr": 0.3903,
+   "f1_Olumlu": 0.9667
+  }
+ },
+ "siniflandirici_yeniden_dengeleme": {
+  "fit_uzerinde_agirliksiz": {
+   "dev_ofsetli": 0.68769,
+   "ofset": [
+    0.3,
+    1.8,
+    0.0
+   ],
+   "val": {
+    "macro_f1": 0.6789,
+    "f1_Olumsuz": 0.6881,
+    "f1_Nötr": 0.3873,
+    "f1_Olumlu": 0.9612
+   },
+   "val_ham": {
+    "macro_f1": 0.6644,
+    "f1_Olumsuz": 0.7097,
+    "f1_Nötr": 0.3168,
+    "f1_Olumlu": 0.9668
+   }
+  },
+  "fit_uzerinde_dengeli": {
+   "dev_ofsetli": 0.68128,
+   "ofset": [
+    -1.3,
+    -1.5,
+    0.0
+   ],
+   "val": {
+    "macro_f1": 0.682,
+    "f1_Olumsuz": 0.7077,
+    "f1_Nötr": 0.3752,
+    "f1_Olumlu": 0.9631
+   },
+   "val_ham": {
+    "macro_f1": 0.6554,
+    "f1_Olumsuz": 0.7023,
+    "f1_Nötr": 0.3231,
+    "f1_Olumlu": 0.9409
+   }
+  },
+  "fit_uzerinde_guc_0.5": {
+   "dev_ofsetli": 0.6849,
+   "ofset": [
+    0.1,
+    0.0,
+    0.0
+   ],
+   "val": {
+    "macro_f1": 0.6839,
+    "f1_Olumsuz": 0.7088,
+    "f1_Nötr": 0.3794,
+    "f1_Olumlu": 0.9634
+   },
+   "val_ham": {
+    "macro_f1": 0.6845,
+    "f1_Olumsuz": 0.709,
+    "f1_Nötr": 0.381,
+    "f1_Olumlu": 0.9634
+   }
+  },
+  "fit_sinif_dengeli_orneklem": {
+   "dev_ofsetli": 0.67982,
+   "ofset": [
+    -2.0,
+    -2.0,
+    0.0
+   ],
+   "val": {
+    "macro_f1": 0.6886,
+    "f1_Olumsuz": 0.7149,
+    "f1_Nötr": 0.387,
+    "f1_Olumlu": 0.9639
+   },
+   "val_ham": {
+    "macro_f1": 0.6507,
+    "f1_Olumsuz": 0.7122,
+    "f1_Nötr": 0.3087,
+    "f1_Olumlu": 0.9311
+   }
+  },
+  "fit_guvenilirlik_agirlikli": {
+   "dev_ofsetli": 0.69105,
+   "ofset": [
+    -0.1,
+    -0.5,
+    0.0
+   ],
+   "val": {
+    "macro_f1": 0.6882,
+    "f1_Olumsuz": 0.7179,
+    "f1_Nötr": 0.382,
+    "f1_Olumlu": 0.9646
+   },
+   "val_ham": {
+    "macro_f1": 0.6839,
+    "f1_Olumsuz": 0.7157,
+    "f1_Nötr": 0.3749,
+    "f1_Olumlu": 0.9613
+   }
+  },
+  "oof_supheli_pay_fit": 0.1135
+ },
+ "notr_uzmani_fuzyon": {
+  "lambda_dev": 0.0,
+  "dev_ofsetli": 0.70077,
+  "ofset": [
+   -1.1,
+   0.1,
+   0.0
+  ],
+  "val": {
+   "macro_f1": 0.6937,
+   "f1_Olumsuz": 0.7099,
+   "f1_Nötr": 0.4049,
+   "f1_Olumlu": 0.9663
+  },
+  "val_ham": {
+   "macro_f1": 0.6921,
+   "f1_Olumsuz": 0.7194,
+   "f1_Nötr": 0.3903,
+   "f1_Olumlu": 0.9667
+  }
+ },
+ "dev_uzerinde_egitilen_baslik": {
+  "dev_ofsetli": 0.63411,
+  "ofset": [
+   -1.8,
+   -1.2,
+   0.0
+  ],
+  "val": {
+   "macro_f1": 0.6283,
+   "f1_Olumsuz": 0.6367,
+   "f1_Nötr": 0.2958,
+   "f1_Olumlu": 0.9525
+  },
+  "val_ham": {
+   "macro_f1": 0.6007,
+   "f1_Olumsuz": 0.6188,
+   "f1_Nötr": 0.2578,
+   "f1_Olumlu": 0.9254
+  }
+ }
+}

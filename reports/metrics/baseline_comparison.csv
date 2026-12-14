@@ -1,0 +1,8 @@
+experiment_id,description,accuracy,macro_f1,weighted_f1,f1_Olumsuz,f1_Nötr,f1_Olumlu,recall_Olumsuz,recall_Nötr,recall_Olumlu,train_seconds,validation_inference_seconds
+E00,Çoğunluk sınıfı tabanı,0.895856,0.315022,0.846644,0.0,0.0,0.945067,0.0,0.0,1.0,0.102,0.007
+E01,Kelime TF-IDF + Lojistik Regresyon,0.921437,0.600473,0.905854,0.628686,0.212091,0.960642,0.528749,0.138243,0.988242,10.374,0.011
+E02,Kelime TF-IDF + Dengeli Lojistik Regresyon,0.856041,0.617094,0.880614,0.640562,0.282821,0.9279,0.719278,0.48708,0.884518,15.268,0.008
+E03,Kelime TF-IDF + Multinomial Naive Bayes,0.901937,0.385144,0.861004,0.202,0.005155,0.948277,0.113867,0.002584,0.99958,0.564,0.01
+E04,Karakter TF-IDF + Lojistik Regresyon,0.921124,0.590429,0.904557,0.632199,0.178279,0.960808,0.544532,0.112403,0.988312,42.418,0.05
+E05,Karakter TF-IDF + Dengeli Lojistik Regresyon,0.848016,0.604935,0.875003,0.609322,0.281855,0.923628,0.714769,0.498708,0.87521,74.113,0.056
+E06,Karakter TF-IDF + Multinomial Naive Bayes,0.899241,0.365586,0.856707,0.141988,0.007702,0.947068,0.078918,0.003876,0.99867,0.54,0.049

@@ -1,0 +1,117 @@
+{
+  "accounting": {
+    "raw_equals_retained_plus_removals": true,
+    "retained_plus_exact_duplicates_removed": 110180
+  },
+  "class_retention_rates_percent": {
+    "Nötr": 98.1912,
+    "Olumlu": 96.2576,
+    "Olumsuz": 98.6961
+  },
+  "empty_after_preprocessing_rows": 0,
+  "empty_after_preprocessing_rows_by_sentiment": {
+    "Nötr": 0,
+    "Olumlu": 0,
+    "Olumsuz": 0
+  },
+  "exact_duplicate_rows_removed": 3876,
+  "exact_duplicate_rows_removed_by_sentiment": {
+    "Nötr": 95,
+    "Olumlu": 3703,
+    "Olumsuz": 78
+  },
+  "final_class_counts": {
+    "Nötr": 5157,
+    "Olumlu": 95243,
+    "Olumsuz": 5904
+  },
+  "final_class_percentages": {
+    "Nötr": 4.8512,
+    "Olumlu": 89.5949,
+    "Olumsuz": 5.5539
+  },
+  "final_clean_char_len": {
+    "maximum": 358,
+    "mean": 68.819,
+    "median": 48.0,
+    "minimum": 1,
+    "p90": 147.0,
+    "p99": 337.0
+  },
+  "final_retained_row_count": 106304,
+  "final_text": {
+    "final_duplicate_text_group_count": 2726,
+    "new_masking_collision_groups": 0,
+    "new_normalization_collision_groups": 1631,
+    "rating_conflict_group_count": 987,
+    "rating_conflict_record_count": 8616,
+    "records_in_final_duplicate_text_groups": 13665,
+    "records_in_new_masking_collision_groups": 0,
+    "records_in_new_normalization_collision_groups": 11119,
+    "redundant_rows_beyond_first_in_final_text_groups": 10939,
+    "sentiment_conflict_group_count": 310,
+    "sentiment_conflict_record_count": 4524,
+    "sentiment_conflict_records_by_class": {
+      "Nötr": 464,
+      "Olumlu": 3950,
+      "Olumsuz": 110
+    },
+    "unique_clean_text_count": 95365
+  },
+  "original_class_counts": {
+    "Nötr": 5252,
+    "Olumlu": 98946,
+    "Olumsuz": 5982
+  },
+  "original_class_percentages": {
+    "Nötr": 4.7667,
+    "Olumlu": 89.804,
+    "Olumsuz": 5.4293
+  },
+  "other_rows_removed": 0,
+  "outputs": {
+    "processed_dataset": "data/processed/reviews_cleaned.csv",
+    "summary": "reports/metrics/preprocessing_summary.json"
+  },
+  "preprocessing_version": 1,
+  "privacy_masking": {
+    "complete_anonymization_claimed": false,
+    "matches_by_sentiment": {
+      "Nötr": {
+        "email": 0,
+        "phone": 0,
+        "url": 0
+      },
+      "Olumlu": {
+        "email": 0,
+        "phone": 0,
+        "url": 0
+      },
+      "Olumsuz": {
+        "email": 0,
+        "phone": 0,
+        "url": 0
+      }
+    },
+    "matches_by_type": {
+      "email": 0,
+      "phone": 0,
+      "url": 0
+    },
+    "replacement_tokens": {
+      "email": "<email>",
+      "phone": "<phone>",
+      "url": "<url>"
+    }
+  },
+  "raw_dataset_modified": false,
+  "raw_row_count": 110180,
+  "schema_version": 1,
+  "source": {
+    "filename": "trendyol.csv",
+    "g02_report": "reports/metrics/dataset_verification.json",
+    "sha256": "ff7bc62104b7351484a97e139df5d362b5a5284bdb31a46436056b19087f6b18"
+  },
+  "split_assignments_created": false,
+  "texts_changed_by_preprocessing": 60484
+}

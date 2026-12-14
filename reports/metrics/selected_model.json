@@ -1,0 +1,401 @@
+{
+  "candidate_id": "G09-050",
+  "base_candidate_id": "G09-049",
+  "representation": "word_df1×0.5+char×1",
+  "feature_blocks": [
+    {
+      "representation": "word_df1",
+      "weight": 0.5,
+      "features": 321255
+    },
+    {
+      "representation": "char",
+      "weight": 1.0,
+      "features": 162561
+    }
+  ],
+  "feature_configs": {
+    "word_df1": {
+      "analyzer": "word",
+      "token_pattern": "(?u)\\w+|[^\\w\\s]",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "sublinear_tf": true,
+      "lowercase": false,
+      "dtype": "float32"
+    },
+    "char": {
+      "analyzer": "char",
+      "ngram_range": [
+        3,
+        5
+      ],
+      "min_df": 2,
+      "sublinear_tf": true,
+      "lowercase": false,
+      "dtype": "float32"
+    }
+  },
+  "n_features": 483816,
+  "classifier": {
+    "family": "ensemble",
+    "members": [
+      {
+        "family": "lr",
+        "C": 1.0,
+        "class_weight_power": 0.5
+      },
+      {
+        "family": "svc",
+        "C": 0.05,
+        "class_weight_power": 1.25
+      }
+    ],
+    "member_ids": [
+      "G09-035",
+      "G09-043"
+    ]
+  },
+  "class_weights": null,
+  "decision_rule": {
+    "type": "argmax(skor + ofset)",
+    "offsets": {
+      "Olumsuz": -0.0,
+      "Nötr": 0.2,
+      "Olumlu": 0.0
+    }
+  },
+  "validation": {
+    "accuracy": 0.89711,
+    "macro_f1": 0.652197,
+    "weighted_f1": 0.906659,
+    "per_class": {
+      "Olumsuz": {
+        "precision": 0.682409,
+        "recall": 0.651635,
+        "f1": 0.666667,
+        "support": 887
+      },
+      "Nötr": {
+        "precision": 0.270186,
+        "recall": 0.449612,
+        "f1": 0.337536,
+        "support": 774
+      },
+      "Olumlu": {
+        "precision": 0.968727,
+        "recall": 0.93659,
+        "f1": 0.952388,
+        "support": 14288
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Olumsuz",
+        "Nötr",
+        "Olumlu"
+      ],
+      "rows": "gerçek sınıf",
+      "columns": "tahmin edilen sınıf",
+      "values": [
+        [
+          578,
+          186,
+          123
+        ],
+        [
+          117,
+          348,
+          309
+        ],
+        [
+          152,
+          754,
+          13382
+        ]
+      ]
+    }
+  },
+  "train": {
+    "accuracy": 0.943569,
+    "macro_f1": 0.824549,
+    "weighted_f1": 0.948627,
+    "per_class_f1": {
+      "Olumsuz": 0.870624,
+      "Nötr": 0.632442,
+      "Olumlu": 0.970582
+    }
+  },
+  "generalization_gap": {
+    "accuracy": 0.046459,
+    "macro_f1": 0.172352,
+    "per_class_f1": {
+      "Olumsuz": 0.203957,
+      "Nötr": 0.294906,
+      "Olumlu": 0.018194
+    }
+  },
+  "error_flows": {
+    "Olumlu→Nötr": 754,
+    "Olumlu→Olumsuz": 152,
+    "Nötr→Olumlu": 309,
+    "Nötr→Olumsuz": 117,
+    "Olumsuz→Olumlu": 123,
+    "Olumsuz→Nötr": 186
+  },
+  "cross_validation": {
+    "candidate_id": "G09-049",
+    "folds": [
+      {
+        "fold": 0,
+        "fit_records": 49606,
+        "held_out_records": 24803,
+        "accuracy": 0.913357,
+        "macro_f1": 0.652289,
+        "per_class_f1": {
+          "Olumsuz": 0.666899,
+          "Nötr": 0.329156,
+          "Olumlu": 0.96081
+        }
+      },
+      {
+        "fold": 1,
+        "fit_records": 49606,
+        "held_out_records": 24803,
+        "accuracy": 0.912027,
+        "macro_f1": 0.64615,
+        "per_class_f1": {
+          "Olumsuz": 0.681583,
+          "Nötr": 0.297309,
+          "Olumlu": 0.959558
+        }
+      },
+      {
+        "fold": 2,
+        "fit_records": 49606,
+        "held_out_records": 24803,
+        "accuracy": 0.911583,
+        "macro_f1": 0.650879,
+        "per_class_f1": {
+          "Olumsuz": 0.673823,
+          "Nötr": 0.31921,
+          "Olumlu": 0.959604
+        }
+      }
+    ],
+    "macro_f1_mean": 0.6498,
+    "macro_f1_std": 0.0032,
+    "per_class_f1": {
+      "Olumsuz": {
+        "mean": 0.6741,
+        "std": 0.0073
+      },
+      "Nötr": {
+        "mean": 0.3152,
+        "std": 0.0163
+      },
+      "Olumlu": {
+        "mean": 0.96,
+        "std": 0.0007
+      }
+    },
+    "seconds": 219.5,
+    "oof_macro_f1_without_offsets": 0.6498,
+    "oof_selected_offsets": {
+      "Olumsuz": -0.0,
+      "Nötr": 0.2,
+      "Olumlu": 0.0
+    },
+    "oof_macro_f1_with_offsets": 0.6542,
+    "offset_grid": [
+      -1.0,
+      1.0,
+      0.1
+    ]
+  },
+  "reliability": {
+    "method": "Karar marjı (en yüksek iki ayarlı skor farkı) → doğru tahmin olasılığı; izotonik regresyon, yalnızca eğitim OOF tahminleriyle fit edildi",
+    "levels": {
+      "Yüksek": ">= 0.85",
+      "Orta": ">= 0.65",
+      "Düşük": "< 0.65 veya sözlükte tanınan ifade yok"
+    },
+    "validation_assessment": {
+      "expected_calibration_error_10_bins": 0.0063,
+      "brier_score": 0.0711,
+      "mean_estimated_reliability": 0.9034,
+      "observed_accuracy": 0.8971,
+      "by_confidence_level": {
+        "Yüksek": {
+          "share": 0.7946,
+          "accuracy": 0.9639,
+          "count": 12673
+        },
+        "Orta": {
+          "share": 0.1067,
+          "accuracy": 0.7325,
+          "count": 1701
+        },
+        "Düşük": {
+          "share": 0.0988,
+          "accuracy": 0.5371,
+          "count": 1575
+        }
+      }
+    }
+  },
+  "artifact": {
+    "path": "artifacts\\models\\g09\\sentimenttr_model.joblib",
+    "bytes": 24074884,
+    "load_seconds": 0.858,
+    "single_prediction_ms_median": 6.9,
+    "validation_batch_seconds": 1.461,
+    "dependencies": {
+      "python": "3.12.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.14.0",
+      "numpy": "2.2.6",
+      "joblib": "1.5.3",
+      "pandas": "2.3.3"
+    }
+  },
+  "assignment_fingerprint": "4aa0b26ace49a6302b1837cd9b7bd46579a6a6fc4d61797593b238081a7f7aaa",
+  "smoke_tests": [
+    {
+      "category": "Açıkça olumlu",
+      "text": "Ürün harika, çok memnun kaldım. Herkese tavsiye ederim!",
+      "valid": true,
+      "label": "Olumlu",
+      "confidence_level": "Yüksek",
+      "estimated_reliability": 0.997,
+      "decision_margin": 3.1195,
+      "known_feature_count": 177,
+      "message": ""
+    },
+    {
+      "category": "Açıkça olumsuz",
+      "text": "Berbat bir ürün, iki günde bozuldu. Param çöpe gitti.",
+      "valid": true,
+      "label": "Olumsuz",
+      "confidence_level": "Yüksek",
+      "estimated_reliability": 0.9843,
+      "decision_margin": 1.4892,
+      "known_feature_count": 171,
+      "message": ""
+    },
+    {
+      "category": "Nötr / karışık",
+      "text": "Fiyatına göre idare eder, ne çok iyi ne çok kötü.",
+      "valid": true,
+      "label": "Nötr",
+      "confidence_level": "Orta",
+      "estimated_reliability": 0.7822,
+      "decision_margin": 0.5183,
+      "known_feature_count": 141,
+      "message": ""
+    },
+    {
+      "category": "Olumsuzlama",
+      "text": "Hiç beğenmedim, kumaşı kaliteli değil.",
+      "valid": true,
+      "label": "Olumsuz",
+      "confidence_level": "Yüksek",
+      "estimated_reliability": 0.9483,
+      "decision_margin": 1.0974,
+      "known_feature_count": 118,
+      "message": ""
+    },
+    {
+      "category": "Olumsuzlama (olumlu)",
+      "text": "Fena değil, beklediğimden kötü çıkmadı.",
+      "valid": true,
+      "label": "Nötr",
+      "confidence_level": "Düşük",
+      "estimated_reliability": 0.5603,
+      "decision_margin": 0.2004,
+      "known_feature_count": 120,
+      "message": ""
+    },
+    {
+      "category": "Gayriresmî yazım",
+      "text": "cok guzel yaaa bayildimmm",
+      "valid": true,
+      "label": "Olumlu",
+      "confidence_level": "Yüksek",
+      "estimated_reliability": 0.9917,
+      "decision_margin": 2.1284,
+      "known_feature_count": 71,
+      "message": ""
+    },
+    {
+      "category": "Kısa metin",
+      "text": "güzel",
+      "valid": true,
+      "label": "Olumlu",
+      "confidence_level": "Yüksek",
+      "estimated_reliability": 0.8555,
+      "decision_margin": 0.7555,
+      "known_feature_count": 7,
+      "message": ""
+    },
+    {
+      "category": "Emoji",
+      "text": "😍😍 süper",
+      "valid": true,
+      "label": "Olumlu",
+      "confidence_level": "Yüksek",
+      "estimated_reliability": 0.9917,
+      "decision_margin": 2.3682,
+      "known_feature_count": 13,
+      "message": ""
+    },
+    {
+      "category": "Emoji (olumsuz)",
+      "text": "kargo geç geldi 😡",
+      "valid": true,
+      "label": "Olumsuz",
+      "confidence_level": "Düşük",
+      "estimated_reliability": 0.6016,
+      "decision_margin": 0.2491,
+      "known_feature_count": 45,
+      "message": ""
+    },
+    {
+      "category": "Boş",
+      "text": "",
+      "valid": false,
+      "label": null,
+      "confidence_level": null,
+      "estimated_reliability": null,
+      "decision_margin": null,
+      "known_feature_count": 0,
+      "message": "Metin boş veya yalnızca boşluk içeriyor."
+    },
+    {
+      "category": "Yalnızca boşluk",
+      "text": "   ",
+      "valid": false,
+      "label": null,
+      "confidence_level": null,
+      "estimated_reliability": null,
+      "decision_margin": null,
+      "known_feature_count": 0,
+      "message": "Metin boş veya yalnızca boşluk içeriyor."
+    },
+    {
+      "category": "Metin olmayan",
+      "text": null,
+      "valid": false,
+      "label": null,
+      "confidence_level": null,
+      "estimated_reliability": null,
+      "decision_margin": null,
+      "known_feature_count": 0,
+      "message": "Metin bekleniyordu."
+    }
+  ],
+  "frozen": true
+}

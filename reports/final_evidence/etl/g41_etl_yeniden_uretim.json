@@ -1,0 +1,44 @@
+{
+ "komut": "python scripts/etl_reproduction_g41.py",
+ "gecici_kok": ".tmp\\etl_repro",
+ "sure_s": 58.5,
+ "uretim_db_sha256_once": "72c54909c9c715a61363bcfe5baf315d41bbbefb9a98a2ce04e391e796e86b65",
+ "uretim_db_sha256_sonra": "72c54909c9c715a61363bcfe5baf315d41bbbefb9a98a2ce04e391e796e86b65",
+ "uretim_db_degismedi": true,
+ "sema_ayni_bosluk_normalize": true,
+ "sema_notu": "Üretim DB'si G06 öncesi şemayla oluşturulup ALTER TABLE ile split sütunu eklenmiştir; güncel schema.sql split'i satır içinde tanımlar. Ham SQL metni yalnızca boşlukta farklıdır.",
+ "user_version": [
+  2,
+  2
+ ],
+ "sayimlar_ayni": true,
+ "sayimlar": {
+  "bronze_reviews": 110180,
+  "etl_metadata": 13,
+  "silver_reviews": 106304,
+  "analysis_average_review_length": 3,
+  "analysis_bronze_silver_accounting": 1,
+  "analysis_duplicate_conflicts": 1,
+  "analysis_product_statistics": 735,
+  "analysis_sentiment_distribution": 3,
+  "analysis_star_rating_distribution": 5,
+  "gold_model_ready": 106304,
+  "gold_text_model_input": 106304
+ },
+ "tablo_icerigi_ayni": {
+  "bronze_reviews": true,
+  "silver_reviews": true
+ },
+ "etl_metadata_farklari": {},
+ "butunluk": [
+  "ok",
+  "ok"
+ ],
+ "yabanci_anahtar_hatasi": [
+  0,
+  0
+ ],
+ "uretilen_db_sha256": "9c82dad57bcda0e37fb90c2e215164ce6cb8fb1a83241a60a8e62d628edd9145",
+ "not": "Dosya düzeyinde SHA-256 eşitliği beklenmez (SQLite sayfa düzeni/zaman); eşdeğerlik şema + sayım + sıra bağımsız satır özetleriyle doğrulanır. Ham CSV ve işlenmiş CSV kopyaları kullanıldı; asıllarına dokunulmadı.",
+ "split_manifest_sha256_ayni": true
+}

@@ -1,0 +1,386 @@
+{
+  "stage": "G09.2 nihai seçim",
+  "test_partition_accessed": false,
+  "split": {
+    "assignment_fingerprint": "4aa0b26ace49a6302b1837cd9b7bd46579a6a6fc4d61797593b238081a7f7aaa",
+    "record_count": 106304,
+    "partition_counts": {
+      "train": 74409,
+      "validation": 15949,
+      "test": 15946
+    }
+  },
+  "validation_metrics": {
+    "T02": {
+      "accuracy": 0.921625,
+      "macro_f1": 0.692217,
+      "weighted_f1": 0.924993,
+      "macro_precision": 0.680882,
+      "macro_recall": 0.706533,
+      "balanced_accuracy": 0.706533,
+      "per_class": {
+        "Olumsuz": {
+          "precision": 0.716201,
+          "recall": 0.722661,
+          "f1": 0.719416,
+          "support": 887
+        },
+        "Nötr": {
+          "precision": 0.353187,
+          "recall": 0.436693,
+          "f1": 0.390526,
+          "support": 774
+        },
+        "Olumlu": {
+          "precision": 0.973257,
+          "recall": 0.960246,
+          "f1": 0.966708,
+          "support": 14288
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Olumsuz",
+          "Nötr",
+          "Olumlu"
+        ],
+        "rows": "gerçek sınıf",
+        "columns": "tahmin edilen sınıf",
+        "values": [
+          [
+            641,
+            171,
+            75
+          ],
+          [
+            134,
+            338,
+            302
+          ],
+          [
+            120,
+            448,
+            13720
+          ]
+        ]
+      }
+    },
+    "T01": {
+      "accuracy": 0.924196,
+      "macro_f1": 0.651274,
+      "weighted_f1": 0.919223,
+      "macro_precision": 0.664708,
+      "macro_recall": 0.647282,
+      "balanced_accuracy": 0.647282,
+      "per_class": {
+        "Olumsuz": {
+          "precision": 0.669772,
+          "recall": 0.729425,
+          "f1": 0.698327,
+          "support": 887
+        },
+        "Nötr": {
+          "precision": 0.363458,
+          "recall": 0.239018,
+          "f1": 0.288387,
+          "support": 774
+        },
+        "Olumlu": {
+          "precision": 0.960895,
+          "recall": 0.973404,
+          "f1": 0.967109,
+          "support": 14288
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Olumsuz",
+          "Nötr",
+          "Olumlu"
+        ],
+        "rows": "gerçek sınıf",
+        "columns": "tahmin edilen sınıf",
+        "values": [
+          [
+            647,
+            114,
+            126
+          ],
+          [
+            149,
+            185,
+            440
+          ],
+          [
+            170,
+            210,
+            13908
+          ]
+        ]
+      }
+    },
+    "T04": {
+      "accuracy": 0.921939,
+      "macro_f1": 0.6925,
+      "weighted_f1": 0.924863,
+      "macro_precision": 0.681998,
+      "macro_recall": 0.705263,
+      "balanced_accuracy": 0.705263,
+      "per_class": {
+        "Olumsuz": {
+          "precision": 0.717149,
+          "recall": 0.726043,
+          "f1": 0.721569,
+          "support": 887
+        },
+        "Nötr": {
+          "precision": 0.356606,
+          "recall": 0.428941,
+          "f1": 0.389443,
+          "support": 774
+        },
+        "Olumlu": {
+          "precision": 0.972238,
+          "recall": 0.960806,
+          "f1": 0.966488,
+          "support": 14288
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Olumsuz",
+          "Nötr",
+          "Olumlu"
+        ],
+        "rows": "gerçek sınıf",
+        "columns": "tahmin edilen sınıf",
+        "values": [
+          [
+            644,
+            161,
+            82
+          ],
+          [
+            132,
+            332,
+            310
+          ],
+          [
+            122,
+            438,
+            13728
+          ]
+        ]
+      }
+    },
+    "G091-010": {
+      "accuracy": 0.908333,
+      "macro_f1": 0.657076,
+      "weighted_f1": 0.91211,
+      "macro_precision": 0.640636,
+      "macro_recall": 0.676364,
+      "balanced_accuracy": 0.676364,
+      "per_class": {
+        "Olumsuz": {
+          "precision": 0.651235,
+          "recall": 0.713641,
+          "f1": 0.681011,
+          "support": 887
+        },
+        "Nötr": {
+          "precision": 0.304629,
+          "recall": 0.365633,
+          "f1": 0.332355,
+          "support": 774
+        },
+        "Olumlu": {
+          "precision": 0.966045,
+          "recall": 0.949818,
+          "f1": 0.957863,
+          "support": 14288
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Olumsuz",
+          "Nötr",
+          "Olumlu"
+        ],
+        "rows": "gerçek sınıf",
+        "columns": "tahmin edilen sınıf",
+        "values": [
+          [
+            633,
+            119,
+            135
+          ],
+          [
+            149,
+            283,
+            342
+          ],
+          [
+            190,
+            527,
+            13571
+          ]
+        ]
+      }
+    },
+    "T02_cpu": {
+      "accuracy": 0.921562,
+      "macro_f1": 0.692129,
+      "weighted_f1": 0.924949,
+      "macro_precision": 0.680758,
+      "macro_recall": 0.70651,
+      "balanced_accuracy": 0.70651,
+      "per_class": {
+        "Olumsuz": {
+          "precision": 0.716201,
+          "recall": 0.722661,
+          "f1": 0.719416,
+          "support": 887
+        },
+        "Nötr": {
+          "precision": 0.352818,
+          "recall": 0.436693,
+          "f1": 0.3903,
+          "support": 774
+        },
+        "Olumlu": {
+          "precision": 0.973255,
+          "recall": 0.960176,
+          "f1": 0.966671,
+          "support": 14288
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Olumsuz",
+          "Nötr",
+          "Olumlu"
+        ],
+        "rows": "gerçek sınıf",
+        "columns": "tahmin edilen sınıf",
+        "values": [
+          [
+            641,
+            171,
+            75
+          ],
+          [
+            134,
+            338,
+            302
+          ],
+          [
+            120,
+            449,
+            13719
+          ]
+        ]
+      }
+    }
+  },
+  "reconciliation": {
+    "G091-010_reported_macro_f1": 0.657076,
+    "G091-010_recomputed_macro_f1": 0.657076,
+    "consistent": true
+  },
+  "cpu_parity_full_validation": {
+    "records": 15949,
+    "argmax_agreement": 0.999937,
+    "label_disagreements": 1,
+    "max_abs_logit_difference": 0.01081,
+    "max_abs_probability_difference": 0.00198,
+    "cpu_seconds": 323.0,
+    "cpu_texts_per_second": 49.4
+  },
+  "bootstrap": {
+    "reps": 2000,
+    "seed": 42,
+    "unit": "text_group (validation)",
+    "reference": "T02",
+    "models": {
+      "T02": {
+        "macro_f1_ci95": [
+          0.6775,
+          0.7065
+        ]
+      },
+      "T01": {
+        "macro_f1_ci95": [
+          0.6351,
+          0.6668
+        ]
+      },
+      "T04": {
+        "macro_f1_ci95": [
+          0.6769,
+          0.7067
+        ]
+      },
+      "G091-010": {
+        "macro_f1_ci95": [
+          0.641,
+          0.672
+        ]
+      }
+    },
+    "differences": {
+      "T02-T01": {
+        "macro_f1_mean": 0.0409,
+        "macro_f1_ci95": [
+          0.024,
+          0.0595
+        ],
+        "share_reference_better": 1.0,
+        "minority_f1_sum_mean": 0.1232,
+        "minority_f1_sum_ci95": [
+          0.0731,
+          0.1783
+        ]
+      },
+      "T02-T04": {
+        "macro_f1_mean": -0.0002,
+        "macro_f1_ci95": [
+          -0.0064,
+          0.0058
+        ],
+        "share_reference_better": 0.476,
+        "minority_f1_sum_mean": -0.0009,
+        "minority_f1_sum_ci95": [
+          -0.019,
+          0.0167
+        ]
+      },
+      "T02-G091-010": {
+        "macro_f1_mean": 0.0353,
+        "macro_f1_ci95": [
+          0.0225,
+          0.0489
+        ],
+        "share_reference_better": 1.0,
+        "minority_f1_sum_mean": 0.0972,
+        "minority_f1_sum_ci95": [
+          0.0588,
+          0.1367
+        ]
+      }
+    }
+  },
+  "decision": {
+    "tied_candidates": [
+      "T02",
+      "T04"
+    ],
+    "minority_f1_sum": {
+      "T02": 1.1099,
+      "T04": 1.111
+    },
+    "strict_tiebreak_winner": "T04",
+    "selected": "T02",
+    "rationale": "T02 ve T04 validation Macro-F1'de 0,005 eşitlik aralığında (0,6922 / 0,6925). Nötr+Olumsuz F1 toplamındaki farkın %95 bootstrap aralığı [-0.019, 0.0167] sıfırı içerdiği için fark ölçüm çözünürlüğünün altındadır; politikanın sonraki ölçütü olan çıkarım maliyeti ve karmaşıklık tek modelli T02'yi gösterir (T04 ek bir TF-IDF modeli ve iki ön işleme yolu gerektirir, ölçülen kazanç yoktur)."
+  },
+  "lightweight_alternative": "G091-010"
+}

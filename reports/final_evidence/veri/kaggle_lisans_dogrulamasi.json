@@ -1,0 +1,17 @@
+{
+ "kaynak": "Kaggle genel API (birincil kaynak)",
+ "istek": "https://www.kaggle.com/api/v1/datasets/view/alpsencerzdemir/trendyol-product-reviews-and-ratings-dataset",
+ "sorgu_tarihi": "2026-12-14",
+ "alanlar": {
+  "licenseNameNullable": "MIT",
+  "totalBytesNullable": 16559393,
+  "currentVersionNumberNullable": 1,
+  "titleNullable": "Trendyol Product Reviews and Ratings Dataset",
+  "urlNullable": null,
+  "lastUpdated": "2024-07-09T13:36:36.343Z",
+  "isPrivateNullable": null
+ },
+ "yerel_trendyol_csv_bayt": 16559393,
+ "boyut_eslesiyor": true,
+ "not": "Lisans etiketi veri setini yükleyenin beyanıdır. Yorumlar Trendyol.com'dan kazınmıştır; içerik üzerindeki haklar ve platform kullanım koşulları bu etiketle ayrıca güvence altına alınmış sayılmaz. Ham veri bu depoda paylaşılmaz."
+}

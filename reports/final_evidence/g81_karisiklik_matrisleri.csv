@@ -1,0 +1,22 @@
+karşılaştırma,referans_sınıf,tahmin_Olumsuz,tahmin_Nötr,tahmin_Olumlu
+Yıldız etiketi ↔ insan (dilsel),Olumsuz,21,6,1
+Yıldız etiketi ↔ insan (dilsel),Nötr,3,3,3
+Yıldız etiketi ↔ insan (dilsel),Olumlu,0,3,20
+T02 ↔ insan (dilsel),Olumsuz,23,5,0
+T02 ↔ insan (dilsel),Nötr,2,5,2
+T02 ↔ insan (dilsel),Olumlu,0,2,21
+OOF TF-IDF+LR ↔ insan (dilsel),Olumsuz,20,3,5
+OOF TF-IDF+LR ↔ insan (dilsel),Nötr,1,4,4
+OOF TF-IDF+LR ↔ insan (dilsel),Olumlu,0,0,23
+T02 ↔ yıldız etiketi,Olumsuz,21,2,1
+T02 ↔ yıldız etiketi,Nötr,3,8,1
+T02 ↔ yıldız etiketi,Olumlu,1,2,21
+OOF TF-IDF+LR ↔ yıldız etiketi,Olumsuz,16,3,5
+OOF TF-IDF+LR ↔ yıldız etiketi,Nötr,5,2,5
+OOF TF-IDF+LR ↔ yıldız etiketi,Olumlu,0,2,22
+Yıldız etiketi ↔ insan memnuniyet sınıfı,Olumsuz,21,5,1
+Yıldız etiketi ↔ insan memnuniyet sınıfı,Nötr,2,4,3
+Yıldız etiketi ↔ insan memnuniyet sınıfı,Olumlu,0,3,20
+İnsan dilsel ↔ insan memnuniyet sınıfı,Olumsuz,26,1,0
+İnsan dilsel ↔ insan memnuniyet sınıfı,Nötr,2,7,0
+İnsan dilsel ↔ insan memnuniyet sınıfı,Olumlu,0,0,23

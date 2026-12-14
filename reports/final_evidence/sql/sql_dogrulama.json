@@ -1,0 +1,42 @@
+{
+ "database": "data/database/reviews.db",
+ "opened_read_only": true,
+ "executed_at": "2026-12-14T12:15:32",
+ "queries": {
+  "S1": {
+   "file": "sql/final/S1_yildiz_dagilimi.sql",
+   "rows": 5,
+   "ms": 8.6
+  },
+  "S2": {
+   "file": "sql/final/S2_duygu_dagilimi.sql",
+   "rows": 3,
+   "ms": 9.6
+  },
+  "S3": {
+   "file": "sql/final/S3_sinifa_gore_uzunluk.sql",
+   "rows": 3,
+   "ms": 70.0
+  },
+  "S4": {
+   "file": "sql/final/S4_urun_duzeyi.sql",
+   "rows": 10,
+   "ms": 70.7
+  },
+  "S5": {
+   "file": "sql/final/S5_uzunluk_dilimi_ve_yildiz.sql",
+   "rows": 5,
+   "ms": 103.1
+  }
+ },
+ "independent_pandas_check": {
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true
+ },
+ "total_gold_records": 106304,
+ "sum_check_S1_equals_total": true,
+ "products_with_at_least_200_reviews": 171
+}

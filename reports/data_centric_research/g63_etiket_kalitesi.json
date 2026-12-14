@@ -1,0 +1,242 @@
+{
+ "oof": {
+  "model": "TF-IDF(sözcük 1–2 + karakter 2–5) + LR C=0.25, görünüm P2",
+  "folds": "5, StratifiedGroupKFold(metin grubu)",
+  "metrics": {
+   "macro_f1": 0.6436,
+   "accuracy": 0.9149,
+   "balanced_accuracy": 0.6432,
+   "min_class_f1": 0.2899,
+   "f1_Olumsuz": 0.6797,
+   "f1_Nötr": 0.2899,
+   "f1_Olumlu": 0.9611,
+   "precision_Nötr": 0.3151,
+   "recall_Nötr": 0.2684,
+   "nll": 0.2792,
+   "ece": 0.0692
+  }
+ },
+ "confident_learning": {
+  "confident_joint": [
+   [
+    1983,
+    666,
+    69
+   ],
+   [
+    322,
+    1394,
+    366
+   ],
+   [
+    313,
+    3251,
+    40910
+   ]
+  ],
+  "Q": [
+   [
+    0.04051,
+    0.0136,
+    0.00141
+   ],
+   [
+    0.0075,
+    0.03248,
+    0.00853
+   ],
+   [
+    0.00631,
+    0.06549,
+    0.82417
+   ]
+  ],
+  "thresholds": [
+   0.5561,
+   0.3139,
+   0.8592
+  ],
+  "class_noise_share": {
+   "P(gözlenen=Olumsuz | gerçek≠)": 0.2704,
+   "P(gözlenen=Nötr | gerçek≠)": 0.3305,
+   "P(gözlenen=Olumlu | gerçek≠)": 0.0801
+  },
+  "bayraklı_toplam": 6370,
+  "sınıf": {
+   "Olumsuz": {
+    "kayıt": 3718,
+    "bayraklı": 911,
+    "pay": 0.245,
+    "ort_öz_güven": 0.5561
+   },
+   "Nötr": {
+    "kayıt": 3249,
+    "bayraklı": 1073,
+    "pay": 0.3303,
+    "ort_öz_güven": 0.3139
+   },
+   "Olumlu": {
+    "kayıt": 60001,
+    "bayraklı": 4386,
+    "pay": 0.0731,
+    "ort_öz_güven": 0.8592
+   }
+  },
+  "yıldız": {
+   "1★": {
+    "kayıt": 2483,
+    "bayrak_payı": 0.1579
+   },
+   "2★": {
+    "kayıt": 1235,
+    "bayrak_payı": 0.4202
+   },
+   "3★": {
+    "kayıt": 3249,
+    "bayrak_payı": 0.3303
+   },
+   "4★": {
+    "kayıt": 7786,
+    "bayrak_payı": 0.2547
+   },
+   "5★": {
+    "kayıt": 52215,
+    "bayrak_payı": 0.046
+   }
+  }
+ },
+ "g19_örtüşme": {
+  "g19_sütunu": "is_flagged",
+  "g19_bayraklı_fit": 7600,
+  "g58_bayraklı": 6370,
+  "ortak": 4543,
+  "jaccard": 0.4819
+ },
+ "yıldız_metin_tutarsızlığı": {
+  "çok_olumlu_metin_1-2★": 26,
+  "çok_olumsuz_metin_4-5★": 17,
+  "çok_olumlu_metin_3★": 122,
+  "3★_kayıt": 3249,
+  "not": "OOF olasılıkları TF-IDF modelinden; 'çok olumlu metin' model yargısıdır, insan yargısı değildir."
+ },
+ "tekrarlı_metin_tavanı": {
+  "tekrarlı_anahtar_kayıt": 9882,
+  "fit_payı": 0.1476,
+  "sınıf_payı_tekrarlı": {
+   "Olumsuz": 0.0436,
+   "Nötr": 0.0926,
+   "Olumlu": 0.157
+  },
+  "çoğunluk_oyu_duyarlılık": {
+   "Olumsuz": 0.716,
+   "Nötr": 0.2159,
+   "Olumlu": 0.9963
+  },
+  "varsayım": "Normalleştirilmiş (küçük harf, harf tekrarı, noktalama) metni aynı olan kayıtlar için metin-yalnız en iyi karar çoğunluk etiketidir. Yalnız tekrar eden kısa metinleri kapsar; genel üst sınır DEĞİLDİR."
+ },
+ "önerilen_kategori_dağılımı_bayraklı": {
+  "Olumsuz": {
+   "1_olası_etiketleme_tutarsızlığı": 49,
+   "2_dilsel_belirsizlik": 296,
+   "3_yetersiz_bilgi": 157,
+   "4_olası_model_hatası": 194,
+   "5_olası_ön_işleme_sorunu": 0,
+   "6_belirsiz_insan_incelemesi": 215
+  },
+  "Nötr": {
+   "1_olası_etiketleme_tutarsızlığı": 82,
+   "2_dilsel_belirsizlik": 174,
+   "3_yetersiz_bilgi": 283,
+   "4_olası_model_hatası": 77,
+   "5_olası_ön_işleme_sorunu": 1,
+   "6_belirsiz_insan_incelemesi": 456
+  },
+  "Olumlu": {
+   "1_olası_etiketleme_tutarsızlığı": 95,
+   "2_dilsel_belirsizlik": 2116,
+   "3_yetersiz_bilgi": 499,
+   "4_olası_model_hatası": 1344,
+   "5_olası_ön_işleme_sorunu": 2,
+   "6_belirsiz_insan_incelemesi": 330
+  }
+ },
+ "kuyruklar": {
+  "A_temsili": {
+   "n": 150,
+   "tasarım": "yıldız-tabakalı rastgele 5×30, fit"
+  },
+  "B_hedefli": {
+   "n": 300,
+   "tasarım": "CL bayraklı, sınıf başına 100, marj sıralı"
+  },
+  "konum": "reports/manual_review/ (yorum metni içerir; git'e girmez)"
+ },
+ "ağırlık_deneyi_dev": {
+  "taban": {
+   "dev_cf": {
+    "macro_f1": 0.6564,
+    "accuracy": 0.9144,
+    "balanced_accuracy": 0.651,
+    "min_class_f1": 0.3293,
+    "f1_Olumsuz": 0.6792,
+    "f1_Nötr": 0.3293,
+    "f1_Olumlu": 0.9607,
+    "precision_Nötr": 0.3235,
+    "recall_Nötr": 0.3352,
+    "nll": 0.2767,
+    "ece": 0.0671
+   },
+   "sn": 35.1
+  },
+  "bayrak_0.5": {
+   "dev_cf": {
+    "macro_f1": 0.6546,
+    "accuracy": 0.8946,
+    "balanced_accuracy": 0.6772,
+    "min_class_f1": 0.3441,
+    "f1_Olumsuz": 0.6693,
+    "f1_Nötr": 0.3441,
+    "f1_Olumlu": 0.9503,
+    "precision_Nötr": 0.2668,
+    "recall_Nötr": 0.4848,
+    "nll": 0.2747,
+    "ece": 0.0419
+   },
+   "sn": 25.6
+  },
+  "bayrak_0.2": {
+   "dev_cf": {
+    "macro_f1": 0.6571,
+    "accuracy": 0.8929,
+    "balanced_accuracy": 0.6923,
+    "min_class_f1": 0.3533,
+    "f1_Olumsuz": 0.6692,
+    "f1_Nötr": 0.3533,
+    "f1_Olumlu": 0.9487,
+    "precision_Nötr": 0.2736,
+    "recall_Nötr": 0.4986,
+    "nll": 0.2824,
+    "ece": 0.0215
+   },
+   "sn": 30.9
+  },
+  "öz_güven_yumuşak": {
+   "dev_cf": {
+    "macro_f1": 0.655,
+    "accuracy": 0.8976,
+    "balanced_accuracy": 0.6776,
+    "min_class_f1": 0.347,
+    "f1_Olumsuz": 0.6658,
+    "f1_Nötr": 0.347,
+    "f1_Olumlu": 0.9522,
+    "precision_Nötr": 0.2757,
+    "recall_Nötr": 0.4681,
+    "nll": 0.271,
+    "ece": 0.0406
+   },
+   "sn": 34.8
+  }
+ },
+ "sure_sn": 272.6,
+ "politika": "Etiket değiştirilmedi, kayıt silinmedi; bayrak hüküm değildir."
+}

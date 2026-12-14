@@ -1,0 +1,65 @@
+{
+  "model_id": "G21-MT",
+  "status": "deneysel",
+  "model_sha256": "9d88590c6d7a3a6ddc060a660e04bf7ffcab5e00ab5013f0728a99f26a431b90",
+  "weights_format": "safetensors",
+  "max_length": 72,
+  "seed": 42,
+  "evaluation_split": "validation (15.949 kayıt); test bölümüne erişilmedi",
+  "test_partition_accessed": false,
+  "probabilities_calibrated": false,
+  "validation": {
+    "accuracy": 0.7831,
+    "macro_f1": 0.5016,
+    "qwk": 0.7748,
+    "mae_most_likely": 0.268,
+    "mae_expected": 0.4087,
+    "adjacent_accuracy": 0.9625,
+    "per_star_f1": {
+      "1": 0.651,
+      "2": 0.2504,
+      "3": 0.3863,
+      "4": 0.32,
+      "5": 0.9004
+    },
+    "per_star_support": {
+      "1": 582,
+      "2": 305,
+      "3": 774,
+      "4": 1805,
+      "5": 12483
+    },
+    "top_star_ece": 0.0709,
+    "mt_head_consistency_3class_vs_grouped_stars": 0.9789,
+    "bootstrap_ci95": {
+      "qwk": [
+        0.762,
+        0.7872
+      ],
+      "f1_star1": [
+        0.6176,
+        0.683
+      ],
+      "f1_star5": [
+        0.896,
+        0.9046
+      ],
+      "reps": 1000,
+      "unit": "text_group_id öneki"
+    }
+  },
+  "display_criteria": {
+    "checks": {
+      "qwk": true,
+      "f1_star1": true,
+      "f1_star5": true
+    },
+    "passed": true,
+    "criteria": {
+      "min_qwk": 0.6,
+      "min_f1_star1": 0.5,
+      "min_f1_star5": 0.5
+    }
+  },
+  "protocol": "docs/g17_deney_protokolu.md §6"
+}

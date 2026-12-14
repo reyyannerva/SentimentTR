@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="782.64pt" height="366.912pt" viewBox="0 0 782.64 366.912" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-12T00:35:48.377090</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 366.912 
+L 782.64 366.912 
+L 782.64 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #6b7280" x="15.12" y="55.7622" transform="rotate(-0 15.12 55.7622)">Tahmin: Olumlu (olasılık 0,99)</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_2">
+     <path d="M 15.12 104.4636 
+L 38.952188 104.4636 
+Q 41.702188 104.4636 41.702188 101.7136 
+L 41.702188 91.040162 
+Q 41.702188 88.290162 38.952188 88.290162 
+L 15.12 88.290162 
+Q 12.37 88.290162 12.37 91.040162 
+L 12.37 101.7136 
+Q 12.37 104.4636 15.12 104.4636 
+z
+" style="fill: #9aa3ad; fill-opacity: 0.1248"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="15.12" y="99.1836" transform="rotate(-0 15.12 99.1836)">Ürün</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_3">
+     <path d="M 48.27384 104.4636 
+L 65.267121 104.4636 
+Q 68.017121 104.4636 68.017121 101.7136 
+L 68.017121 91.040162 
+Q 68.017121 88.290162 65.267121 88.290162 
+L 48.27384 88.290162 
+Q 45.52384 88.290162 45.52384 91.040162 
+L 45.52384 101.7136 
+Q 45.52384 104.4636 48.27384 104.4636 
+z
+" style="fill: #0f8a5f; fill-opacity: 0.174"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="48.27384" y="99.1836" transform="rotate(-0 48.27384 99.1836)">çok</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_4">
+     <path d="M 74.49768 104.4636 
+L 108.001274 104.4636 
+Q 110.751274 104.4636 110.751274 101.7136 
+L 110.751274 91.040162 
+Q 110.751274 88.290162 108.001274 88.290162 
+L 74.49768 88.290162 
+Q 71.74768 88.290162 71.74768 91.040162 
+L 71.74768 101.7136 
+Q 71.74768 104.4636 74.49768 104.4636 
+z
+" style="fill: #0f8a5f; fill-opacity: 0.2016"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="74.49768" y="99.1836" transform="rotate(-0 74.49768 99.1836)">kaliteli,</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_5">
+     <path d="M 117.28152 104.4636 
+L 167.566989 104.4636 
+Q 170.316989 104.4636 170.316989 101.7136 
+L 170.316989 91.040162 
+Q 170.316989 88.290162 167.566989 88.290162 
+L 117.28152 88.290162 
+Q 114.53152 88.290162 114.53152 91.040162 
+L 114.53152 101.7136 
+Q 114.53152 104.4636 117.28152 104.4636 
+z
+" style="fill: #0f8a5f; fill-opacity: 0.126"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="117.28152" y="99.1836" transform="rotate(-0 117.28152 99.1836)">paketleme</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_6">
+     <path d="M 176.80536 104.522038 
+L 219.940829 104.522038 
+Q 222.690829 104.522038 222.690829 101.772038 
+L 222.690829 91.040163 
+Q 222.690829 88.290163 219.940829 88.290163 
+L 176.80536 88.290163 
+Q 174.05536 88.290163 174.05536 91.040163 
+L 174.05536 101.772038 
+Q 174.05536 104.522038 176.80536 104.522038 
+z
+" style="fill: #9aa3ad; fill-opacity: 0.1296"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="176.80536" y="99.1836" transform="rotate(-0 176.80536 99.1836)">özenliydi</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_7">
+     <path d="M 229.2192 104.4636 
+L 240.172794 104.4636 
+Q 242.922794 104.4636 242.922794 101.7136 
+L 242.922794 91.040162 
+Q 242.922794 88.290162 240.172794 88.290162 
+L 229.2192 88.290162 
+Q 226.4692 88.290162 226.4692 91.040162 
+L 226.4692 101.7136 
+Q 226.4692 104.4636 229.2192 104.4636 
+z
+" style="fill: #0f8a5f; fill-opacity: 0.1356"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="229.2192" y="99.1836" transform="rotate(-0 229.2192 99.1836)">ve</text>
+   </g>
+   <g id="text_8">
+    <g id="patch_8">
+     <path d="M 249.23304 104.522038 
+L 276.892884 104.522038 
+Q 279.642884 104.522038 279.642884 101.772038 
+L 279.642884 91.040163 
+Q 279.642884 88.290163 276.892884 88.290163 
+L 249.23304 88.290163 
+Q 246.48304 88.290163 246.48304 91.040163 
+L 246.48304 101.772038 
+Q 246.48304 104.522038 249.23304 104.522038 
+z
+" style="fill: #9aa3ad; fill-opacity: 0.1284"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="249.23304" y="99.1836" transform="rotate(-0 249.23304 99.1836)">kargo</text>
+   </g>
+   <g id="text_9">
+    <g id="patch_9">
+     <path d="M 286.07688 104.4636 
+L 305.268443 104.4636 
+Q 308.018443 104.4636 308.018443 101.7136 
+L 308.018443 91.040162 
+Q 308.018443 88.290162 305.268443 88.290162 
+L 286.07688 88.290162 
+Q 283.32688 88.290162 283.32688 91.040162 
+L 283.32688 101.7136 
+Q 283.32688 104.4636 286.07688 104.4636 
+z
+" style="fill: #0f8a5f; fill-opacity: 0.132"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="286.07688" y="99.1836" transform="rotate(-0 286.07688 99.1836)">hızlı</text>
+   </g>
+   <g id="text_10">
+    <g id="patch_10">
+     <path d="M 314.55072 104.522038 
+L 340.973064 104.522038 
+Q 343.723064 104.522038 343.723064 101.772038 
+L 343.723064 91.040163 
+Q 343.723064 88.290163 340.973064 88.290163 
+L 314.55072 88.290163 
+Q 311.80072 88.290163 311.80072 91.040163 
+L 311.80072 101.772038 
+Q 311.80072 104.522038 314.55072 104.522038 
+z
+" style="fill: #0f8a5f; fill-opacity: 0.1224"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="314.55072" y="99.1836" transform="rotate(-0 314.55072 99.1836)">geldi.</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #6b7280" x="15.12" y="134.7102" transform="rotate(-0 15.12 134.7102)">Tahmin: Olumsuz (olasılık 0,99)</text>
+   </g>
+   <g id="text_12">
+    <g id="patch_11">
+     <path d="M 15.12 183.4116 
+L 50.130938 183.4116 
+Q 52.880938 183.4116 52.880938 180.6616 
+L 52.880938 169.988162 
+Q 52.880938 167.238162 50.130938 167.238162 
+L 15.12 167.238162 
+Q 12.37 167.238162 12.37 169.988162 
+L 12.37 180.6616 
+Q 12.37 183.4116 15.12 183.4116 
+z
+" style="fill: #9aa3ad; fill-opacity: 0.120543"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="15.12" y="178.1316" transform="rotate(-0 15.12 178.1316)">Kumaşı</text>
+   </g>
+   <g id="text_13">
+    <g id="patch_12">
+     <path d="M 59.25384 183.4116 
+L 93.324621 183.4116 
+Q 96.074621 183.4116 96.074621 180.6616 
+L 96.074621 169.988162 
+Q 96.074621 167.238162 93.324621 167.238162 
+L 59.25384 167.238162 
+Q 56.50384 167.238162 56.50384 169.988162 
+L 56.50384 180.6616 
+Q 56.50384 183.4116 59.25384 183.4116 
+z
+" style="fill: #d9483b; fill-opacity: 0.122328"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="59.25384" y="178.1316" transform="rotate(-0 59.25384 178.1316)">berbat,</text>
+   </g>
+   <g id="text_14">
+    <g id="patch_13">
+     <path d="M 102.48768 183.4116 
+L 113.283149 183.4116 
+Q 116.033149 183.4116 116.033149 180.6616 
+L 116.033149 169.988162 
+Q 116.033149 167.238162 113.283149 167.238162 
+L 102.48768 167.238162 
+Q 99.73768 167.238162 99.73768 169.988162 
+L 99.73768 180.6616 
+Q 99.73768 183.4116 102.48768 183.4116 
+z
+" style="fill: #d9483b; fill-opacity: 0.120388"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="102.48768" y="178.1316" transform="rotate(-0 102.48768 178.1316)">ilk</text>
+   </g>
+   <g id="text_15">
+    <g id="patch_14">
+     <path d="M 122.50152 183.470037 
+L 168.698082 183.470037 
+Q 171.448082 183.470037 171.448082 180.720037 
+L 171.448082 169.988162 
+Q 171.448082 167.238162 168.698082 167.238162 
+L 122.50152 167.238162 
+Q 119.75152 167.238162 119.75152 169.988162 
+L 119.75152 180.720037 
+Q 119.75152 183.470037 122.50152 183.470037 
+z
+" style="fill: #d9483b; fill-opacity: 0.120776"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="122.50152" y="178.1316" transform="rotate(-0 122.50152 178.1316)">yıkamada</text>
+   </g>
+   <g id="text_16">
+    <g id="patch_15">
+     <path d="M 177.79536 183.4116 
+L 202.791141 183.4116 
+Q 205.541141 183.4116 205.541141 180.6616 
+L 205.541141 169.988162 
+Q 205.541141 167.238162 202.791141 167.238162 
+L 177.79536 167.238162 
+Q 175.04536 167.238162 175.04536 169.988162 
+L 175.04536 180.6616 
+Q 175.04536 183.4116 177.79536 183.4116 
+z
+" style="fill: #d9483b; fill-opacity: 0.120776"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="177.79536" y="178.1316" transform="rotate(-0 177.79536 178.1316)">çekti.</text>
+   </g>
+   <g id="text_17">
+    <g id="patch_16">
+     <path d="M 212.0292 183.4116 
+L 256.782012 183.4116 
+Q 259.532012 183.4116 259.532012 180.6616 
+L 259.532012 169.988162 
+Q 259.532012 167.238162 256.782012 167.238162 
+L 212.0292 167.238162 
+Q 209.2792 167.238162 209.2792 169.988162 
+L 209.2792 180.6616 
+Q 209.2792 183.4116 212.0292 183.4116 
+z
+" style="fill: #d9483b; fill-opacity: 0.120621"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="212.0292" y="178.1316" transform="rotate(-0 212.0292 178.1316)">Kesinlikle</text>
+   </g>
+   <g id="text_18">
+    <g id="patch_17">
+     <path d="M 266.06304 183.470037 
+L 299.009759 183.470037 
+Q 301.759759 183.470037 301.759759 180.720037 
+L 301.759759 170.0466 
+Q 301.759759 167.2966 299.009759 167.2966 
+L 266.06304 167.2966 
+Q 263.31304 167.2966 263.31304 170.0466 
+L 263.31304 180.720037 
+Q 263.31304 183.470037 266.06304 183.470037 
+z
+" style="fill: #d9483b; fill-opacity: 0.12031"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="266.06304" y="178.1316" transform="rotate(-0 266.06304 178.1316)">tavsiye</text>
+   </g>
+   <g id="text_19">
+    <g id="patch_18">
+     <path d="M 308.12688 183.470037 
+L 363.370943 183.470037 
+Q 366.120943 183.470037 366.120943 180.720037 
+L 366.120943 170.0466 
+Q 366.120943 167.2966 363.370943 167.2966 
+L 308.12688 167.2966 
+Q 305.37688 167.2966 305.37688 170.0466 
+L 305.37688 180.720037 
+Q 305.37688 183.470037 308.12688 183.470037 
+z
+" style="fill: #d9483b; fill-opacity: 0.72"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="308.12688" y="178.1316" transform="rotate(-0 308.12688 178.1316)">etmiyorum.</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="text_20">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #6b7280" x="15.12" y="213.6582" transform="rotate(-0 15.12 213.6582)">Tahmin: Nötr (olasılık 0,93)</text>
+   </g>
+   <g id="text_21">
+    <g id="patch_19">
+     <path d="M 15.12 262.418038 
+L 52.287969 262.418038 
+Q 55.037969 262.418038 55.037969 259.668038 
+L 55.037969 248.9946 
+Q 55.037969 246.2446 52.287969 246.2446 
+L 15.12 246.2446 
+Q 12.37 246.2446 12.37 248.9946 
+L 12.37 259.668038 
+Q 12.37 262.418038 15.12 262.418038 
+z
+" style="fill: #8b919a; fill-opacity: 0.123248"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="15.12" y="257.0796" transform="rotate(-0 15.12 257.0796)">Fiyatına</text>
+   </g>
+   <g id="text_22">
+    <g id="patch_20">
+     <path d="M 61.50384 262.418038 
+L 83.852746 262.418038 
+Q 86.602746 262.418038 86.602746 259.668038 
+L 86.602746 248.9946 
+Q 86.602746 246.2446 83.852746 246.2446 
+L 61.50384 246.2446 
+Q 58.75384 246.2446 58.75384 248.9946 
+L 58.75384 259.668038 
+Q 58.75384 262.418038 61.50384 262.418038 
+z
+" style="fill: #9aa3ad; fill-opacity: 0.121403"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="61.50384" y="257.0796" transform="rotate(-0 61.50384 257.0796)">göre</text>
+   </g>
+   <g id="text_23">
+    <g id="patch_21">
+     <path d="M 93.03768 262.3596 
+L 117.201586 262.3596 
+Q 119.951586 262.3596 119.951586 259.6096 
+L 119.951586 248.936163 
+Q 119.951586 246.186163 117.201586 246.186163 
+L 93.03768 246.186163 
+Q 90.28768 246.186163 90.28768 248.936163 
+L 90.28768 259.6096 
+Q 90.28768 262.3596 93.03768 262.3596 
+z
+" style="fill: #8b919a; fill-opacity: 0.129596"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="93.03768" y="257.0796" transform="rotate(-0 93.03768 257.0796)">idare</text>
+   </g>
+   <g id="text_24">
+    <g id="patch_22">
+     <path d="M 126.37152 262.3596 
+L 148.17902 262.3596 
+Q 150.92902 262.3596 150.92902 259.6096 
+L 150.92902 248.936163 
+Q 150.92902 246.186163 148.17902 246.186163 
+L 126.37152 246.186163 
+Q 123.62152 246.186163 123.62152 248.936163 
+L 123.62152 259.6096 
+Q 123.62152 262.3596 126.37152 262.3596 
+z
+" style="fill: #8b919a; fill-opacity: 0.132475"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="126.37152" y="257.0796" transform="rotate(-0 126.37152 257.0796)">eder</text>
+   </g>
+   <g id="text_25">
+    <g id="patch_23">
+     <path d="M 157.36536 262.3596 
+L 178.033329 262.3596 
+Q 180.783329 262.3596 180.783329 259.6096 
+L 180.783329 248.936163 
+Q 180.783329 246.186163 178.033329 246.186163 
+L 157.36536 246.186163 
+Q 154.61536 246.186163 154.61536 248.936163 
+L 154.61536 259.6096 
+Q 154.61536 262.3596 157.36536 262.3596 
+z
+" style="fill: #9aa3ad; fill-opacity: 0.127677"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="157.36536" y="257.0796" transform="rotate(-0 157.36536 257.0796)">ama</text>
+   </g>
+   <g id="text_26">
+    <g id="patch_24">
+     <path d="M 187.0992 262.418038 
+L 240.963106 262.418038 
+Q 243.713106 262.418038 243.713106 259.668038 
+L 243.713106 248.936163 
+Q 243.713106 246.186163 240.963106 246.186163 
+L 187.0992 246.186163 
+Q 184.3492 246.186163 184.3492 248.936163 
+L 184.3492 259.668038 
+Q 184.3492 262.418038 187.0992 262.418038 
+z
+" style="fill: #8b919a; fill-opacity: 0.120074"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="187.0992" y="257.0796" transform="rotate(-0 187.0992 257.0796)">beklediğim</text>
+   </g>
+   <g id="text_27">
+    <g id="patch_25">
+     <path d="M 250.22304 262.3596 
+L 277.185071 262.3596 
+Q 279.935071 262.3596 279.935071 259.6096 
+L 279.935071 248.936163 
+Q 279.935071 246.186163 277.185071 246.186163 
+L 250.22304 246.186163 
+Q 247.47304 246.186163 247.47304 248.936163 
+L 247.47304 259.6096 
+Q 247.47304 262.3596 250.22304 262.3596 
+z
+" style="fill: #8b919a; fill-opacity: 0.148051"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="250.22304" y="257.0796" transform="rotate(-0 250.22304 257.0796)">kadar</text>
+   </g>
+   <g id="text_28">
+    <g id="patch_26">
+     <path d="M 286.34688 262.418038 
+L 296.997974 262.418038 
+Q 299.747974 262.418038 299.747974 259.668038 
+L 299.747974 248.9946 
+Q 299.747974 246.2446 296.997974 246.2446 
+L 286.34688 246.2446 
+Q 283.59688 246.2446 283.59688 248.9946 
+L 283.59688 259.668038 
+Q 283.59688 262.418038 286.34688 262.418038 
+z
+" style="fill: #8b919a; fill-opacity: 0.125094"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="286.34688" y="257.0796" transform="rotate(-0 286.34688 257.0796)">iyi</text>
+   </g>
+   <g id="text_29">
+    <g id="patch_27">
+     <path d="M 306.18072 262.418038 
+L 332.603064 262.418038 
+Q 335.353064 262.418038 335.353064 259.668038 
+L 335.353064 248.936163 
+Q 335.353064 246.186163 332.603064 246.186163 
+L 306.18072 246.186163 
+Q 303.43072 246.186163 303.43072 248.936163 
+L 303.43072 259.668038 
+Q 303.43072 262.418038 306.18072 262.418038 
+z
+" style="fill: #8b919a; fill-opacity: 0.72"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="306.18072" y="257.0796" transform="rotate(-0 306.18072 257.0796)">değil.</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="text_30">
+    <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #6b7280" x="15.12" y="292.6062" transform="rotate(-0 15.12 292.6062)">Tahmin: Nötr (olasılık 0,67)</text>
+   </g>
+   <g id="text_31">
+    <g id="patch_28">
+     <path d="M 15.12 341.366038 
+L 42.516875 341.366038 
+Q 45.266875 341.366038 45.266875 338.616038 
+L 45.266875 327.9426 
+Q 45.266875 325.1926 42.516875 325.1926 
+L 15.12 325.1926 
+Q 12.37 325.1926 12.37 327.9426 
+L 12.37 338.616038 
+Q 12.37 341.366038 15.12 341.366038 
+z
+" style="fill: #8b919a; fill-opacity: 0.72"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="15.12" y="336.0276" transform="rotate(-0 15.12 336.0276)">Rengi</text>
+   </g>
+   <g id="text_32">
+    <g id="patch_29">
+     <path d="M 51.69384 341.366038 
+L 77.787903 341.366038 
+Q 80.537903 341.366038 80.537903 338.616038 
+L 80.537903 327.884163 
+Q 80.537903 325.134163 77.787903 325.134163 
+L 51.69384 325.134163 
+Q 48.94384 325.134163 48.94384 327.884163 
+L 48.94384 338.616038 
+Q 48.94384 341.366038 51.69384 341.366038 
+z
+" style="fill: #9aa3ad; fill-opacity: 0.370892"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="51.69384" y="336.0276" transform="rotate(-0 51.69384 336.0276)">güzel</text>
+   </g>
+   <g id="text_33">
+    <g id="patch_30">
+     <path d="M 87.00768 341.3076 
+L 107.675649 341.3076 
+Q 110.425649 341.3076 110.425649 338.5576 
+L 110.425649 327.884163 
+Q 110.425649 325.134163 107.675649 325.134163 
+L 87.00768 325.134163 
+Q 84.25768 325.134163 84.25768 327.884163 
+L 84.25768 338.5576 
+Q 84.25768 341.3076 87.00768 341.3076 
+z
+" style="fill: #8b919a; fill-opacity: 0.444903"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="87.00768" y="336.0276" transform="rotate(-0 87.00768 336.0276)">ama</text>
+   </g>
+   <g id="text_34">
+    <g id="patch_31">
+     <path d="M 116.74152 341.3076 
+L 150.081832 341.3076 
+Q 152.831832 341.3076 152.831832 338.5576 
+L 152.831832 327.884163 
+Q 152.831832 325.134163 150.081832 325.134163 
+L 116.74152 325.134163 
+Q 113.99152 325.134163 113.99152 327.884163 
+L 113.99152 338.5576 
+Q 113.99152 341.3076 116.74152 341.3076 
+z
+" style="fill: #9aa3ad; fill-opacity: 0.411854"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="116.74152" y="336.0276" transform="rotate(-0 116.74152 336.0276)">bedeni</text>
+   </g>
+   <g id="text_35">
+    <g id="patch_32">
+     <path d="M 159.34536 341.3076 
+L 187.811297 341.3076 
+Q 190.561297 341.3076 190.561297 338.5576 
+L 190.561297 327.884163 
+Q 190.561297 325.134163 187.811297 325.134163 
+L 159.34536 325.134163 
+Q 156.59536 325.134163 156.59536 327.884163 
+L 156.59536 338.5576 
+Q 156.59536 341.3076 159.34536 341.3076 
+z
+" style="fill: #9aa3ad; fill-opacity: 0.362281"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="159.34536" y="336.0276" transform="rotate(-0 159.34536 336.0276)">küçük</text>
+   </g>
+   <g id="text_36">
+    <g id="patch_33">
+     <path d="M 197.1792 341.366038 
+L 223.601544 341.366038 
+Q 226.351544 341.366038 226.351544 338.616038 
+L 226.351544 327.884163 
+Q 226.351544 325.134163 223.601544 325.134163 
+L 197.1792 325.134163 
+Q 194.4292 325.134163 194.4292 327.884163 
+L 194.4292 338.616038 
+Q 194.4292 341.366038 197.1792 341.366038 
+z
+" style="fill: #8b919a; fill-opacity: 0.319457"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="197.1792" y="336.0276" transform="rotate(-0 197.1792 336.0276)">geldi,</text>
+   </g>
+   <g id="text_37">
+    <g id="patch_34">
+     <path d="M 232.76304 341.3076 
+L 253.253978 341.3076 
+Q 256.003978 341.3076 256.003978 338.5576 
+L 256.003978 327.884163 
+Q 256.003978 325.134163 253.253978 325.134163 
+L 232.76304 325.134163 
+Q 230.01304 325.134163 230.01304 327.884163 
+L 230.01304 338.5576 
+Q 230.01304 341.3076 232.76304 341.3076 
+z
+" style="fill: #9aa3ad; fill-opacity: 0.439085"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="232.76304" y="336.0276" transform="rotate(-0 232.76304 336.0276)">iade</text>
+   </g>
+   <g id="text_38">
+    <g id="patch_35">
+     <path d="M 262.40688 341.366038 
+L 312.226568 341.366038 
+Q 314.976568 341.366038 314.976568 338.616038 
+L 314.976568 327.884163 
+Q 314.976568 325.134163 312.226568 325.134163 
+L 262.40688 325.134163 
+Q 259.65688 325.134163 259.65688 327.884163 
+L 259.65688 338.616038 
+Q 259.65688 341.366038 262.40688 341.366038 
+z
+" style="fill: #9aa3ad; fill-opacity: 0.208441"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="262.40688" y="336.0276" transform="rotate(-0 262.40688 336.0276)">edeceğim.</text>
+   </g>
+  </g>
+  <g id="text_39">
+   <text style="font-weight: 600; font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="7.2" y="15.343437" transform="rotate(-0 7.2 15.343437)">BERTurk kelime çıkarma duyarlılığı (sentetik örnekler) — koyu renk: çıkarıldığında tahmin olasılığı en çok düşen kelime</text>
+  </g>
+ </g>
+</svg>

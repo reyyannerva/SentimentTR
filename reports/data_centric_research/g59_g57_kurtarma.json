@@ -1,0 +1,171 @@
+{
+ "kurtarılan": {
+  "K1b": {
+   "kaynak_zip": "g57_ara_K1b_20261213_2111",
+   "eğitim_dk": 44.18,
+   "durma": "plan tamamlandı",
+   "en_iyi_adım": 1934,
+   "atlanan_güncelleme": 6,
+   "geçmiş_satırı": 7,
+   "ağırlık": "best_fp16.safetensors (mevcut)"
+  },
+  "K2": {
+   "kaynak_zip": "g57_ara_K2_20261213_2134",
+   "eğitim_dk": 14.09,
+   "durma": "süre üst sınırı",
+   "en_iyi_adım": 4995,
+   "atlanan_güncelleme": 5,
+   "geçmiş_satırı": 6,
+   "ağırlık": "best_fp16.safetensors (mevcut)"
+  },
+  "K2-S43": {
+   "kaynak_zip": "g57_ara_K2-S43_20261213_2237",
+   "eğitim_dk": 12.96,
+   "durma": "erken durdurma (3 değerlendirme iyileşme yok)",
+   "en_iyi_adım": 2092,
+   "atlanan_güncelleme": 4,
+   "geçmiş_satırı": 5,
+   "ağırlık": "best_fp16.safetensors (mevcut)"
+  },
+  "K3": {
+   "kaynak_zip": "g57_ara_K3_20261213_2222",
+   "eğitim_dk": 46.56,
+   "durma": "süre üst sınırı",
+   "en_iyi_adım": 3485,
+   "atlanan_güncelleme": 8,
+   "geçmiş_satırı": 6,
+   "ağırlık": "best_fp16.safetensors (mevcut)"
+  }
+ },
+ "kayıp": [
+  "son paket g57_sonuclar_FINAL_RESEARCH_*.zip (hiç oluşturulmadı: oturum grafik aşamasında çöktü)",
+  "g57_ozet.json, sonuc_tablosu.csv, calisma_gunlugu.txt, butce.json",
+  "K1 (Qwen3-1.7B) uygunluk ölçümü: aday elendiği için ara paketi yok; elenme nedeni günlükte kaldı"
+ ],
+ "val_offset_tablosu": {
+  "T02": {
+   "macro_f1": 0.6938,
+   "accuracy": 0.9201,
+   "balanced_accuracy": 0.7037,
+   "min_class_f1": 0.4051,
+   "f1_Olumsuz": 0.7099,
+   "f1_Nötr": 0.4051,
+   "f1_Olumlu": 0.9663,
+   "precision_Nötr": 0.3448,
+   "recall_Nötr": 0.491,
+   "nll": 0.2369,
+   "ece": 0.0258
+  },
+  "K1b": {
+   "macro_f1": 0.6481,
+   "accuracy": 0.9115,
+   "balanced_accuracy": 0.6548,
+   "min_class_f1": 0.315,
+   "f1_Olumsuz": 0.6678,
+   "f1_Nötr": 0.315,
+   "f1_Olumlu": 0.9614,
+   "precision_Nötr": 0.2956,
+   "recall_Nötr": 0.3372,
+   "nll": 0.2617,
+   "ece": 0.0339
+  },
+  "K2": {
+   "macro_f1": 0.6892,
+   "accuracy": 0.9196,
+   "balanced_accuracy": 0.7023,
+   "min_class_f1": 0.3881,
+   "f1_Olumsuz": 0.714,
+   "f1_Nötr": 0.3881,
+   "f1_Olumlu": 0.9656,
+   "precision_Nötr": 0.3436,
+   "recall_Nötr": 0.4457,
+   "nll": 0.2647,
+   "ece": 0.0387
+  },
+  "K2-S43": {
+   "macro_f1": 0.6838,
+   "accuracy": 0.9093,
+   "balanced_accuracy": 0.7204,
+   "min_class_f1": 0.3694,
+   "f1_Olumsuz": 0.7223,
+   "f1_Nötr": 0.3694,
+   "f1_Olumlu": 0.9595,
+   "precision_Nötr": 0.3037,
+   "recall_Nötr": 0.4716,
+   "nll": 0.2525,
+   "ece": 0.0281
+  },
+  "K3": {
+   "macro_f1": 0.6815,
+   "accuracy": 0.9079,
+   "balanced_accuracy": 0.714,
+   "min_class_f1": 0.3833,
+   "f1_Olumsuz": 0.7022,
+   "f1_Nötr": 0.3833,
+   "f1_Olumlu": 0.959,
+   "precision_Nötr": 0.3073,
+   "recall_Nötr": 0.509,
+   "nll": 0.2302,
+   "ece": 0.0182
+  },
+  "K2-ORT (tohum ortalaması)": {
+   "macro_f1": 0.6945,
+   "accuracy": 0.9238,
+   "balanced_accuracy": 0.7,
+   "min_class_f1": 0.3904,
+   "f1_Olumsuz": 0.7259,
+   "f1_Nötr": 0.3904,
+   "f1_Olumlu": 0.9672,
+   "precision_Nötr": 0.3629,
+   "recall_Nötr": 0.4225,
+   "nll": 0.2369,
+   "ece": 0.0166
+  },
+  "FÜZYON (T02+K1b+K2-ORT+K3)": {
+   "macro_f1": 0.6949,
+   "accuracy": 0.9141,
+   "balanced_accuracy": 0.7293,
+   "min_class_f1": 0.3937,
+   "f1_Olumsuz": 0.7287,
+   "f1_Nötr": 0.3937,
+   "f1_Olumlu": 0.9623,
+   "precision_Nötr": 0.3252,
+   "recall_Nötr": 0.4987,
+   "nll": 0.2205,
+   "ece": 0.0198
+  }
+ },
+ "kullanıcının_bildirdiği": {
+  "T02": 0.6938,
+  "K1b": 0.6481,
+  "K2": 0.6945,
+  "K3": 0.6815,
+  "füzyon": 0.6949
+ },
+ "yeniden_üretim": {
+  "K2_satırı_aslında_tohum_ortalaması": 0.6945,
+  "tek_tohum_K2": 0.6892,
+  "füzyon": 0.6949,
+  "füzyon_ağırlıkları": [
+   0.1,
+   0.1,
+   0.5,
+   0.3
+  ]
+ },
+ "hata_kök_nedenleri": [
+  "pipeline.run: doğrulama koşusundan sonra results['K2'] dizini ve metrikleri K2-ORT ile değiştirildi → tablo 'K2' adıyla tohum ortalamasını gösterdi (ara paketteki 0,6892 ile tablodaki 0,6945 farkı).",
+  "K2-ORT dizini yalnız logp_*.npy içeriyordu; figures() her sonuç için history.csv okuyordu → FileNotFoundError. Grafik adımı g57_ozet.json ve son paketten ÖNCE çalıştığı için hiçbiri yazılmadı.",
+  "K2-S43 aynı TAPT ağırlıklarından (init_from=/content/g57_sonuclar/tapt/K2) yalnız ince ayar tohumu değiştirilerek eğitildi (tapt_minutes=0); bu bir hata değil ama doğrulama yalnız ince ayar varyansını ölçer.",
+  "Qwen3-1.7B gradyan akışı denetimi: fp16 GradScaler'ın ilk (2^16 ölçekli) geri yayılımında inf/NaN gradyan beklenir; eski denetim bunu adım 0'da yapıp NaN içeren LoRA-B'yi 'sıfır gradyan' saydı. K1b'de (0,6B) bile 12 ölçüm adımının 5'i atlandı. 1,7B'nin günlüğü kayıp olduğu için bu en olası mekanizmadır, doğrulanmış değil."
+ ],
+ "düzeltmeler": [
+  "pipeline.seed_average: tekil koşular korunur; ortalama ayrı 'K2-ORT' girdisi, history=False, füzyonda tekil tohumlar yerine ortalama kullanılır",
+  "figures(): geçmişi olmayan girdiler atlanır; grafik hatası özet ve son paketi engellemez",
+  "benchmark(): akış denetimi ilk uygulanan güncellemede yapılır; inf/NaN ayrı sayılır",
+  "tests/test_transfer.py: 3 regresyon testi"
+ ],
+ "kimlik_hizalaması": "4 koşunun dev/val boyutları yerel dev (7.441) / val (15.949) ile birebir; yerel yeniden hesaplama Colab metrikleriyle uyuşmazlık göstermedi (importer recompute_mismatch=False).",
+ "kontrol_noktası_seçimi": "Her koşu dev çapraz-ofsetli Macro-F1 ile seçildi; seçim + ofset + devam kuralı aynı dev'i kullandı. K2 dev'de T02'den +0,024 iyi görünürken validation'da −0,005: dev iyimserliği (kazananın laneti) bir kez daha ölçüldü.",
+ "test_partition_accessed": false
+}

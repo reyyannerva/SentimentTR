@@ -1,0 +1,1 @@
+"""SentimentTR yerel Streamlit uygulaması."""

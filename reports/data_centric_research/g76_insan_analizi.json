@@ -1,0 +1,126 @@
+{
+ "durum": "etiket var (oranlar yalnız etiketlenen kayıtlar için)",
+ "etiket_dosyaları": [
+  "g64_etiketler_A60_oncelikli_inceleyen1.csv"
+ ],
+ "uyarı": "İnsan etiketi olmadan hiçbir oran raporlanmaz; B kuyruğu yaygınlık tahmini için kullanılmaz.",
+ "çaba_tablosu": [
+  {
+   "kayıt": 60,
+   "tahmini_süre_dk": 35,
+   "oran_GA95_yarı_genişlik": 0.127,
+   "3★_başına_kayıt(A, 5 tabaka)": 12
+  },
+  {
+   "kayıt": 150,
+   "tahmini_süre_dk": 72,
+   "oran_GA95_yarı_genişlik": 0.08,
+   "3★_başına_kayıt(A, 5 tabaka)": 30
+  },
+  {
+   "kayıt": 300,
+   "tahmini_süre_dk": 135,
+   "oran_GA95_yarı_genişlik": 0.057,
+   "3★_başına_kayıt(A, 5 tabaka)": 60
+  },
+  {
+   "kayıt": 500,
+   "tahmini_süre_dk": 218,
+   "oran_GA95_yarı_genişlik": 0.044,
+   "3★_başına_kayıt(A, 5 tabaka)": 100
+  }
+ ],
+ "kuyruklar": {
+  "A60_oncelikli": {
+   "etiketleyenler": [
+    "inceleyen1"
+   ],
+   "yaygınlık_tahmini_geçerli": true,
+   "inceleyen1": {
+    "n": 60,
+    "yıldız_metin_uyuşmazlığı": {
+     "k": 16,
+     "n": 60,
+     "oran": 0.2667,
+     "wilson95": [
+      0.1713,
+      0.3901
+     ],
+     "doğal_yıldız_dağılımına_ağırlıklı": 0.0813
+    },
+    "model_hatası_insana_göre": {
+     "k": 13,
+     "n": 60,
+     "oran": 0.2167,
+     "wilson95": [
+      0.1312,
+      0.3362
+     ]
+    },
+    "karışık_duygu": {
+     "k": 10,
+     "n": 60,
+     "oran": 0.1667,
+     "wilson95": [
+      0.0931,
+      0.2803
+     ]
+    },
+    "belirsizlik": {
+     "k": 1,
+     "n": 60,
+     "oran": 0.0167,
+     "wilson95": [
+      0.0029,
+      0.0886
+     ]
+    },
+    "yetersiz_bilgi": {
+     "k": 0,
+     "n": 60,
+     "oran": 0.0,
+     "wilson95": [
+      0.0,
+      0.0602
+     ]
+    },
+    "ironi": {
+     "k": 1,
+     "n": 60,
+     "oran": 0.0167,
+     "wilson95": [
+      0.0029,
+      0.0886
+     ]
+    },
+    "yıldız_vs_insan": {
+     "n": 60,
+     "ham_uyum": 0.7333,
+     "yıldız_başına": {
+      "1": {
+       "uyum": 0.9167,
+       "n": 12
+      },
+      "2": {
+       "uyum": 0.8333,
+       "n": 12
+      },
+      "3": {
+       "uyum": 0.25,
+       "n": 12
+      },
+      "4": {
+       "uyum": 0.6667,
+       "n": 12
+      },
+      "5": {
+       "uyum": 1.0,
+       "n": 12
+      }
+     },
+     "doğal_dağılıma_ağırlıklı_uyum": 0.9187
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "active_model": {
+  "model_id": "G092-T02",
+  "display_name": "SentimentTR BERTurk (sınıf ağırlıklı ince ayar)",
+  "calibrated": true
+ },
+ "model_load_seconds": 3.47,
+ "cases": 55,
+ "valid_inputs": 49,
+ "rejected_inputs": [
+  {
+   "no": 45,
+   "kategori": "sayı",
+   "mesaj": "Metin harf içermiyor (yalnızca rakam, noktalama veya sembol). Lütfen bir müşteri yorumu yazın."
+  },
+  {
+   "no": 47,
+   "kategori": "anlamsız",
+   "mesaj": "Metindeki sözcüklerin hiçbiri eğitim verisinde görülmedi (rastgele karakterler veya Türkçe dışı metin olabilir). Duygu tahmini gösterilmiyor."
+  },
+  {
+   "no": 51,
+   "kategori": "boş",
+   "mesaj": "Metin boş veya yalnızca boşluk içeriyor."
+  },
+  {
+   "no": 52,
+   "kategori": "boşluk",
+   "mesaj": "Metin boş veya yalnızca boşluk içeriyor."
+  },
+  {
+   "no": 54,
+   "kategori": "çok uzun (sınır üstü)",
+   "mesaj": "Metin 5000 karakter sınırını aşıyor."
+  },
+  {
+   "no": 55,
+   "kategori": "yalnız noktalama",
+   "mesaj": "Metin harf içermiyor (yalnızca rakam, noktalama veya sembol). Lütfen bir müşteri yorumu yazın."
+  }
+ ],
+ "probability_sums_ok": true,
+ "cases_with_intuitive_expectation": 38,
+ "matches_intuitive_expectation": 33,
+ "by_category_mismatch": {
+  "nötr / çekinceli": 2,
+  "ironi": 2,
+  "olumsuzlama": 1
+ },
+ "star_model_available": true,
+ "star_model_reason": "",
+ "star_probability_sums_ok": true,
+ "median_inference_ms": 21.2,
+ "note": "Sentetik tanılama örnekleri; 'sezgisel_beklenti' insan etiketi değildir ve model bu örneklere göre ayarlanmamıştır. Uyumsuzluklar model sınırlılığı olarak raporlanır."
+}

@@ -1,0 +1,133 @@
+{
+ "package_zip_sha256": "b7ac7aa2cd2dd7e10201e665a5c355e540370be6e9e9eabf95932d65ecd17b6b",
+ "gpu_training": false,
+ "note": "Rastgele başlatılmış 2 katmanlı küçük BERT, CPU. Skorlar anlamsızdır; yalnız kod yolu denetimi.",
+ "package_validation": {
+  "rows": {
+   "train": 74409,
+   "validation": 15949,
+   "dev": 7441
+  },
+  "overlaps": {
+   "train_validation_groups": 0,
+   "fit_dev_groups": 0,
+   "train_validation_texts": 0
+  },
+  "manifest_files": 34
+ },
+ "code_paths": {
+  "completed": 49,
+  "failed": [],
+  "experiments": [
+   "A00-SMOKE",
+   "B01-SMOKE",
+   "B02-SMOKE",
+   "B03-SMOKE",
+   "B04-SMOKE",
+   "B05-SMOKE",
+   "B06-SMOKE",
+   "B07-SMOKE",
+   "B08-SMOKE",
+   "B09-SMOKE",
+   "C01-SMOKE",
+   "C02-SMOKE",
+   "C03-SMOKE",
+   "C04-SMOKE",
+   "C05-SMOKE",
+   "C06-SMOKE",
+   "C07-SMOKE",
+   "C08-SMOKE",
+   "C09-SMOKE",
+   "C10-SMOKE",
+   "E01-SMOKE",
+   "E02-SMOKE",
+   "E03-SMOKE",
+   "E04-SMOKE",
+   "E05-SMOKE",
+   "E06-SMOKE",
+   "E07-SMOKE",
+   "E08-SMOKE",
+   "F01-SMOKE",
+   "F02-SMOKE",
+   "F03-SMOKE",
+   "G01-SMOKE",
+   "G02-SMOKE",
+   "G03-SMOKE",
+   "G04-SMOKE",
+   "G05-SMOKE",
+   "G06-SMOKE",
+   "H01-SMOKE",
+   "H02-SMOKE",
+   "H03-SMOKE",
+   "H04-SMOKE",
+   "I01-SMOKE",
+   "I02-SMOKE",
+   "I03-SMOKE",
+   "I04-SMOKE",
+   "I05-SMOKE",
+   "P01-SMOKE",
+   "P02-SMOKE",
+   "P03-SMOKE"
+  ]
+ },
+ "resume": {
+  "interrupted": true,
+  "interrupted_at_step": 118,
+  "max_abs_logp_diff": 0.0,
+  "identical": true
+ },
+ "safety": {
+  "completed_run_reused": true,
+  "incompatible_config_refused": true,
+  "cpu_training_refused_without_flag": true
+ },
+ "planner": {
+  "pilot_count": 25,
+  "full_after_pilots": [
+   "A00",
+   "I04",
+   "I01",
+   "H02"
+  ],
+  "combos_from_synthetic_winners": [
+   [
+    "L01",
+    "Birleşim: A00 + I04 + H02"
+   ]
+  ]
+ },
+ "export_import": {
+  "zip_mb": 19.7,
+  "files": 587,
+  "sha_verified": true,
+  "local_recompute_matches": true,
+  "adapter_rows_sum_to_one": true,
+  "adapter_cpu_latency_ms_tiny_model": 2.9,
+  "zip_contains_text": false,
+  "import_results": {
+   "runs_imported": 51,
+   "all_reproduced": true,
+   "recommendation": "keep_deployed_T02",
+   "any_eligible": false,
+   "deployment_changed": false
+  }
+ },
+ "seconds": 199.2,
+ "log_tail": [
+  "I03-SMOKE | adım 42/42 | dev Macro-F1 0.0351 (Nötr 0.000) | izleme 0.0483 ★",
+  "✔ I03-SMOKE: dev 0.0351 | val Macro-F1 0.0351 | Nötr F1 0.000 | Olumsuz F1 0.105 | 0.0 dk",
+  "▶ I05-SMOKE [smoke] Müfredat: OOF zorluğuna göre sınıf içi sıralı ağırlık 0,3→1 (ilk 1,5 epok)",
+  "I05-SMOKE | adım 42/42 | dev Macro-F1 0.0351 (Nötr 0.000) | izleme 0.0483 ★",
+  "✔ I05-SMOKE: dev 0.0351 | val Macro-F1 0.0351 | Nötr F1 0.000 | Olumsuz F1 0.105 | 0.0 dk",
+  "▶ I04-SMOKE [smoke] Veri haritası: A00'ın 'zor' bölgesi ağırlık 0,5 (sınıf içi yüzdelik)",
+  "I04-SMOKE | adım 42/42 | dev Macro-F1 0.0351 (Nötr 0.000) | izleme 0.0483 ★",
+  "✔ I04-SMOKE: dev 0.0351 | val Macro-F1 0.0351 | Nötr F1 0.000 | Olumsuz F1 0.105 | 0.0 dk",
+  "Profil CUSTOM: planlanan tüm koşular tamamlandı.",
+  "RES-kesintisiz | adım 126/126 | dev Macro-F1 0.0351 (Nötr 0.000) | izleme 0.0483 ★",
+  "✔ RES-kesintisiz: dev 0.0351 | val Macro-F1 0.0351 | Nötr F1 0.000 | Olumsuz F1 0.105 | 0.0 dk",
+  "RES-kesintili: kontrol noktasından devam (adım 118/126).",
+  "RES-kesintili | adım 126/126 | dev Macro-F1 0.0351 (Nötr 0.000) | izleme 0.0483 ★",
+  "✔ RES-kesintili: dev 0.0351 | val Macro-F1 0.0351 | Nötr F1 0.000 | Olumsuz F1 0.105 | 0.0 dk",
+  "RES-kesintisiz: tamamlanmış (aynı imza) — yeniden kullanıldı."
+ ]
+}

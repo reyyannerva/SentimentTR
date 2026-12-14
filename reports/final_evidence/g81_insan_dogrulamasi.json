@@ -1,0 +1,958 @@
+{
+ "aşama": "G81",
+ "durum": "tamamlandı",
+ "tasarım": {
+  "kuyruk": "A60_oncelikli",
+  "bölüm": "fit (yalnız)",
+  "seçim": "A_temsili (fit'ten yıldız-tabakalı rastgele 5×30, tohum 42, karıştırılmış) içinden her yıldızdan kuyruk sırasındaki ilk 12 kayıt",
+  "değerlendirici_sayısı": 1,
+  "yapay_zekâ_danışmanlığı": "Değerlendirici bazı kayıtlarda ChatGPT'ye danıştığını beyan etti; nihai kararları kendisi verdi. Hangi kayıtlarda danışıldığı kayıtlı değildir. Bu nedenle çalışma tamamen bağımsız ya da kör insan etiketlemesi DEĞİLDİR: 'yapay zekâ danışmanlı tek değerlendiricili doğrulama'.",
+  "arayüz_gizlemesi": "Etiketleme arayüzü yıldızı, özgün etiketi, model tahminini ve güveni kuyruk bitene kadar göstermedi (G81 öncesi doğrulandı). Dış danışmanlığa ne iletildiği bilinmiyor.",
+  "referans": "değerlendiricinin dilsel duygu etiketi (altın etiket değildir)",
+  "T02_notu": "A60 kayıtları T02'nin eğitim bölümündedir (fit) → T02 karşılaştırması örneklem-içi, iyimser.",
+  "OOF_LR_notu": "G63 fold dışı TF-IDF+LR (P2, C=0,25): kayıt, tahmin eden modelin eğitiminde yoktu.",
+  "ağırlıklandırma": "ağırlıklı değerler fit'in doğal yıldız payına göre; 5★ kayıt ağırlığı ≈3,9, yüksek varyanslı ve yaklaşık"
+ },
+ "köken": {
+  "A60_fit_içinde": 60,
+  "A60_dev_içinde": 0,
+  "A60_val_içinde": 0,
+  "A60_A_temsili_alt_kümesi": true,
+  "yıldız_başına_kayıt": {
+   "1★": 12,
+   "2★": 12,
+   "3★": 12,
+   "4★": 12,
+   "5★": 12
+  },
+  "fit_doğal_yıldız_payı": {
+   "1★": 0.0371,
+   "2★": 0.0184,
+   "3★": 0.0485,
+   "4★": 0.1163,
+   "5★": 0.7797
+  }
+ },
+ "doğrulama": {
+  "etiket_dosyası": "g64_etiketler_A60_oncelikli_inceleyen1.csv",
+  "kuyruk_kayıt": 60,
+  "etiketli": 60,
+  "eksik": 0,
+  "tekrarlı_review_id": 0,
+  "kuyruk_dışı_review_id": 0,
+  "etiketleyen_sayısı": 1,
+  "geçersiz_duygu": 0,
+  "geçersiz_memnuniyet": 0,
+  "geçersiz_güven": 0,
+  "geçersiz_işaret": 0,
+  "boş_gerekçe": 0,
+  "en_sık_gerekçe_kalıpları": {
+   "Açıkça beğenmeme ifadesi.": 6,
+   "Açıkça memnuniyet ifadesi.": 3,
+   "Hem beğeni hem şikâyet içeriyor.": 3,
+   "Açıkça beğenmeme ifadesi": 3
+  },
+  "benzersiz_gerekçe_oranı": 0.8167,
+  "zaman_aralığı": [
+   "2026-12-14T13:46:42",
+   "2026-12-14T14:13:33"
+  ],
+  "süre_dk_yaklaşık": 26.9,
+  "iç_tutarlılık_uyarıları": [
+   {
+    "sira": 10,
+    "tür": "gerekçe karışık diyor, 'Karışık duygu' işaretsiz"
+   },
+   {
+    "sira": 13,
+    "tür": "gerekçe etiketle çelişiyor (Olumsuz etiket, olumlu gerekçe)"
+   }
+  ],
+  "not": "Uyarılar yalnızca raporlanır; etiketler değiştirilmedi. Nihai karar değerlendiricinindir."
+ },
+ "T02": {
+  "model_id": "G092-T02",
+  "güven": "orijinal dondurulmuş (depodaki kayıtla doğrulandı)",
+  "mesajlar": [
+   "Nihai model yüklendi: G092-T02 (3,8 sn)."
+  ]
+ },
+ "karşılaştırmalar": {
+  "yildiz_etiketi_vs_insan": {
+   "n": 60,
+   "dışlanan": 0,
+   "uyum": 0.7333,
+   "uyum_wilson95": [
+    0.6099,
+    0.8287
+   ],
+   "cohen_kappa": 0.5767,
+   "uyum_ağırlıklı": 0.9187,
+   "cohen_kappa_ağırlıklı": 0.6204,
+   "macro_f1": 0.6482,
+   "macro_f1_ağırlıklı": 0.6451,
+   "sınıf": {
+    "Olumsuz": {
+     "precision": 0.875,
+     "recall": 0.75,
+     "f1": 0.8077,
+     "destek_insan": 28,
+     "precision_ağırlıklı": 0.889,
+     "recall_ağırlıklı": 0.5925,
+     "f1_ağırlıklı": 0.7111
+    },
+    "Nötr": {
+     "precision": 0.25,
+     "recall": 0.3333,
+     "f1": 0.2857,
+     "destek_insan": 9,
+     "precision_ağırlıklı": 0.25,
+     "recall_ağırlıklı": 0.2561,
+     "f1_ağırlıklı": 0.253
+    },
+    "Olumlu": {
+     "precision": 0.8333,
+     "recall": 0.8696,
+     "f1": 0.8511,
+     "destek_insan": 23,
+     "precision_ağırlıklı": 0.9567,
+     "recall_ağırlıklı": 0.986,
+     "f1_ağırlıklı": 0.9712
+    }
+   },
+   "karışıklık_matrisi": {
+    "satır=insan, sütun=karşılaştırılan": [
+     "Olumsuz",
+     "Nötr",
+     "Olumlu"
+    ],
+    "değerler": [
+     [
+      21,
+      6,
+      1
+     ],
+     [
+      3,
+      3,
+      3
+     ],
+     [
+      0,
+      3,
+      20
+     ]
+    ]
+   },
+   "cohen_kappa_boot95": [
+    0.4388,
+    0.709
+   ],
+   "uyum_boot95": [
+    0.65,
+    0.8167
+   ],
+   "macro_f1_boot95": [
+    0.5411,
+    0.7543
+   ]
+  },
+  "T02_vs_insan": {
+   "n": 60,
+   "dışlanan": 0,
+   "uyum": 0.8167,
+   "uyum_wilson95": [
+    0.7008,
+    0.8944
+   ],
+   "cohen_kappa": 0.7084,
+   "uyum_ağırlıklı": 0.9446,
+   "cohen_kappa_ağırlıklı": 0.7619,
+   "macro_f1": 0.7524,
+   "macro_f1_ağırlıklı": 0.7382,
+   "sınıf": {
+    "Olumsuz": {
+     "precision": 0.92,
+     "recall": 0.8214,
+     "f1": 0.8679,
+     "destek_insan": 28,
+     "precision_ağırlıklı": 0.8243,
+     "recall_ağırlıklı": 0.7196,
+     "f1_ağırlıklı": 0.7684
+    },
+    "Nötr": {
+     "precision": 0.4167,
+     "recall": 0.5556,
+     "f1": 0.4762,
+     "destek_insan": 9,
+     "precision_ağırlıklı": 0.4262,
+     "recall_ağırlıklı": 0.4931,
+     "f1_ağırlıklı": 0.4572
+    },
+    "Olumlu": {
+     "precision": 0.913,
+     "recall": 0.913,
+     "f1": 0.913,
+     "destek_insan": 23,
+     "precision_ağırlıklı": 0.9871,
+     "recall_ağırlıklı": 0.9907,
+     "f1_ağırlıklı": 0.9889
+    }
+   },
+   "karışıklık_matrisi": {
+    "satır=insan, sütun=karşılaştırılan": [
+     "Olumsuz",
+     "Nötr",
+     "Olumlu"
+    ],
+    "değerler": [
+     [
+      23,
+      5,
+      0
+     ],
+     [
+      2,
+      5,
+      2
+     ],
+     [
+      0,
+      2,
+      21
+     ]
+    ]
+   },
+   "cohen_kappa_boot95": [
+    0.5596,
+    0.842
+   ],
+   "uyum_boot95": [
+    0.7167,
+    0.9
+   ],
+   "macro_f1_boot95": [
+    0.6276,
+    0.8633
+   ]
+  },
+  "OOF_TFIDF_LR_vs_insan": {
+   "n": 60,
+   "dışlanan": 0,
+   "uyum": 0.7833,
+   "uyum_wilson95": [
+    0.6638,
+    0.8688
+   ],
+   "cohen_kappa": 0.6475,
+   "uyum_ağırlıklı": 0.9556,
+   "cohen_kappa_ağırlıklı": 0.7842,
+   "macro_f1": 0.7176,
+   "macro_f1_ağırlıklı": 0.8254,
+   "sınıf": {
+    "Olumsuz": {
+     "precision": 0.9524,
+     "recall": 0.7143,
+     "f1": 0.8163,
+     "destek_insan": 28,
+     "precision_ağırlıklı": 0.9745,
+     "recall_ağırlıklı": 0.7058,
+     "f1_ağırlıklı": 0.8187
+    },
+    "Nötr": {
+     "precision": 0.5714,
+     "recall": 0.4444,
+     "f1": 0.5,
+     "destek_insan": 9,
+     "precision_ağırlıklı": 0.8167,
+     "recall_ağırlıklı": 0.5799,
+     "f1_ağırlıklı": 0.6782
+    },
+    "Olumlu": {
+     "precision": 0.7188,
+     "recall": 1.0,
+     "f1": 0.8364,
+     "destek_insan": 23,
+     "precision_ağırlıklı": 0.9595,
+     "recall_ağırlıklı": 1.0,
+     "f1_ağırlıklı": 0.9793
+    }
+   },
+   "karışıklık_matrisi": {
+    "satır=insan, sütun=karşılaştırılan": [
+     "Olumsuz",
+     "Nötr",
+     "Olumlu"
+    ],
+    "değerler": [
+     [
+      20,
+      3,
+      5
+     ],
+     [
+      1,
+      4,
+      4
+     ],
+     [
+      0,
+      0,
+      23
+     ]
+    ]
+   },
+   "cohen_kappa_boot95": [
+    0.501,
+    0.7858
+   ],
+   "uyum_boot95": [
+    0.6833,
+    0.8667
+   ],
+   "macro_f1_boot95": [
+    0.5767,
+    0.8313
+   ]
+  },
+  "T02_vs_yildiz_etiketi": {
+   "n": 60,
+   "dışlanan": 0,
+   "uyum": 0.8333,
+   "uyum_wilson95": [
+    0.7197,
+    0.9069
+   ],
+   "cohen_kappa": 0.7396,
+   "uyum_ağırlıklı": 0.9502,
+   "cohen_kappa_ağırlıklı": 0.7644,
+   "macro_f1": 0.8058,
+   "macro_f1_ağırlıklı": 0.8002,
+   "sınıf": {
+    "Olumsuz": {
+     "precision": 0.84,
+     "recall": 0.875,
+     "f1": 0.8571,
+     "destek_insan": 24,
+     "precision_ağırlıklı": 0.7,
+     "recall_ağırlıklı": 0.917,
+     "f1_ağırlıklı": 0.7939
+    },
+    "Nötr": {
+     "precision": 0.6667,
+     "recall": 0.6667,
+     "f1": 0.6667,
+     "destek_insan": 12,
+     "precision_ağırlıklı": 0.5903,
+     "recall_ağırlıklı": 0.6667,
+     "f1_ağırlıklı": 0.6261
+    },
+    "Olumlu": {
+     "precision": 0.913,
+     "recall": 0.875,
+     "f1": 0.8936,
+     "destek_insan": 24,
+     "precision_ağırlıklı": 0.9936,
+     "recall_ağırlıklı": 0.9676,
+     "f1_ağırlıklı": 0.9804
+    }
+   },
+   "karışıklık_matrisi": {
+    "satır=insan, sütun=karşılaştırılan": [
+     "Olumsuz",
+     "Nötr",
+     "Olumlu"
+    ],
+    "değerler": [
+     [
+      21,
+      2,
+      1
+     ],
+     [
+      3,
+      8,
+      1
+     ],
+     [
+      1,
+      2,
+      21
+     ]
+    ]
+   },
+   "cohen_kappa_boot95": [
+    0.6009,
+    0.8698
+   ],
+   "uyum_boot95": [
+    0.7496,
+    0.9167
+   ],
+   "macro_f1_boot95": [
+    0.6953,
+    0.9022
+   ]
+  },
+  "OOF_TFIDF_LR_vs_yildiz_etiketi": {
+   "n": 60,
+   "dışlanan": 0,
+   "uyum": 0.6667,
+   "uyum_wilson95": [
+    0.5406,
+    0.7727
+   ],
+   "cohen_kappa": 0.4652,
+   "uyum_ağırlıklı": 0.9248,
+   "cohen_kappa_ağırlıklı": 0.5896,
+   "macro_f1": 0.5691,
+   "macro_f1_ağırlıklı": 0.6208,
+   "sınıf": {
+    "Olumsuz": {
+     "precision": 0.7619,
+     "recall": 0.6667,
+     "f1": 0.7111,
+     "destek_insan": 24,
+     "precision_ağırlıklı": 0.6649,
+     "recall_ağırlıklı": 0.7226,
+     "f1_ağırlıklı": 0.6926
+    },
+    "Nötr": {
+     "precision": 0.2857,
+     "recall": 0.1667,
+     "f1": 0.2105,
+     "destek_insan": 12,
+     "precision_ağırlıklı": 0.2405,
+     "recall_ağırlıklı": 0.1667,
+     "f1_ağırlıklı": 0.1969
+    },
+    "Olumlu": {
+     "precision": 0.6875,
+     "recall": 0.9167,
+     "f1": 0.7857,
+     "destek_insan": 24,
+     "precision_ağırlıklı": 0.9675,
+     "recall_ağırlıklı": 0.9784,
+     "f1_ağırlıklı": 0.9729
+    }
+   },
+   "karışıklık_matrisi": {
+    "satır=insan, sütun=karşılaştırılan": [
+     "Olumsuz",
+     "Nötr",
+     "Olumlu"
+    ],
+    "değerler": [
+     [
+      16,
+      3,
+      5
+     ],
+     [
+      5,
+      2,
+      5
+     ],
+     [
+      0,
+      2,
+      22
+     ]
+    ]
+   },
+   "cohen_kappa_boot95": [
+    0.3157,
+    0.6133
+   ],
+   "uyum_boot95": [
+    0.5667,
+    0.75
+   ],
+   "macro_f1_boot95": [
+    0.4577,
+    0.6838
+   ]
+  },
+  "yildiz_etiketi_vs_insan_memnuniyet_sinifi": {
+   "n": 59,
+   "dışlanan": 1,
+   "uyum": 0.7627,
+   "uyum_wilson95": [
+    0.6402,
+    0.8531
+   ],
+   "cohen_kappa": 0.6245,
+   "uyum_ağırlıklı": 0.9241,
+   "cohen_kappa_ağırlıklı": 0.6458,
+   "macro_f1": 0.6907,
+   "macro_f1_ağırlıklı": 0.6816,
+   "sınıf": {
+    "Olumsuz": {
+     "precision": 0.913,
+     "recall": 0.7778,
+     "f1": 0.84,
+     "destek_insan": 27,
+     "precision_ağırlıklı": 0.9142,
+     "recall_ağırlıklı": 0.6292,
+     "f1_ağırlıklı": 0.7454
+    },
+    "Nötr": {
+     "precision": 0.3333,
+     "recall": 0.4444,
+     "f1": 0.381,
+     "destek_insan": 9,
+     "precision_ağırlıklı": 0.3333,
+     "recall_ağırlıklı": 0.3234,
+     "f1_ağırlıklı": 0.3283
+    },
+    "Olumlu": {
+     "precision": 0.8333,
+     "recall": 0.8696,
+     "f1": 0.8511,
+     "destek_insan": 23,
+     "precision_ağırlıklı": 0.9567,
+     "recall_ağırlıklı": 0.986,
+     "f1_ağırlıklı": 0.9712
+    }
+   },
+   "karışıklık_matrisi": {
+    "satır=insan, sütun=karşılaştırılan": [
+     "Olumsuz",
+     "Nötr",
+     "Olumlu"
+    ],
+    "değerler": [
+     [
+      21,
+      5,
+      1
+     ],
+     [
+      2,
+      4,
+      3
+     ],
+     [
+      0,
+      3,
+      20
+     ]
+    ]
+   },
+   "cohen_kappa_boot95": [
+    0.4801,
+    0.7586
+   ],
+   "uyum_boot95": [
+    0.661,
+    0.8475
+   ],
+   "macro_f1_boot95": [
+    0.5695,
+    0.8059
+   ]
+  },
+  "insan_dilsel_vs_insan_memnuniyet_sinifi": {
+   "n": 59,
+   "dışlanan": 1,
+   "uyum": 0.9492,
+   "uyum_wilson95": [
+    0.8608,
+    0.9826
+   ],
+   "cohen_kappa": 0.9167,
+   "uyum_ağırlıklı": 0.9766,
+   "cohen_kappa_ağırlıklı": 0.9004,
+   "macro_f1": 0.923,
+   "macro_f1_ağırlıklı": 0.8714,
+   "sınıf": {
+    "Olumsuz": {
+     "precision": 0.9286,
+     "recall": 0.963,
+     "f1": 0.9455,
+     "destek_insan": 27,
+     "precision_ağırlıklı": 0.8379,
+     "recall_ağırlıklı": 0.8799,
+     "f1_ağırlıklı": 0.8584
+    },
+    "Nötr": {
+     "precision": 0.875,
+     "recall": 0.7778,
+     "f1": 0.8235,
+     "destek_insan": 9,
+     "precision_ağırlıklı": 0.7892,
+     "recall_ağırlıklı": 0.7254,
+     "f1_ağırlıklı": 0.756
+    },
+    "Olumlu": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "destek_insan": 23,
+     "precision_ağırlıklı": 1.0,
+     "recall_ağırlıklı": 1.0,
+     "f1_ağırlıklı": 1.0
+    }
+   },
+   "karışıklık_matrisi": {
+    "satır=insan, sütun=karşılaştırılan": [
+     "Olumsuz",
+     "Nötr",
+     "Olumlu"
+    ],
+    "değerler": [
+     [
+      26,
+      1,
+      0
+     ],
+     [
+      2,
+      7,
+      0
+     ],
+     [
+      0,
+      0,
+      23
+     ]
+    ]
+   },
+   "cohen_kappa_boot95": [
+    0.8261,
+    1.0
+   ],
+   "uyum_boot95": [
+    0.8983,
+    1.0
+   ],
+   "macro_f1_boot95": [
+    0.8212,
+    1.0
+   ]
+  }
+ },
+ "yıldız_başına": {
+  "1★": {
+   "n": 12,
+   "uyum": 0.9167,
+   "wilson95": [
+    0.6461,
+    0.9851
+   ],
+   "insan_dilsel_dağılımı": {
+    "Olumsuz": 11,
+    "Nötr": 1
+   },
+   "memnuniyet_dağılımı": {
+    "1": 9,
+    "2": 2,
+    "3": 1
+   },
+   "ortalama_memnuniyet": 1.333,
+   "T02_insanla_uyum": 0.9167,
+   "OOF_LR_insanla_uyum": 0.8333,
+   "doğal_pay_fit": 0.0371
+  },
+  "2★": {
+   "n": 12,
+   "uyum": 0.8333,
+   "wilson95": [
+    0.552,
+    0.953
+   ],
+   "insan_dilsel_dağılımı": {
+    "Olumsuz": 10,
+    "Nötr": 2
+   },
+   "memnuniyet_dağılımı": {
+    "1": 5,
+    "2": 5,
+    "3": 1,
+    "Karar verilemiyor": 1
+   },
+   "ortalama_memnuniyet": 1.636,
+   "T02_insanla_uyum": 0.8333,
+   "OOF_LR_insanla_uyum": 0.4167,
+   "doğal_pay_fit": 0.0184
+  },
+  "3★": {
+   "n": 12,
+   "uyum": 0.25,
+   "wilson95": [
+    0.0889,
+    0.5323
+   ],
+   "insan_dilsel_dağılımı": {
+    "Olumsuz": 6,
+    "Nötr": 3,
+    "Olumlu": 3
+   },
+   "memnuniyet_dağılımı": {
+    "1": 4,
+    "2": 1,
+    "3": 4,
+    "4": 3
+   },
+   "ortalama_memnuniyet": 2.5,
+   "T02_insanla_uyum": 0.5833,
+   "OOF_LR_insanla_uyum": 0.8333,
+   "doğal_pay_fit": 0.0485
+  },
+  "4★": {
+   "n": 12,
+   "uyum": 0.6667,
+   "wilson95": [
+    0.3906,
+    0.8619
+   ],
+   "insan_dilsel_dağılımı": {
+    "Olumsuz": 1,
+    "Nötr": 3,
+    "Olumlu": 8
+   },
+   "memnuniyet_dağılımı": {
+    "2": 1,
+    "3": 3,
+    "4": 7,
+    "5": 1
+   },
+   "ortalama_memnuniyet": 3.667,
+   "T02_insanla_uyum": 0.75,
+   "OOF_LR_insanla_uyum": 0.8333,
+   "doğal_pay_fit": 0.1163
+  },
+  "5★": {
+   "n": 12,
+   "uyum": 1.0,
+   "wilson95": [
+    0.7575,
+    1.0
+   ],
+   "insan_dilsel_dağılımı": {
+    "Olumlu": 12
+   },
+   "memnuniyet_dağılımı": {
+    "4": 4,
+    "5": 8
+   },
+   "ortalama_memnuniyet": 4.667,
+   "T02_insanla_uyum": 1.0,
+   "OOF_LR_insanla_uyum": 1.0,
+   "doğal_pay_fit": 0.7797
+  }
+ },
+ "nötr_ayrıntısı": {
+  "insan_Nötr": 9,
+  "yıldız_Nötr(3★)": 12,
+  "ikisi_de_Nötr": 3,
+  "insan_Nötr_kayıtların_yıldızı": {
+   "1★": 1,
+   "2★": 2,
+   "3★": 3,
+   "4★": 3
+  },
+  "3★_kayıtlarda_insan_dilsel": {
+   "Olumsuz": 6,
+   "Nötr": 3,
+   "Olumlu": 3
+  },
+  "insan_Nötr_kayıtlarda_karışık_payı": 0.6667,
+  "3★_kayıtlarda_memnuniyet": {
+   "1": 4,
+   "2": 1,
+   "3": 4,
+   "4": 3
+  },
+  "insan_Nötr_kayıtlarda_T02": {
+   "Nötr": 5,
+   "Olumlu": 2,
+   "Olumsuz": 2
+  },
+  "insan_Nötr_kayıtlarda_OOF_LR": {
+   "Nötr": 4,
+   "Olumlu": 4,
+   "Olumsuz": 1
+  },
+  "3★_kayıtlarda_T02": {
+   "Nötr": 8,
+   "Olumsuz": 3,
+   "Olumlu": 1
+  }
+ },
+ "işaretler": {
+  "Karışık duygu": {
+   "k": 10,
+   "n": 60,
+   "oran": 0.1667,
+   "wilson95": [
+    0.0931,
+    0.2803
+   ],
+   "uyuşmazlıkta_k": 5,
+   "uyumda_k": 5,
+   "yıldız_başına": {
+    "1★": 1,
+    "2★": 3,
+    "3★": 1,
+    "4★": 4,
+    "5★": 1
+   }
+  },
+  "Belirsiz": {
+   "k": 1,
+   "n": 60,
+   "oran": 0.0167,
+   "wilson95": [
+    0.0029,
+    0.0886
+   ],
+   "uyuşmazlıkta_k": 1,
+   "uyumda_k": 0,
+   "yıldız_başına": {
+    "1★": 0,
+    "2★": 0,
+    "3★": 0,
+    "4★": 1,
+    "5★": 0
+   }
+  },
+  "Yetersiz bilgi": {
+   "k": 0,
+   "n": 60,
+   "oran": 0.0,
+   "wilson95": [
+    0.0,
+    0.0602
+   ],
+   "uyuşmazlıkta_k": 0,
+   "uyumda_k": 0,
+   "yıldız_başına": {
+    "1★": 0,
+    "2★": 0,
+    "3★": 0,
+    "4★": 0,
+    "5★": 0
+   }
+  },
+  "İroni": {
+   "k": 1,
+   "n": 60,
+   "oran": 0.0167,
+   "wilson95": [
+    0.0029,
+    0.0886
+   ],
+   "uyuşmazlıkta_k": 0,
+   "uyumda_k": 1,
+   "yıldız_başına": {
+    "1★": 0,
+    "2★": 1,
+    "3★": 0,
+    "4★": 0,
+    "5★": 0
+   }
+  }
+ },
+ "güven_dağılımı": {
+  "1": {
+   "n": 0,
+   "yıldızla_uyum": null
+  },
+  "2": {
+   "n": 1,
+   "yıldızla_uyum": 0.0
+  },
+  "3": {
+   "n": 5,
+   "yıldızla_uyum": 0.6
+  },
+  "4": {
+   "n": 24,
+   "yıldızla_uyum": 0.625
+  },
+  "5": {
+   "n": 30,
+   "yıldızla_uyum": 0.8667
+  }
+ },
+ "güven_özeti": {
+  "ortalama_güven": 4.383,
+  "uyumda_ortalama_güven": 4.523,
+  "uyuşmazlıkta_ortalama_güven": 4.0,
+  "karışık_işaretli_ortalama_güven": 4.3
+ },
+ "uyuşmazlık_nedenleri(kural_tabanlı)": {
+  "3★ ama metin tek yönlü olumsuz": 6,
+  "karışık duygu: baskın kutup ya da denge yıldız sınıfından farklı": 5,
+  "3★ ama metin tek yönlü olumlu": 3,
+  "kısa/bilgi veren metin, açık duygu yok": 1,
+  "belirsiz metin": 1
+ },
+ "memnuniyet_vs_yildiz": {
+  "n": 59,
+  "Karar_verilemiyor": 1,
+  "spearman_rho": 0.8329,
+  "spearman_p": 2.82e-16,
+  "spearman_boot95": [
+   0.7373,
+   0.8996
+  ],
+  "karesel_ağırlıklı_kappa": 0.8243,
+  "tam_eşleşme": 0.5593,
+  "±1_içinde": 0.8983,
+  "ortalama_mutlak_fark": 0.542,
+  "ortalama_fark(insan−yıldız)": -0.237,
+  "çapraz_tablo(satır=yıldız, sütun=memnuniyet 1..5)": [
+   [
+    9,
+    2,
+    1,
+    0,
+    0
+   ],
+   [
+    5,
+    5,
+    1,
+    0,
+    0
+   ],
+   [
+    4,
+    1,
+    4,
+    3,
+    0
+   ],
+   [
+    0,
+    1,
+    3,
+    7,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    4,
+    8
+   ]
+  ]
+ },
+ "model_ayrılmalarında_insan": {
+  "T02": {
+   "modelin_yıldız_etiketinden_ayrıldığı": 10,
+   "insan_modelle_aynı": 6,
+   "insan_yıldız_etiketiyle_aynı": 1,
+   "insan_üçüncü_sınıf": 3
+  },
+  "OOF_TFIDF_LR": {
+   "modelin_yıldız_etiketinden_ayrıldığı": 20,
+   "insan_modelle_aynı": 10,
+   "insan_yıldız_etiketiyle_aynı": 7,
+   "insan_üçüncü_sınıf": 3
+  }
+ }
+}

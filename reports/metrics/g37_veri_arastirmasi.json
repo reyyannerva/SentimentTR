@@ -1,0 +1,657 @@
+{
+ "class_counts": {
+  "fit": {
+   "Olumsuz": 3718,
+   "Nötr": 3249,
+   "Olumlu": 60001
+  },
+  "dev": {
+   "Olumsuz": 413,
+   "Nötr": 361,
+   "Olumlu": 6667
+  },
+  "val": {
+   "Olumsuz": 887,
+   "Nötr": 774,
+   "Olumlu": 14288
+  }
+ },
+ "star_counts": {
+  "fit": {
+   "1★": 2483,
+   "2★": 1235,
+   "3★": 3249,
+   "4★": 7786,
+   "5★": 52215
+  },
+  "dev": {
+   "1★": 275,
+   "2★": 138,
+   "3★": 361,
+   "4★": 870,
+   "5★": 5797
+  },
+  "val": {
+   "1★": 582,
+   "2★": 305,
+   "3★": 774,
+   "4★": 1805,
+   "5★": 12483
+  }
+ },
+ "imbalance_fit": {
+  "counts": [
+   3718,
+   3249,
+   60001
+  ],
+  "share": [
+   0.0555,
+   0.0485,
+   0.896
+  ],
+  "imbalance_ratio_max_min": 18.47,
+  "effective_classes_entropy": 1.5
+ },
+ "conflicts_fit": {
+  "records": 66968,
+  "groups": 60106,
+  "multi_record_groups": 1719,
+  "records_in_multi_record_groups": 8581,
+  "unique_text_share": 0.8975,
+  "star_conflict_groups": 626,
+  "star_conflict_records": 5390,
+  "sentiment_conflict_groups": 204,
+  "sentiment_conflict_records": 2850,
+  "sentiment_conflict_rate_by_class": {
+   "Olumsuz": 0.0178,
+   "Nötr": 0.08,
+   "Olumlu": 0.0421
+  },
+  "mean_entropy_bits_by_class": {
+   "Olumsuz": 0.0148,
+   "Nötr": 0.0565,
+   "Olumlu": 0.0151
+  },
+  "largest_group": 252,
+  "conflict_types": {
+   "Nötr–Olumlu": 150,
+   "Olumsuz–Olumlu": 26,
+   "Olumsuz–Nötr–Olumlu": 15,
+   "Olumsuz–Nötr": 13
+  }
+ },
+ "conflicts_val": {
+  "records": 15949,
+  "groups": 14294,
+  "multi_record_groups": 410,
+  "records_in_multi_record_groups": 2065,
+  "unique_text_share": 0.8962,
+  "star_conflict_groups": 149,
+  "star_conflict_records": 1302,
+  "sentiment_conflict_groups": 47,
+  "sentiment_conflict_records": 686,
+  "sentiment_conflict_rate_by_class": {
+   "Olumsuz": 0.0248,
+   "Nötr": 0.1072,
+   "Olumlu": 0.0407
+  },
+  "mean_entropy_bits_by_class": {
+   "Olumsuz": 0.0283,
+   "Nötr": 0.1054,
+   "Olumlu": 0.0153
+  },
+  "largest_group": 121,
+  "conflict_types": {
+   "Nötr–Olumlu": 33,
+   "Olumsuz–Olumlu": 6,
+   "Olumsuz–Nötr–Olumlu": 5,
+   "Olumsuz–Nötr": 3
+  }
+ },
+ "irreducible_fit": {
+  "unavoidable_errors": 295,
+  "share": 0.00441,
+  "oracle_recall_upper_bound": {
+   "Olumsuz": 0.9919,
+   "Nötr": 0.9391,
+   "Olumlu": 0.9989
+  },
+  "note": "Grup çoğunluk kâhini; eşitlikte ilk sınıf. Gerçek modeller bu sınırın altında kalır."
+ },
+ "irreducible_val": {
+  "unavoidable_errors": 101,
+  "share": 0.00633,
+  "oracle_recall_upper_bound": {
+   "Olumsuz": 0.9853,
+   "Nötr": 0.9109,
+   "Olumlu": 0.9987
+  },
+  "note": "Grup çoğunluk kâhini; eşitlikte ilk sınıf. Gerçek modeller bu sınırın altında kalır."
+ },
+ "patterns_fit": [
+  {
+   "oruntu": "kararsizlik",
+   "kayit": 1328,
+   "pay": 0.0198,
+   "Olumsuz_pay": 0.0247,
+   "Olumsuz_ga95": [
+    0.0202,
+    0.0302
+   ],
+   "Nötr_pay": 0.1003,
+   "Nötr_ga95": [
+    0.0905,
+    0.1111
+   ],
+   "Olumlu_pay": 0.0152,
+   "Olumlu_ga95": [
+    0.0142,
+    0.0162
+   ],
+   "notr_lift": 5.06
+  },
+  {
+   "oruntu": "zitlik_baglaci",
+   "kayit": 9100,
+   "pay": 0.1359,
+   "Olumsuz_pay": 0.2292,
+   "Olumsuz_ga95": [
+    0.2159,
+    0.2429
+   ],
+   "Nötr_pay": 0.354,
+   "Nötr_ga95": [
+    0.3377,
+    0.3706
+   ],
+   "Olumlu_pay": 0.1183,
+   "Olumlu_ga95": [
+    0.1157,
+    0.1209
+   ],
+   "notr_lift": 2.605
+  },
+  {
+   "oruntu": "olumsuz_ipucu",
+   "kayit": 4255,
+   "pay": 0.0635,
+   "Olumsuz_pay": 0.298,
+   "Olumsuz_ga95": [
+    0.2835,
+    0.3129
+   ],
+   "Nötr_pay": 0.136,
+   "Nötr_ga95": [
+    0.1247,
+    0.1483
+   ],
+   "Olumlu_pay": 0.0451,
+   "Olumlu_ga95": [
+    0.0435,
+    0.0468
+   ],
+   "notr_lift": 2.141
+  },
+  {
+   "oruntu": "olumsuzlama",
+   "kayit": 8804,
+   "pay": 0.1315,
+   "Olumsuz_pay": 0.4131,
+   "Olumsuz_ga95": [
+    0.3974,
+    0.429
+   ],
+   "Nötr_pay": 0.2659,
+   "Nötr_ga95": [
+    0.251,
+    0.2814
+   ],
+   "Olumlu_pay": 0.1067,
+   "Olumlu_ga95": [
+    0.1043,
+    0.1092
+   ],
+   "notr_lift": 2.023
+  },
+  {
+   "oruntu": "beklenti_karsilastirma",
+   "kayit": 1899,
+   "pay": 0.0284,
+   "Olumsuz_pay": 0.0161,
+   "Olumsuz_ga95": [
+    0.0126,
+    0.0207
+   ],
+   "Nötr_pay": 0.0437,
+   "Nötr_ga95": [
+    0.0372,
+    0.0513
+   ],
+   "Olumlu_pay": 0.0283,
+   "Olumlu_ga95": [
+    0.027,
+    0.0296
+   ],
+   "notr_lift": 1.541
+  },
+  {
+   "oruntu": "karisik_kutup",
+   "kayit": 1769,
+   "pay": 0.0264,
+   "Olumsuz_pay": 0.0239,
+   "Olumsuz_ga95": [
+    0.0195,
+    0.0294
+   ],
+   "Nötr_pay": 0.0379,
+   "Nötr_ga95": [
+    0.0318,
+    0.045
+   ],
+   "Olumlu_pay": 0.0259,
+   "Olumlu_ga95": [
+    0.0247,
+    0.0273
+   ],
+   "notr_lift": 1.433
+  },
+  {
+   "oruntu": "turkce_karakter_yok",
+   "kayit": 2739,
+   "pay": 0.0409,
+   "Olumsuz_pay": 0.0385,
+   "Olumsuz_ga95": [
+    0.0327,
+    0.0451
+   ],
+   "Nötr_pay": 0.0456,
+   "Nötr_ga95": [
+    0.0389,
+    0.0533
+   ],
+   "Olumlu_pay": 0.0408,
+   "Olumlu_ga95": [
+    0.0392,
+    0.0424
+   ],
+   "notr_lift": 1.114
+  },
+  {
+   "oruntu": "urun_ozellik",
+   "kayit": 30992,
+   "pay": 0.4628,
+   "Olumsuz_pay": 0.4903,
+   "Olumsuz_ga95": [
+    0.4743,
+    0.5064
+   ],
+   "Nötr_pay": 0.4712,
+   "Nötr_ga95": [
+    0.4541,
+    0.4884
+   ],
+   "Olumlu_pay": 0.4606,
+   "Olumlu_ga95": [
+    0.4566,
+    0.4646
+   ],
+   "notr_lift": 1.018
+  },
+  {
+   "oruntu": "cok_kisa_3_kelime",
+   "kayit": 12689,
+   "pay": 0.1895,
+   "Olumsuz_pay": 0.1391,
+   "Olumsuz_ga95": [
+    0.1283,
+    0.1505
+   ],
+   "Nötr_pay": 0.1733,
+   "Nötr_ga95": [
+    0.1607,
+    0.1867
+   ],
+   "Olumlu_pay": 0.1935,
+   "Olumlu_ga95": [
+    0.1903,
+    0.1967
+   ],
+   "notr_lift": 0.915
+  },
+  {
+   "oruntu": "iki_yonlu_degerlendirme",
+   "kayit": 4018,
+   "pay": 0.06,
+   "Olumsuz_pay": 0.0672,
+   "Olumsuz_ga95": [
+    0.0596,
+    0.0757
+   ],
+   "Nötr_pay": 0.0511,
+   "Nötr_ga95": [
+    0.044,
+    0.0592
+   ],
+   "Olumlu_pay": 0.06,
+   "Olumlu_ga95": [
+    0.0582,
+    0.062
+   ],
+   "notr_lift": 0.852
+  },
+  {
+   "oruntu": "kargo_hizmet",
+   "kayit": 7918,
+   "pay": 0.1182,
+   "Olumsuz_pay": 0.1103,
+   "Olumsuz_ga95": [
+    0.1006,
+    0.1207
+   ],
+   "Nötr_pay": 0.0862,
+   "Nötr_ga95": [
+    0.077,
+    0.0963
+   ],
+   "Olumlu_pay": 0.1205,
+   "Olumlu_ga95": [
+    0.1179,
+    0.1231
+   ],
+   "notr_lift": 0.729
+  },
+  {
+   "oruntu": "olumlu_ipucu",
+   "kayit": 37773,
+   "pay": 0.564,
+   "Olumsuz_pay": 0.1054,
+   "Olumsuz_ga95": [
+    0.096,
+    0.1157
+   ],
+   "Nötr_pay": 0.2992,
+   "Nötr_ga95": [
+    0.2837,
+    0.3151
+   ],
+   "Olumlu_pay": 0.6068,
+   "Olumlu_ga95": [
+    0.6029,
+    0.6107
+   ],
+   "notr_lift": 0.53
+  },
+  {
+   "oruntu": "uzatma",
+   "kayit": 1563,
+   "pay": 0.0233,
+   "Olumsuz_pay": 0.0132,
+   "Olumsuz_ga95": [
+    0.01,
+    0.0174
+   ],
+   "Nötr_pay": 0.0086,
+   "Nötr_ga95": [
+    0.006,
+    0.0124
+   ],
+   "Olumlu_pay": 0.0248,
+   "Olumlu_ga95": [
+    0.0236,
+    0.026
+   ],
+   "notr_lift": 0.369
+  },
+  {
+   "oruntu": "emoji",
+   "kayit": 5491,
+   "pay": 0.082,
+   "Olumsuz_pay": 0.0307,
+   "Olumsuz_ga95": [
+    0.0256,
+    0.0367
+   ],
+   "Nötr_pay": 0.0246,
+   "Nötr_ga95": [
+    0.0198,
+    0.0305
+   ],
+   "Olumlu_pay": 0.0883,
+   "Olumlu_ga95": [
+    0.086,
+    0.0906
+   ],
+   "notr_lift": 0.3
+  },
+  {
+   "oruntu": "ironi_isareti",
+   "kayit": 7,
+   "pay": 0.0001,
+   "Olumsuz_pay": 0.0,
+   "Olumsuz_ga95": [
+    0.0,
+    0.001
+   ],
+   "Nötr_pay": 0.0,
+   "Nötr_ga95": [
+    0.0,
+    0.0012
+   ],
+   "Olumlu_pay": 0.0001,
+   "Olumlu_ga95": [
+    0.0001,
+    0.0002
+   ],
+   "notr_lift": 0.0
+  }
+ ],
+ "star_text_mismatch_fit": {
+  "olumlu_ipucu_ama_1_2_yildiz": 164,
+  "olumsuz_ipucu_ama_4_5_yildiz": 1148,
+  "olumlu_ipucu_3_yildiz": 638,
+  "kayit": 66968,
+  "not": "Sözlük tabanlı yaklaşık tespit; insan doğrulaması değildir."
+ },
+ "lengths_fit": [
+  {
+   "sinif": "Olumsuz",
+   "kayit": 3718,
+   "kelime_medyan": 10.0,
+   "kelime_p90": 28.0,
+   "karakter_medyan": 64.0,
+   "karakter_ortalama": 85.9
+  },
+  {
+   "sinif": "Nötr",
+   "kayit": 3249,
+   "kelime_medyan": 8.0,
+   "kelime_p90": 23.0,
+   "karakter_medyan": 49.0,
+   "karakter_ortalama": 70.5
+  },
+  {
+   "sinif": "Olumlu",
+   "kayit": 60001,
+   "kelime_medyan": 7.0,
+   "kelime_p90": 21.0,
+   "karakter_medyan": 47.0,
+   "karakter_ortalama": 67.7
+  }
+ ],
+ "products": {
+  "available": true,
+  "products": 731,
+  "reviews_per_product_median": 58.0,
+  "reviews_per_product_p90": 243.0,
+  "reviews_per_product_max": 874,
+  "top10_product_share": 0.0875,
+  "products_with_any_neutral": 511,
+  "neutral_share_by_product_p90": 0.1089
+ },
+ "soft_target_records_changed_fit": 2850,
+ "test_partition_accessed": false,
+ "token_views": {
+  "clean_lower": {
+   "median": 12.0,
+   "p99": 69.0,
+   "max": 99,
+   "trunc72": 0.00659,
+   "trunc128": 0.0,
+   "unk_records_first20k": 0.0231
+  },
+  "cased_masked": {
+   "median": 12.0,
+   "p99": 70.0,
+   "max": 151,
+   "trunc72": 0.00742,
+   "trunc128": 6e-05,
+   "unk_records_first20k": 0.0232
+  },
+  "classic_aggressive": {
+   "median": 11.0,
+   "p99": 63.0,
+   "max": 97,
+   "trunc72": 0.00211,
+   "trunc128": 0.0,
+   "unk_records_first20k": 0.0
+  },
+  "normalized_repeats": {
+   "median": 12.0,
+   "p99": 70.0,
+   "max": 151,
+   "trunc72": 0.00738,
+   "trunc128": 6e-05,
+   "unk_records_first20k": 0.0232
+  }
+ },
+ "lengths_fit_tokens": [
+  {
+   "sinif": "Olumsuz",
+   "kayit": 3718,
+   "kelime_medyan": 10.0,
+   "kelime_p90": 28.0,
+   "karakter_medyan": 64.0,
+   "karakter_ortalama": 85.9,
+   "token_medyan": 15.0,
+   "token_p95": 53.0,
+   "token_p99": 73.0,
+   "token_max": 99,
+   "kesilme_72": 0.0108,
+   "kesilme_128": 0.0
+  },
+  {
+   "sinif": "Nötr",
+   "kayit": 3249,
+   "kelime_medyan": 8.0,
+   "kelime_p90": 23.0,
+   "karakter_medyan": 49.0,
+   "karakter_ortalama": 70.5,
+   "token_medyan": 12.0,
+   "token_p95": 44.0,
+   "token_p99": 70.0,
+   "token_max": 98,
+   "kesilme_72": 0.0071,
+   "kesilme_128": 0.0
+  },
+  {
+   "sinif": "Olumlu",
+   "kayit": 60001,
+   "kelime_medyan": 7.0,
+   "kelime_p90": 21.0,
+   "karakter_medyan": 47.0,
+   "karakter_ortalama": 67.7,
+   "token_medyan": 11.0,
+   "token_p95": 41.0,
+   "token_p99": 68.0,
+   "token_max": 99,
+   "kesilme_72": 0.0063,
+   "kesilme_128": 0.0
+  }
+ ],
+ "balancing_candidates": [
+  {
+   "aday": "özgün",
+   "Olumsuz": 0.056,
+   "Nötr": 0.049,
+   "Olumlu": 0.896,
+   "hibrit_Nötr_tekrar_ort": 1.0,
+   "hibrit_Olumlu_görülen_pay": 1.0,
+   "altörnekleme_epok_boyu": 66968
+  },
+  {
+   "aday": "70/15/15",
+   "Olumsuz": 0.15,
+   "Nötr": 0.15,
+   "Olumlu": 0.7,
+   "hibrit_Nötr_tekrar_ort": 3.09,
+   "hibrit_Olumlu_görülen_pay": 0.781,
+   "altörnekleme_epok_boyu": 21660
+  },
+  {
+   "aday": "60/20/20",
+   "Olumsuz": 0.2,
+   "Nötr": 0.2,
+   "Olumlu": 0.6,
+   "hibrit_Nötr_tekrar_ort": 4.12,
+   "hibrit_Olumlu_görülen_pay": 0.67,
+   "altörnekleme_epok_boyu": 16245
+  },
+  {
+   "aday": "50/25/25",
+   "Olumsuz": 0.25,
+   "Nötr": 0.25,
+   "Olumlu": 0.5,
+   "hibrit_Nötr_tekrar_ort": 5.15,
+   "hibrit_Olumlu_görülen_pay": 0.558,
+   "altörnekleme_epok_boyu": 12996
+  },
+  {
+   "aday": "eşit",
+   "Olumsuz": 0.333,
+   "Nötr": 0.333,
+   "Olumlu": 0.333,
+   "hibrit_Nötr_tekrar_ort": 6.87,
+   "hibrit_Olumlu_görülen_pay": 0.372,
+   "altörnekleme_epok_boyu": 9747
+  },
+  {
+   "aday": "karekök (α=0,5)",
+   "Olumsuz": 0.168,
+   "Nötr": 0.157,
+   "Olumlu": 0.675,
+   "hibrit_Nötr_tekrar_ort": 3.24,
+   "hibrit_Olumlu_görülen_pay": 0.753,
+   "altörnekleme_epok_boyu": 20687
+  }
+ ],
+ "confident_learning_g19_oof": {
+  "flag_rate_by_class": {
+   "Olumsuz": 0.2125,
+   "Nötr": 0.241,
+   "Olumlu": 0.0994
+  },
+  "joint": [
+   [
+    2201,
+    717,
+    73
+   ],
+   [
+    434,
+    1522,
+    349
+   ],
+   [
+    527,
+    5437,
+    40917
+   ]
+  ],
+  "thresholds": [
+   0.6494,
+   0.4181,
+   0.817
+  ]
+ }
+}

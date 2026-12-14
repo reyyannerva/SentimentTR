@@ -1,0 +1,105 @@
+{
+ "görünüm": "P4",
+ "C": 0.25,
+ "seçici_tahmin": {
+  "üyeler": [
+   "T02",
+   "G21-R43",
+   "G21-R44",
+   "G21-MT",
+   "K1b",
+   "K2",
+   "K2-S43",
+   "K3",
+   "LEX",
+   "MT5"
+  ],
+  "C_stack": 0.01,
+  "eğri": [
+   {
+    "hedef_kapsama_dev": 1.0,
+    "güven_eşiği": 0.0,
+    "val_kapsama": 1.0,
+    "val_macro_f1": 0.6999,
+    "val_f1_Nötr": 0.4016,
+    "val_f1_Olumsuz": 0.7308,
+    "val_accuracy": 0.9229,
+    "reddedilen_Nötr_payı": 0.0
+   },
+   {
+    "hedef_kapsama_dev": 0.95,
+    "güven_eşiği": 0.5679,
+    "val_kapsama": 0.9442,
+    "val_macro_f1": 0.6608,
+    "val_f1_Nötr": 0.1796,
+    "val_f1_Olumsuz": 0.8237,
+    "val_accuracy": 0.9542,
+    "reddedilen_Nötr_payı": 0.4276
+   },
+   {
+    "hedef_kapsama_dev": 0.9,
+    "güven_eşiği": 0.7905,
+    "val_kapsama": 0.8893,
+    "val_macro_f1": 0.6236,
+    "val_f1_Nötr": 0.0,
+    "val_f1_Olumsuz": 0.8822,
+    "val_accuracy": 0.976,
+    "reddedilen_Nötr_payı": 0.6563
+   },
+   {
+    "hedef_kapsama_dev": 0.85,
+    "güven_eşiği": 0.8889,
+    "val_kapsama": 0.8433,
+    "val_macro_f1": 0.6181,
+    "val_f1_Nötr": 0.0,
+    "val_f1_Olumsuz": 0.8629,
+    "val_accuracy": 0.983,
+    "reddedilen_Nötr_payı": 0.7558
+   },
+   {
+    "hedef_kapsama_dev": 0.8,
+    "güven_eşiği": 0.9436,
+    "val_kapsama": 0.7858,
+    "val_macro_f1": 0.3313,
+    "val_f1_Nötr": 0.0,
+    "val_f1_Olumsuz": 0.0,
+    "val_accuracy": 0.9879,
+    "reddedilen_Nötr_payı": 0.8398
+   },
+   {
+    "hedef_kapsama_dev": 0.7,
+    "güven_eşiği": 0.968,
+    "val_kapsama": 0.725,
+    "val_macro_f1": 0.3318,
+    "val_f1_Nötr": 0.0,
+    "val_f1_Olumsuz": 0.0,
+    "val_accuracy": 0.9907,
+    "reddedilen_Nötr_payı": 0.8928
+   },
+   {
+    "hedef_kapsama_dev": 0.6,
+    "güven_eşiği": 0.9832,
+    "val_kapsama": 0.6146,
+    "val_macro_f1": 0.3321,
+    "val_f1_Nötr": 0.0,
+    "val_f1_Olumsuz": 0.0,
+    "val_accuracy": 0.9926,
+    "reddedilen_Nötr_payı": 0.9302
+   },
+   {
+    "hedef_kapsama_dev": 0.5,
+    "güven_eşiği": 0.9888,
+    "val_kapsama": 0.5135,
+    "val_macro_f1": 0.3323,
+    "val_f1_Nötr": 0.0,
+    "val_f1_Olumsuz": 0.0,
+    "val_accuracy": 0.9937,
+    "reddedilen_Nötr_payı": 0.9535
+   }
+  ],
+  "uyarı": "Kapsama < 1 olduğunda metrik yalnız kabul edilen kayıtlarda hesaplanır; tam veri Macro-F1'i değildir."
+ },
+ "metin_yalnız_dosya": "g67_birlestirme_metin.json",
+ "bağlam_dosya": "g67_birlestirme_baglam.json",
+ "sure_sn": 297.2
+}

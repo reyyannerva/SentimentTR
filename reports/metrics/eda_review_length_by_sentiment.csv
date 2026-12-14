@@ -1,0 +1,4 @@
+﻿sentiment,review_count,character_min,character_median,character_mean,character_p90,word_min,word_median,word_mean,word_p90,very_short_at_most_5_characters,very_short_at_most_3_words
+Olumsuz,5982,3,64.0,85.6182,183.9,1,10.0,12.8465,27.0,8,842
+Nötr,5252,3,49.0,69.8791,150.9,1,8.0,10.6906,23.0,10,967
+Olumlu,98946,1,47.0,67.4824,145.0,1,7.0,10.0039,21.0,240,19595

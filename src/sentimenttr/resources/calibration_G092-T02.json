@@ -1,0 +1,33 @@
+{
+  "model_id": "G092-T02",
+  "model_sha256": "f35375362b6203eafacd020361fd34c75a367aa1210043f34eccf5b3e113b233",
+  "version": 2,
+  "method": "temperature",
+  "temperature": 1.149228,
+  "thresholds": {
+    "high": 0.95,
+    "medium": 0.86
+  },
+  "fitted_on": "train içi grup-ayrık dev ayrımı (7.441)",
+  "selected_on": "validation (önceden kayıtlı kural)",
+  "targets": {
+    "high_accuracy": 0.95,
+    "medium_accuracy": 0.8
+  },
+  "validation_levels": {
+    "Yüksek": {
+      "share": 0.7091,
+      "accuracy": 0.9856
+    },
+    "Orta": {
+      "share": 0.1455,
+      "accuracy": 0.9159
+    },
+    "Düşük": {
+      "share": 0.1455,
+      "accuracy": 0.6155
+    }
+  },
+  "created": "2026-12-12T18:27:14",
+  "note": "Olasılıklar kalibre edilmiş sınıf olasılıklarıdır; güven = en olası sınıfın kalibre olasılığı. Test kümesinde değerlendirilmemiştir."
+}

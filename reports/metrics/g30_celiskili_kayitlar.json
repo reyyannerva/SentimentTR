@@ -1,0 +1,427 @@
+{
+  "task": "G30 / R7–M6 çelişkili kayıt sapma analizi",
+  "policy": {
+    "g00_plan": "Farklı sınıfa düşen yinelenen metinler modellemeden çıkarılır (G00 §4).",
+    "implemented": "Çelişkili kayıtlar korunur, Silver'da bayraklanır; aynı text_group_id tek bölüme atanır (StratifiedGroupKFold). Etiketler değiştirilmez.",
+    "deviation": "Planlanan çıkarma uygulanmadı; yerine bayrak + grup-ayrık ayrım uygulandı."
+  },
+  "silver_records": 106304,
+  "text_groups": 95365,
+  "multi_record_groups": 2726,
+  "records_in_multi_record_groups": 13665,
+  "groups_spanning_multiple_splits": 0,
+  "rating_conflict": {
+    "groups": 987,
+    "records": 8616,
+    "rating_range_distribution": {
+      "1": 708,
+      "2": 223,
+      "3": 30,
+      "4": 26
+    },
+    "mean_group_rating_std": 0.5753,
+    "mean_abs_deviation_from_group_median": 0.3014,
+    "records_deviating_2plus_stars_from_median": 292,
+    "mean_group_size": 8.73,
+    "median_group_size": 3.0,
+    "mean_char_len_conflict_groups": 19.13,
+    "rating_conflict_without_sentiment_conflict_groups": 677
+  },
+  "sentiment_conflict": {
+    "groups": 310,
+    "records": 4524,
+    "by_type_groups": {
+      "Nötr–Olumlu": 228,
+      "Olumsuz–Olumlu": 39,
+      "Olumsuz–Nötr–Olumlu": 24,
+      "Olumsuz–Nötr": 19
+    },
+    "by_type_records": {
+      "Nötr–Olumlu": 3196,
+      "Olumsuz–Nötr": 49,
+      "Olumsuz–Nötr–Olumlu": 1009,
+      "Olumsuz–Olumlu": 270
+    },
+    "mean_char_len": 14.64,
+    "mean_char_len_non_conflict": 71.23,
+    "largest_group_size": 299,
+    "share_records_in_top10_groups": 0.3592
+  },
+  "partitions": {
+    "train": {
+      "records": 74409,
+      "has_rating_conflict": {
+        "records": 5976,
+        "groups": 685,
+        "share_of_partition": 0.080313,
+        "records_by_class": {
+          "Olumsuz": 97,
+          "Nötr": 287,
+          "Olumlu": 5592
+        }
+      },
+      "has_sentiment_conflict": {
+        "records": 3179,
+        "groups": 215,
+        "share_of_partition": 0.042723,
+        "records_by_class": {
+          "Olumsuz": 70,
+          "Nötr": 287,
+          "Olumlu": 2822
+        }
+      },
+      "class_conflict_rate": {
+        "Olumsuz": 0.016945,
+        "Nötr": 0.079501,
+        "Olumlu": 0.042329
+      }
+    },
+    "validation": {
+      "records": 15949,
+      "has_rating_conflict": {
+        "records": 1302,
+        "groups": 149,
+        "share_of_partition": 0.081635,
+        "records_by_class": {
+          "Olumsuz": 29,
+          "Nötr": 83,
+          "Olumlu": 1190
+        }
+      },
+      "has_sentiment_conflict": {
+        "records": 686,
+        "groups": 47,
+        "share_of_partition": 0.043012,
+        "records_by_class": {
+          "Olumsuz": 22,
+          "Nötr": 83,
+          "Olumlu": 581
+        }
+      },
+      "class_conflict_rate": {
+        "Olumsuz": 0.024803,
+        "Nötr": 0.107235,
+        "Olumlu": 0.040663
+      }
+    },
+    "test": {
+      "records": 15946,
+      "has_rating_conflict": {
+        "records": 1338,
+        "groups": 153,
+        "share_of_partition": 0.083908,
+        "records_by_class": {
+          "Olumsuz": 25,
+          "Nötr": 94,
+          "Olumlu": 1219
+        }
+      },
+      "has_sentiment_conflict": {
+        "records": 659,
+        "groups": 48,
+        "share_of_partition": 0.041327,
+        "records_by_class": {
+          "Olumsuz": 18,
+          "Nötr": 94,
+          "Olumlu": 547
+        }
+      },
+      "class_conflict_rate": {
+        "Olumsuz": 0.020316,
+        "Nötr": 0.121604,
+        "Olumlu": 0.038287
+      }
+    }
+  },
+  "overall": {
+    "records": 106304,
+    "has_rating_conflict": {
+      "records": 8616,
+      "groups": 987,
+      "share_of_partition": 0.081051,
+      "records_by_class": {
+        "Olumsuz": 151,
+        "Nötr": 464,
+        "Olumlu": 8001
+      }
+    },
+    "has_sentiment_conflict": {
+      "records": 4524,
+      "groups": 310,
+      "share_of_partition": 0.042557,
+      "records_by_class": {
+        "Olumsuz": 110,
+        "Nötr": 464,
+        "Olumlu": 3950
+      }
+    },
+    "class_conflict_rate": {
+      "Olumsuz": 0.018631,
+      "Nötr": 0.089975,
+      "Olumlu": 0.041473
+    }
+  },
+  "flag_consistency": {
+    "silver_flag_vs_recomputed_sentiment_groups": true,
+    "silver_flag_vs_recomputed_rating_groups": true
+  },
+  "counterfactual_g00_policy": {
+    "remove_all_conflicting": {
+      "train": {
+        "Olumsuz": {
+          "before": 4131,
+          "removed": 70,
+          "removed_pct": 1.695
+        },
+        "Nötr": {
+          "before": 3610,
+          "removed": 287,
+          "removed_pct": 7.95
+        },
+        "Olumlu": {
+          "before": 66668,
+          "removed": 2822,
+          "removed_pct": 4.233
+        }
+      },
+      "validation": {
+        "Olumsuz": {
+          "before": 887,
+          "removed": 22,
+          "removed_pct": 2.48
+        },
+        "Nötr": {
+          "before": 774,
+          "removed": 83,
+          "removed_pct": 10.724
+        },
+        "Olumlu": {
+          "before": 14288,
+          "removed": 581,
+          "removed_pct": 4.066
+        }
+      },
+      "test": {
+        "Olumsuz": {
+          "before": 886,
+          "removed": 18,
+          "removed_pct": 2.032
+        },
+        "Nötr": {
+          "before": 773,
+          "removed": 94,
+          "removed_pct": 12.16
+        },
+        "Olumlu": {
+          "before": 14287,
+          "removed": 547,
+          "removed_pct": 3.829
+        }
+      },
+      "tümü": {
+        "Olumsuz": {
+          "before": 5904,
+          "removed": 110,
+          "removed_pct": 1.863
+        },
+        "Nötr": {
+          "before": 5157,
+          "removed": 464,
+          "removed_pct": 8.997
+        },
+        "Olumlu": {
+          "before": 95243,
+          "removed": 3950,
+          "removed_pct": 4.147
+        }
+      }
+    },
+    "keep_group_majority_remove_minority": {
+      "Olumsuz": 69,
+      "Nötr": 363,
+      "Olumlu": 90
+    }
+  },
+  "irreducible_text_only_floor": {
+    "train": {
+      "forced_errors_total": 326,
+      "forced_error_rate_overall": 0.004381,
+      "max_achievable_accuracy": 0.995619,
+      "forced_errors_by_true_class": {
+        "Olumsuz": 43,
+        "Nötr": 247,
+        "Olumlu": 36
+      },
+      "max_achievable_recall_by_class": {
+        "Olumsuz": 0.989591,
+        "Nötr": 0.931579,
+        "Olumlu": 0.99946
+      },
+      "note": "Grup içi çoğunluk tahmini en iyi metin-yalnız stratejidir; gerçek modeller bu tavanın altında kalır."
+    },
+    "validation": {
+      "forced_errors_total": 101,
+      "forced_error_rate_overall": 0.006333,
+      "max_achievable_accuracy": 0.993667,
+      "forced_errors_by_true_class": {
+        "Olumsuz": 16,
+        "Nötr": 71,
+        "Olumlu": 14
+      },
+      "max_achievable_recall_by_class": {
+        "Olumsuz": 0.981962,
+        "Nötr": 0.908269,
+        "Olumlu": 0.99902
+      },
+      "note": "Grup içi çoğunluk tahmini en iyi metin-yalnız stratejidir; gerçek modeller bu tavanın altında kalır."
+    }
+  },
+  "t02_validation_by_conflict": {
+    "çelişkili": {
+      "records": 686,
+      "accuracy": 0.844023,
+      "macro_f1": 0.53596,
+      "f1_by_class": {
+        "Olumsuz": 0.25,
+        "Nötr": 0.436782,
+        "Olumlu": 0.921098
+      },
+      "support_by_class": {
+        "Olumsuz": 22,
+        "Nötr": 83,
+        "Olumlu": 581
+      }
+    },
+    "çelişkisiz": {
+      "records": 15263,
+      "accuracy": 0.925113,
+      "macro_f1": 0.694006,
+      "f1_by_class": {
+        "Olumsuz": 0.728,
+        "Nötr": 0.385356,
+        "Olumlu": 0.968662
+      },
+      "support_by_class": {
+        "Olumsuz": 865,
+        "Nötr": 691,
+        "Olumlu": 13707
+      }
+    },
+    "tümü": {
+      "records": 15949,
+      "accuracy": 0.921625,
+      "macro_f1": 0.692217,
+      "f1_by_class": {
+        "Olumsuz": 0.719416,
+        "Nötr": 0.390526,
+        "Olumlu": 0.966708
+      },
+      "support_by_class": {
+        "Olumsuz": 887,
+        "Nötr": 774,
+        "Olumlu": 14288
+      }
+    },
+    "neutral_recall_in_conflict_groups": 0.457831,
+    "neutral_recall_outside_conflict_groups": 0.434153,
+    "source": "artifacts/models/g092/T02/logits_validation.npy (yalnızca validation; test kullanılmadı)"
+  },
+  "frequent_short_templates": [
+    {
+      "template": "güzel ürün",
+      "records": 299,
+      "label_counts": {
+        "Olumsuz": 3,
+        "Nötr": 16,
+        "Olumlu": 280
+      },
+      "rating_range": 4,
+      "split": "train"
+    },
+    {
+      "template": "güzel beğendim",
+      "records": 252,
+      "label_counts": {
+        "Olumsuz": 0,
+        "Nötr": 16,
+        "Olumlu": 236
+      },
+      "rating_range": 2,
+      "split": "train"
+    },
+    {
+      "template": "gayet güzel",
+      "records": 200,
+      "label_counts": {
+        "Olumsuz": 0,
+        "Nötr": 4,
+        "Olumlu": 196
+      },
+      "rating_range": 2,
+      "split": "train"
+    },
+    {
+      "template": "çok beğendim",
+      "records": 180,
+      "label_counts": {
+        "Olumsuz": 0,
+        "Nötr": 5,
+        "Olumlu": 175
+      },
+      "rating_range": 2,
+      "split": "train"
+    },
+    {
+      "template": "teşekkürler",
+      "records": 162,
+      "label_counts": {
+        "Olumsuz": 0,
+        "Nötr": 2,
+        "Olumlu": 160
+      },
+      "rating_range": 2,
+      "split": "test"
+    },
+    {
+      "template": "çok güzel beğendim",
+      "records": 121,
+      "label_counts": {
+        "Olumsuz": 0,
+        "Nötr": 3,
+        "Olumlu": 118
+      },
+      "rating_range": 2,
+      "split": "validation"
+    },
+    {
+      "template": "güzel",
+      "records": 107,
+      "label_counts": {
+        "Olumsuz": 0,
+        "Nötr": 5,
+        "Olumlu": 102
+      },
+      "rating_range": 2,
+      "split": "train"
+    },
+    {
+      "template": "teşekkür ederim",
+      "records": 99,
+      "label_counts": {
+        "Olumsuz": 1,
+        "Nötr": 1,
+        "Olumlu": 97
+      },
+      "rating_range": 4,
+      "split": "train"
+    }
+  ],
+  "labels_modified": false,
+  "records_removed": false,
+  "test_model_evaluation": false,
+  "limitations": [
+    "Yalnızca birebir aynı normalize metin (text_group_id) çelişkisi ölçülür; anlamca yakın tekrarlar G19'da ayrıca ele alındı.",
+    "Çelişkinin kaynağı (kullanıcı hatası, ürün farkı, gerçek görüş farkı) metinden belirlenemez.",
+    "Çoğunluk tabanı yalnızca birebir aynı metinler için kesindir; gerçek etiket gürültüsü daha yüksek olabilir."
+  ]
+}

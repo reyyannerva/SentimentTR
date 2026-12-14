@@ -1,0 +1,124 @@
+{
+  "stage": "G19 — etiket kalitesi (yalnızca train bölümü)",
+  "method": {
+    "oof": "5 katlı StratifiedGroupKFold (text_group_id), kelime(1–2)+karakter(3–5) TF-IDF, dengeli LR",
+    "confident_learning": "Northcutt vd. 2021; sınıf eşiği = kendi sınıfındaki ortalama olasılık",
+    "oof_macro_f1": 0.6214,
+    "policy": "Etiketler değiştirilmedi, örnek silinmedi; bayraklar yalnızca şüphe ve insan doğrulaması önceliği içindir."
+  },
+  "thresholds": {
+    "Olumsuz": 0.6497,
+    "Nötr": 0.4152,
+    "Olumlu": 0.8172
+  },
+  "confident_joint_rows_given_cols_estimated": {
+    "Olumsuz": {
+      "Olumsuz": 2447,
+      "Nötr": 802,
+      "Olumlu": 81
+    },
+    "Nötr": {
+      "Olumsuz": 478,
+      "Nötr": 1686,
+      "Olumlu": 407
+    },
+    "Olumlu": {
+      "Olumsuz": 587,
+      "Nötr": 6054,
+      "Olumlu": 45553
+    }
+  },
+  "per_class": {
+    "Olumsuz": {
+      "records": 4131,
+      "flagged": 883,
+      "flagged_share": 0.2137,
+      "flagged_as": {
+        "Nötr": 802,
+        "Olumlu": 81
+      },
+      "flagged_share_in_conflict_groups": 0.6143,
+      "flagged_share_outside_conflict_groups": 0.2068,
+      "by_star": {
+        "1": {
+          "records": 2758,
+          "flagged_share": 0.153
+        },
+        "2": {
+          "records": 1373,
+          "flagged_share": 0.3358
+        }
+      }
+    },
+    "Nötr": {
+      "records": 3610,
+      "flagged": 885,
+      "flagged_share": 0.2452,
+      "flagged_as": {
+        "Olumsuz": 478,
+        "Olumlu": 407
+      },
+      "flagged_share_in_conflict_groups": 0.4495,
+      "flagged_share_outside_conflict_groups": 0.2275,
+      "by_star": {
+        "3": {
+          "records": 3610,
+          "flagged_share": 0.2452
+        }
+      }
+    },
+    "Olumlu": {
+      "records": 66668,
+      "flagged": 6641,
+      "flagged_share": 0.0996,
+      "flagged_as": {
+        "Olumsuz": 587,
+        "Nötr": 6054
+      },
+      "flagged_share_in_conflict_groups": 0.2583,
+      "flagged_share_outside_conflict_groups": 0.0926,
+      "by_star": {
+        "4": {
+          "records": 8656,
+          "flagged_share": 0.2869
+        },
+        "5": {
+          "records": 58012,
+          "flagged_share": 0.0717
+        }
+      }
+    }
+  },
+  "three_star_cues": {
+    "three_star_records": 3610,
+    "three_star_with_positive_cue_only": 262,
+    "three_star_with_negative_cue_only": 274,
+    "three_star_with_both_cues": 28,
+    "note": "Basit anahtar sözcük ipuçları; doğrulanmış duygu etiketi değildir, yalnızca belirsizliğin göstergesidir."
+  },
+  "service_terms": {
+    "share_mentioning_service_terms": 0.1143,
+    "flagged_share_with_service_terms": 0.0749,
+    "flagged_share_without_service_terms": 0.1179,
+    "negative_label_share_with_service_terms": 0.0516,
+    "negative_label_share_without_service_terms": 0.056,
+    "note": "Kargo/paket/satıcı terimleri anahtar sözcükle tespit edildi; bunların olumsuz bir hizmet görüşü olduğu doğrulanmadı."
+  },
+  "near_duplicates": {
+    "exact_text_groups_crossing_splits": 0,
+    "near_duplicate_keys_crossing_splits": 1056,
+    "records_in_crossing_keys": {
+      "train": 7235,
+      "test": 2147,
+      "validation": 2138
+    },
+    "test_share_in_crossing_keys": 0.1346,
+    "median_key_length_chars": 14.0,
+    "note": "Kesin metin grupları bölümler arasında ayrık tutuldu. Yakın tekrarlar çoğunlukla kısa, kalıp ifadelerdir (ör. 'çok güzel'); bölme bunları G06 tanımı gereği ayırmaz. Etkisi aşağıdaki alt grup ölçümüyle raporlanır."
+  },
+  "limitations": [
+    "Bayraklar zayıf bir modelin (OOF Macro-F1 yukarıda) görüşüdür; model hatası ile etiket hatasını ayırt edemez.",
+    "Gerçek gürültü oranı ancak rastgele örneklemli insan etiketlemesiyle ölçülebilir."
+  ],
+  "seconds": 399.5
+}

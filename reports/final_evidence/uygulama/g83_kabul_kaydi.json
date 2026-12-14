@@ -1,0 +1,30 @@
+{
+ "tarih": "14.12.2026 17:05",
+ "testler": {
+  "toplam": 436,
+  "gecen": 436,
+  "basarisiz": 0,
+  "atlanan": 0,
+  "sure_sn": 53,
+  "ozet": "436 passed, 3 warnings in 49.84s"
+ },
+ "butunluk": {
+  "toplam": 14,
+  "gecen": 14,
+  "tamam": true
+ },
+ "hashler": {
+  "toplam": 16,
+  "eslesen": 16,
+  "eksik": 0
+ },
+ "tarayici": {
+  "toplam": 30,
+  "gecen": 30,
+  "tarih": "2026-12-14 17:04",
+  "dis_ag_istegi": [
+   "fonts.gstatic.com"
+  ],
+  "ekran_goruntusu": 30
+ }
+}

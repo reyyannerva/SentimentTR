@@ -1,0 +1,597 @@
+{
+  "stage": "G18 / K2 — önceden planlanmış kelime–karakter TF-IDF test karşılaştırması",
+  "protocol": {
+    "planned_in": "docs/g00_uygulama_plani.md §4",
+    "performed_after_original_test_exposure": true,
+    "first_test_access_g10": "2026-12-11T22:31:13",
+    "latest_g08_artifact_modified": "2026-12-11T18:51:49",
+    "user_authorized": "2026-12-12 (G17–G29 talimatı)",
+    "test_used_for": "Yalnızca raporlama; hiçbir model seçimi, ayarı veya kararı bu sonuca dayanmaz.",
+    "split_check": {
+      "assignment_fingerprint": "4aa0b26ace49a6302b1837cd9b7bd46579a6a6fc4d61797593b238081a7f7aaa",
+      "record_count": 106304,
+      "partition_counts": {
+        "train": 74409,
+        "validation": 15949,
+        "test": 15946
+      }
+    },
+    "validation_reproduction": {
+      "E01": {
+        "accuracy": 0.9214,
+        "macro_f1": 0.6005
+      },
+      "E02": {
+        "accuracy": 0.856,
+        "macro_f1": 0.6171
+      },
+      "E03": {
+        "accuracy": 0.9019,
+        "macro_f1": 0.3851
+      },
+      "E04": {
+        "accuracy": 0.9211,
+        "macro_f1": 0.5904
+      },
+      "E05": {
+        "accuracy": 0.848,
+        "macro_f1": 0.6049
+      },
+      "E06": {
+        "accuracy": 0.8992,
+        "macro_f1": 0.3656
+      }
+    },
+    "bootstrap": {
+      "reps": 2000,
+      "seed": 42,
+      "unit": "text_group_id",
+      "interval": "yüzdelik %95"
+    },
+    "mcnemar_note": "McNemar eşleştirilmiş doğruluk farkını sınar; Macro-F1 için değil. Holm düzeltmesi 3 karşılaştırma üzerinde."
+  },
+  "artifact_provenance": {
+    "manifest.json": {
+      "sha256": "56cc29d192803b581fd5a48609ef9999455b51577fd92d9ae37eb35431e0c1d0",
+      "modified": "2026-12-11T18:51:49",
+      "bytes": 1313
+    },
+    "vectorizers/word": {
+      "sha256": "ff6140ff31d5a95eddfb958dd2e20372e9adbfbbd2ba3c43efcd3278bed0e9dd",
+      "modified": "2026-12-11T18:48:43",
+      "bytes": 799563
+    },
+    "vectorizers/char": {
+      "sha256": "c273631f48795bd661d7f22f5a6418b74bcea42072919d598a6bc75dc0d5fa13",
+      "modified": "2026-12-11T18:49:49",
+      "bytes": 1362823
+    },
+    "E01": {
+      "sha256": "4b607ac203ad651c91d8ace85ee3378e6cf646070ab75b8dfd8dad0bc94dd52d",
+      "modified": "2026-12-11T18:48:54",
+      "bytes": 1759101
+    },
+    "E02": {
+      "sha256": "163b4d2850eef28a9f79be6a82f66b017f182efc0a82adf6c8db4599d1618f51",
+      "modified": "2026-12-11T18:49:10",
+      "bytes": 1759117
+    },
+    "E03": {
+      "sha256": "0f6c47f5236ce059aca2150979a0d13a13d47b2cc1cffbf4ab1ee00577ca5910",
+      "modified": "2026-12-11T18:49:12",
+      "bytes": 1456348
+    },
+    "E04": {
+      "sha256": "e7abf06d5c93950244e83f3ecbe6ad975d6a1cae573e3b0c1042679a8dd4328e",
+      "modified": "2026-12-11T18:50:33",
+      "bytes": 3499558
+    },
+    "E05": {
+      "sha256": "0db73ad0dde241ffa79043a567e56a62ab803d7bb42d98c269c6bf53ef2149d1",
+      "modified": "2026-12-11T18:51:48",
+      "bytes": 3498711
+    },
+    "E06": {
+      "sha256": "d95a7c01ac8601a36e64b430bce745e31adb57dcac6f8f1cbb174acc7eb28909",
+      "modified": "2026-12-11T18:51:49",
+      "bytes": 3856245
+    }
+  },
+  "test_records": 15946,
+  "models": {
+    "E01": {
+      "description": "Kelime TF-IDF + LR",
+      "accuracy": 0.9204816254860153,
+      "macro_f1": 0.5882562815820293,
+      "weighted_f1": 0.9047817674589016,
+      "balanced_accuracy": 0.5406664542535745,
+      "per_class": {
+        "Olumsuz": {
+          "precision": 0.746167,
+          "recall": 0.494357,
+          "f1": 0.594705,
+          "support": 886
+        },
+        "Nötr": {
+          "precision": 0.42126,
+          "recall": 0.138422,
+          "f1": 0.208374,
+          "support": 773
+        },
+        "Olumlu": {
+          "precision": 0.93565,
+          "recall": 0.989221,
+          "f1": 0.96169,
+          "support": 14287
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Olumsuz",
+          "Nötr",
+          "Olumlu"
+        ],
+        "rows": "gerçek",
+        "columns": "tahmin",
+        "values": [
+          [
+            438,
+            51,
+            397
+          ],
+          [
+            91,
+            107,
+            575
+          ],
+          [
+            58,
+            96,
+            14133
+          ]
+        ]
+      }
+    },
+    "E02": {
+      "description": "Kelime TF-IDF + dengeli LR",
+      "accuracy": 0.8637902922362976,
+      "macro_f1": 0.6194728554483936,
+      "weighted_f1": 0.8856558198951543,
+      "balanced_accuracy": 0.7002375682129199,
+      "per_class": {
+        "Olumsuz": {
+          "precision": 0.550265,
+          "recall": 0.704289,
+          "f1": 0.617822,
+          "support": 886
+        },
+        "Nötr": {
+          "precision": 0.220897,
+          "recall": 0.503234,
+          "f1": 0.307024,
+          "support": 773
+        },
+        "Olumlu": {
+          "precision": 0.977779,
+          "recall": 0.89319,
+          "f1": 0.933572,
+          "support": 14287
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Olumsuz",
+          "Nötr",
+          "Olumlu"
+        ],
+        "rows": "gerçek",
+        "columns": "tahmin",
+        "values": [
+          [
+            624,
+            191,
+            71
+          ],
+          [
+            165,
+            389,
+            219
+          ],
+          [
+            345,
+            1181,
+            12761
+          ]
+        ]
+      }
+    },
+    "E03": {
+      "description": "Kelime TF-IDF + MNB",
+      "accuracy": 0.9012291483757682,
+      "macro_f1": 0.37852872533724896,
+      "weighted_f1": 0.8596644272294938,
+      "balanced_accuracy": 0.36786916931908303,
+      "per_class": {
+        "Olumsuz": {
+          "precision": 0.9,
+          "recall": 0.10158,
+          "f1": 0.182556,
+          "support": 886
+        },
+        "Nötr": {
+          "precision": 0.4,
+          "recall": 0.002587,
+          "f1": 0.005141,
+          "support": 773
+        },
+        "Olumlu": {
+          "precision": 0.901395,
+          "recall": 0.99944,
+          "f1": 0.947889,
+          "support": 14287
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Olumsuz",
+          "Nötr",
+          "Olumlu"
+        ],
+        "rows": "gerçek",
+        "columns": "tahmin",
+        "values": [
+          [
+            90,
+            0,
+            796
+          ],
+          [
+            5,
+            2,
+            766
+          ],
+          [
+            5,
+            3,
+            14279
+          ]
+        ]
+      }
+    },
+    "E04": {
+      "description": "Karakter TF-IDF + LR",
+      "accuracy": 0.9210460303524395,
+      "macro_f1": 0.5910385008591365,
+      "weighted_f1": 0.905526676248453,
+      "balanced_accuracy": 0.547471378412053,
+      "per_class": {
+        "Olumsuz": {
+          "precision": 0.720565,
+          "recall": 0.518059,
+          "f1": 0.602758,
+          "support": 886
+        },
+        "Nötr": {
+          "precision": 0.446809,
+          "recall": 0.135834,
+          "f1": 0.208333,
+          "support": 773
+        },
+        "Olumlu": {
+          "precision": 0.936911,
+          "recall": 0.988521,
+          "f1": 0.962024,
+          "support": 14287
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Olumsuz",
+          "Nötr",
+          "Olumlu"
+        ],
+        "rows": "gerçek",
+        "columns": "tahmin",
+        "values": [
+          [
+            459,
+            45,
+            382
+          ],
+          [
+            99,
+            105,
+            569
+          ],
+          [
+            79,
+            85,
+            14123
+          ]
+        ]
+      }
+    },
+    "E05": {
+      "description": "Karakter TF-IDF + dengeli LR",
+      "accuracy": 0.8508089803085414,
+      "macro_f1": 0.6087596166478028,
+      "weighted_f1": 0.8769821781676147,
+      "balanced_accuracy": 0.7042302901320555,
+      "per_class": {
+        "Olumsuz": {
+          "precision": 0.524656,
+          "recall": 0.732506,
+          "f1": 0.611399,
+          "support": 886
+        },
+        "Nötr": {
+          "precision": 0.203346,
+          "recall": 0.503234,
+          "f1": 0.28965,
+          "support": 773
+        },
+        "Olumlu": {
+          "precision": 0.979134,
+          "recall": 0.876951,
+          "f1": 0.92523,
+          "support": 14287
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Olumsuz",
+          "Nötr",
+          "Olumlu"
+        ],
+        "rows": "gerçek",
+        "columns": "tahmin",
+        "values": [
+          [
+            649,
+            170,
+            67
+          ],
+          [
+            184,
+            389,
+            200
+          ],
+          [
+            404,
+            1354,
+            12529
+          ]
+        ]
+      }
+    },
+    "E06": {
+      "description": "Karakter TF-IDF + MNB",
+      "accuracy": 0.8994732221246707,
+      "macro_f1": 0.36926175605798894,
+      "weighted_f1": 0.8575757578678731,
+      "balanced_accuracy": 0.3624404068050799,
+      "per_class": {
+        "Olumsuz": {
+          "precision": 0.715686,
+          "recall": 0.082393,
+          "f1": 0.147773,
+          "support": 886
+        },
+        "Nötr": {
+          "precision": 0.357143,
+          "recall": 0.006468,
+          "f1": 0.012706,
+          "support": 773
+        },
+        "Olumlu": {
+          "precision": 0.901137,
+          "recall": 0.99846,
+          "f1": 0.947306,
+          "support": 14287
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Olumsuz",
+          "Nötr",
+          "Olumlu"
+        ],
+        "rows": "gerçek",
+        "columns": "tahmin",
+        "values": [
+          [
+            73,
+            2,
+            811
+          ],
+          [
+            14,
+            5,
+            754
+          ],
+          [
+            15,
+            7,
+            14265
+          ]
+        ]
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "word": "E02",
+      "char": "E05",
+      "role": "birincil: en iyi kelime ve karakter modeli (validation'a göre), dengeli LR",
+      "mcnemar": {
+        "only_a_correct": 699,
+        "only_b_correct": 492,
+        "discordant": 1191,
+        "p_exact_binomial": 2.180494045306144e-09,
+        "chi2_continuity": 35.6306,
+        "p_chi2": 2.385159388364827e-09,
+        "odds_ratio_discordant": 1.4207,
+        "accuracy_difference": 0.012981,
+        "p_holm": 6.54148e-09
+      },
+      "bootstrap_word_minus_char": {
+        "macro_f1": {
+          "mean": 0.01062,
+          "ci95": [
+            0.00072,
+            0.02099
+          ],
+          "share_a_better": 0.984
+        },
+        "accuracy": {
+          "mean": 0.01299,
+          "ci95": [
+            0.0069,
+            0.02031
+          ],
+          "share_a_better": 1.0
+        },
+        "f1_Olumsuz": {
+          "mean": 0.00611,
+          "ci95": [
+            -0.01331,
+            0.02537
+          ],
+          "share_a_better": 0.729
+        },
+        "f1_Nötr": {
+          "mean": 0.0174,
+          "ci95": [
+            -5e-05,
+            0.03536
+          ],
+          "share_a_better": 0.9745
+        },
+        "f1_Olumlu": {
+          "mean": 0.00835,
+          "ci95": [
+            0.00456,
+            0.0131
+          ],
+          "share_a_better": 1.0
+        }
+      }
+    },
+    {
+      "word": "E01",
+      "char": "E04",
+      "role": "ikincil: standart LR",
+      "mcnemar": {
+        "only_a_correct": 133,
+        "only_b_correct": 142,
+        "discordant": 275,
+        "p_exact_binomial": 0.6295891464972672,
+        "chi2_continuity": 0.2327,
+        "p_chi2": 0.6295089293125518,
+        "odds_ratio_discordant": 0.9366,
+        "accuracy_difference": -0.000564,
+        "p_holm": 0.629589
+      },
+      "bootstrap_word_minus_char": {
+        "macro_f1": {
+          "mean": -0.00269,
+          "ci95": [
+            -0.01398,
+            0.00837
+          ],
+          "share_a_better": 0.314
+        },
+        "accuracy": {
+          "mean": -0.00057,
+          "ci95": [
+            -0.00264,
+            0.00146
+          ],
+          "share_a_better": 0.2725
+        },
+        "f1_Olumsuz": {
+          "mean": -0.00841,
+          "ci95": [
+            -0.03182,
+            0.01451
+          ],
+          "share_a_better": 0.246
+        },
+        "f1_Nötr": {
+          "mean": 0.00067,
+          "ci95": [
+            -0.02097,
+            0.02284
+          ],
+          "share_a_better": 0.5285
+        },
+        "f1_Olumlu": {
+          "mean": -0.00033,
+          "ci95": [
+            -0.00146,
+            0.00089
+          ],
+          "share_a_better": 0.283
+        }
+      }
+    },
+    {
+      "word": "E03",
+      "char": "E06",
+      "role": "ikincil: Multinomial NB",
+      "mcnemar": {
+        "only_a_correct": 74,
+        "only_b_correct": 46,
+        "discordant": 120,
+        "p_exact_binomial": 0.013376326728236665,
+        "chi2_continuity": 6.075,
+        "p_chi2": 0.013710830078133247,
+        "odds_ratio_discordant": 1.6087,
+        "accuracy_difference": 0.001756,
+        "p_holm": 0.0267527
+      },
+      "bootstrap_word_minus_char": {
+        "macro_f1": {
+          "mean": 0.00911,
+          "ci95": [
+            -0.00373,
+            0.02142
+          ],
+          "share_a_better": 0.9265
+        },
+        "accuracy": {
+          "mean": 0.00174,
+          "ci95": [
+            0.00043,
+            0.00307
+          ],
+          "share_a_better": 0.9925
+        },
+        "f1_Olumsuz": {
+          "mean": 0.03424,
+          "ci95": [
+            -0.00011,
+            0.06956
+          ],
+          "share_a_better": 0.9735
+        },
+        "f1_Nötr": {
+          "mean": -0.00748,
+          "ci95": [
+            -0.01903,
+            0.00274
+          ],
+          "share_a_better": 0.134
+        },
+        "f1_Olumlu": {
+          "mean": 0.00057,
+          "ci95": [
+            -0.00014,
+            0.00132
+          ],
+          "share_a_better": 0.94
+        }
+      }
+    }
+  ]
+}

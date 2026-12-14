@@ -1,0 +1,39 @@
+{
+  "stage": "G27 temiz ortam kurulumu",
+  "run": "2026-12-12T19:03:51",
+  "location": ".tmp/temiz_ortam (D:, Git dışı); pip önbelleği ve TMP de D: üzerinde",
+  "base_python": "CPython 3.12.3 (Windows x64)",
+  "steps": [
+    "python -m venv",
+    "pip install -r requirements.txt",
+    "pip install -r requirements-semantic.txt (CPU PyTorch dizini)",
+    "pip install --no-deps . (düzenlenemez kurulum: paket verisi denetimi)",
+    "pip install -e . (README yöntemi)",
+    "python -m sentimenttr.storage_boot --install",
+    "pip check",
+    "pytest"
+  ],
+  "versions": {
+    "python": "3.12.3",
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "streamlit": "1.52.2",
+    "scikit-learn": "1.8.0"
+  },
+  "pip_check": "No broken requirements found.",
+  "package_data_in_wheel": "calibration_G092-T02.json site-packages içinden yüklendi (method=temperature)",
+  "pytest": {
+    "passed": 204,
+    "failed": 2,
+    "seconds": 115.6,
+    "failed_tests": [
+      "tests/test_environment.py::test_interpreter_is_project_venv",
+      "tests/test_environment.py::test_notebook_execution_with_project_kernel"
+    ],
+    "failure_reason": "Bu iki test bilinçli olarak geliştirme ortamının kimliğini denetler (yorumlayıcı = proje .venv'i; 'sentimenttr' Jupyter çekirdeği .venv'e bağlı). Ayrı bir temiz ortamda tasarım gereği başarısız olurlar; testler zayıflatılmadı."
+  },
+  "not_covered": [
+    "Yeni bir klonda veri ve model dosyaları yoktur (Git dışı); bu kurulum mevcut proje dizinindeki yerel veri ve modelleri kullandı. Sıfırdan veri/model yeniden üretimi (Kaggle indirme + GPU eğitimi) yapılmadı.",
+    "Farklı bir makine veya işletim sistemi denenmedi."
+  ]
+}

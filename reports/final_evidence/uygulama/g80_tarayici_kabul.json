@@ -1,0 +1,495 @@
+{
+ "sayfalar": [
+  {
+   "sayfa": "genel_bakis",
+   "yol": "/",
+   "yukleme_s": 8.62,
+   "baslik": "Müşteri yorumlarından ölçülebilir memnuniyet içgörüsü",
+   "hata_kutusu": 0,
+   "uyarilar": [
+    "Veri seti yoğun biçimde dengesizdir: yorumların yaklaşık %90'ı olumludur. Bu nedenle başarı, sınıfları eşit ağırlıklandıran Macro-F1 ile ölçülür; yalnızca doğru"
+   ]
+  },
+  {
+   "sayfa": "yorum_analizi",
+   "yol": "/yorum-analizi",
+   "yukleme_s": 3.56,
+   "baslik": "Tek bir yorumu analiz edin",
+   "hata_kutusu": 0,
+   "uyarilar": []
+  },
+  {
+   "sayfa": "toplu_analiz",
+   "yol": "/toplu-analiz",
+   "yukleme_s": 3.55,
+   "baslik": "CSV dosyasındaki yorumları toplu sınıflandırın",
+   "hata_kutusu": 0,
+   "uyarilar": []
+  },
+  {
+   "sayfa": "urun_analitigi",
+   "yol": "/urun-analitigi",
+   "yukleme_s": 3.59,
+   "baslik": "Ürün ve müşteri memnuniyeti",
+   "hata_kutusu": 0,
+   "uyarilar": [
+    "Bu bölüm sabit bir anahtar kelime listesine dayanır; denetimli ve doğrulanmış bir yön tabanlı duygu (ABSA) modeli değildir. Olumsuzluk ve bağlam dikkate alınmaz"
+   ]
+  },
+  {
+   "sayfa": "model_laboratuvari",
+   "yol": "/model-laboratuvari",
+   "yukleme_s": 3.56,
+   "baslik": "Deneyler, karşılaştırmalar ve nihai seçim",
+   "hata_kutusu": 0,
+   "uyarilar": [
+    "Sıralı (ordinal), hiyerarşik ve beş yıldız modelleri ile dondurulmuş e5 gömmeleri klasik en iyi modeli geçemedi. Sınıf ağırlıklı BERTurk ince ayarı (T02) valida",
+    "T02'de dev kaybı 2. epokta en düşük değerine ulaşıp sonra yükseldi, eğitim kaybı ise düşmeye devam etti: aşırı öğrenmenin başlangıcı. Dev Macro-F1 2.–3. epok ar",
+    "Küçük açık tek başına iyi model anlamına gelmez: e5+LR (0,023) ve T01 (0,043) düşük açığa sahip ama azınlık sınıflarında eksik öğreniyor. T02'nin açığı (0,149) ",
+    "Test Macro-F1 validation'dan 0,015 düşüktür; bu, validation'ın çok sayıda yapılandırmada kullanılmasından beklenen iyimserlikle tutarlıdır. Macro-F1 ≥ 0,70 ve N",
+    "Karar: T02 korunur. Olumlu kayıtların yalnız %3.2'i Nötr'e kaysa bile bu 461 yanlış pozitif eder; Nötr'ün doğru pozitif sayısı 354. Recall 0,80'e çıksa ve Oluml",
+    "Ölçülen darboğaz yıldızdan türetilmiş etiket tanımıdır: 3★ yorumların %33,5'i karşıtlık bağlacı içerir (karışık duygu), tekrar eden kısa Nötr metinlerinde metin"
+   ]
+  },
+  {
+   "sayfa": "sistem",
+   "yol": "/sistem",
+   "yukleme_s": 3.57,
+   "baslik": "Mimari, veri güvenceleri ve sorumlu kullanım",
+   "hata_kutusu": 0,
+   "uyarilar": [
+    "Nihai model yüklendi: G092-T02 (4,4 sn)."
+   ]
+  }
+ ],
+ "senaryolar": [
+  {
+   "senaryo": "tekil: olumlu",
+   "metin": "Ürün gerçekten çok kaliteli, beklentimin üzerinde.",
+   "rozet": "Olumlu",
+   "guven_etiketi": "Kalibre edilmiş güven",
+   "uyarilar": [],
+   "hata_kutusu": 0,
+   "sure_s": 4.04
+  },
+  {
+   "senaryo": "tekil: olumsuz",
+   "metin": "Hiç memnun kalmadım, iade edeceğim.",
+   "rozet": "Olumsuz",
+   "guven_etiketi": "Kalibre edilmiş güven",
+   "uyarilar": [],
+   "hata_kutusu": 0,
+   "sure_s": 4.03
+  },
+  {
+   "senaryo": "tekil: notr",
+   "metin": "Fena değil ama daha iyi olabilirdi.",
+   "rozet": "Nötr",
+   "guven_etiketi": "Kalibre edilmiş güven",
+   "uyarilar": [
+    "Model bu tahminden emin değil. Validation kümesinde 'Düşük' güvenli tahminlerin yaklaşık %62'i doğruydu (bağımsız test değil). Bu yorumun bir insan tarafından i",
+    "Yorum zıtlık bağlacı içeriyor (ör. 'ama'); hem olumlu hem olumsuz görüş barındırabilir. Model tek bir genel duygu etiketi üretir; karışık görüşleri ayrı ayrı gö"
+   ],
+   "hata_kutusu": 0,
+   "sure_s": 4.03
+  },
+  {
+   "senaryo": "tekil: karisik",
+   "metin": "Ürün güzel fakat kargo çok geç geldi.",
+   "rozet": "Nötr",
+   "guven_etiketi": "Kalibre edilmiş güven",
+   "uyarilar": [
+    "Model bu tahminden emin değil. Validation kümesinde 'Düşük' güvenli tahminlerin yaklaşık %62'i doğruydu (bağımsız test değil). Bu yorumun bir insan tarafından i",
+    "Yorum zıtlık bağlacı içeriyor (ör. 'ama'); hem olumlu hem olumsuz görüş barındırabilir. Model tek bir genel duygu etiketi üretir; karışık görüşleri ayrı ayrı gö"
+   ],
+   "hata_kutusu": 0,
+   "sure_s": 4.03
+  },
+  {
+   "senaryo": "tekil: ironi",
+   "metin": "Mükemmel(!) daha ilk günden kırıldı.",
+   "rozet": "Olumlu",
+   "guven_etiketi": "Kalibre edilmiş güven",
+   "uyarilar": [
+    "Orta güvenli tahmin. Validation kümesinde 'Orta' güvenli tahminlerin yaklaşık %92'i doğruydu (bağımsız test değil)."
+   ],
+   "hata_kutusu": 0,
+   "sure_s": 4.03
+  },
+  {
+   "senaryo": "tekil: yalniz_emoji",
+   "metin": "👎",
+   "rozet": "Olumlu",
+   "guven_etiketi": "Model olasılığı (girdi uyarısı nedeniyle güvenilmez)",
+   "uyarilar": [
+    "Güven düzeyi girdi uyarısı nedeniyle 'Düşük' olarak sınırlandı; bu yorumun bir insan tarafından incelenmesi önerilir.",
+    "Yorum yalnızca emoji içeriyor. Bu tür yorumlar eğitim verisinde çok nadir ve neredeyse tamamı olumlu; model olumsuz emojileri güvenilir yorumlayamayabilir. Güve",
+    "Yorum çok kısa ve bağlam içermiyor; tek kelimelik ya da iki kelimelik metinlerde tahmin güvenilirliği düşebilir."
+   ],
+   "hata_kutusu": 0,
+   "sure_s": 4.05
+  },
+  {
+   "senaryo": "tekil: anlamsiz",
+   "metin": "asdfgh qwerty",
+   "rozet": "",
+   "guven_etiketi": "",
+   "uyarilar": [
+    "Metindeki sözcüklerin hiçbiri eğitim verisinde görülmedi (rastgele karakterler veya Türkçe dışı metin olabilir). Duygu tahmini gösterilmiyor."
+   ],
+   "hata_kutusu": 0,
+   "sure_s": 4.01
+  },
+  {
+   "senaryo": "tekil: yalniz_rakam",
+   "metin": "123456",
+   "rozet": "",
+   "guven_etiketi": "",
+   "uyarilar": [
+    "Metin harf içermiyor (yalnızca rakam, noktalama veya sembol). Lütfen bir müşteri yorumu yazın."
+   ],
+   "hata_kutusu": 0,
+   "sure_s": 4.01
+  },
+  {
+   "senaryo": "tekil: yildiz_deneysel",
+   "metin": "Beklediğim kadar iyi değil.",
+   "rozet": "Nötr",
+   "guven_etiketi": "Kalibre edilmiş güven | En olası yıldız | Beklenen yıldız",
+   "uyarilar": [
+    "Model bu tahminden emin değil. Validation kümesinde 'Düşük' güvenli tahminlerin yaklaşık %62'i doğruydu (bağımsız test değil). Bu yorumun bir insan tarafından i",
+    "Yıldız tahmini (3★) 3 sınıf tahminiyle (Nötr) aynı duygu grubunda."
+   ],
+   "hata_kutusu": 0,
+   "sure_s": 4.04,
+   "yildiz_metrikleri": "Kalibre edilmiş güven  %67 | En olası yıldız  3★ | Beklenen yıldız  2,58"
+  },
+  {
+   "senaryo": "toplu: demo",
+   "dosya": "demo_yorumlari.csv",
+   "tamamlandi": true,
+   "sure_s": 4.02,
+   "kpi": "29 | %27,6 | 9 | 446 ms",
+   "uyarilar": [
+    "1 satırda yorum boş; bu satırlar 'Geçersiz' olarak işaretlenecek."
+   ],
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "toplu: formul_enjeksiyonu",
+   "dosya": "formul_enjeksiyonu.csv",
+   "tamamlandi": true,
+   "sure_s": 3.53,
+   "kpi": "2 | %0,0 | 2 | 46 ms",
+   "uyarilar": [],
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "toplu: bos_ve_anlamsiz_satirlar",
+   "dosya": "bos_ve_anlamsiz_satirlar.csv",
+   "tamamlandi": true,
+   "sure_s": 3.53,
+   "kpi": "2 | %0,0 | 1 | 30 ms",
+   "uyarilar": [],
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "toplu: gecerli_cp1254",
+   "dosya": "gecerli_cp1254.csv",
+   "tamamlandi": true,
+   "sure_s": 3.54,
+   "kpi": "3 | %33,3 | 0 | 35 ms",
+   "uyarilar": [],
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "toplu: bos_dosya",
+   "dosya": "bos_dosya.csv",
+   "uyarilar": [
+    "Dosya boş."
+   ],
+   "baslat_dugmesi_var": false,
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "toplu: satir_siniri_asimi_2001",
+   "dosya": "satir_siniri_asimi_2001.csv",
+   "uyarilar": [
+    "Satır sayısı 2.000 sınırını aşıyor. Dosyayı bölerek yükleyin."
+   ],
+   "baslat_dugmesi_var": false,
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "toplu: ikili_dosya",
+   "dosya": "ikili_dosya.csv",
+   "uyarilar": [
+    "CSV okunamadı (ParserError). Ayırıcıyı ve tırnak işaretlerini kontrol edin."
+   ],
+   "baslat_dugmesi_var": false,
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "ürün analitiği: uyumu hesapla",
+   "hata_kutusu": 0,
+   "kpi": "Ürün 527 Filtreye uyan | Yorum 101.665 Filtreye uyan ürünlerde | Ağırlıklı ortalama puan 4,58 ★ Yorum sayısıyla ağırlıklı | Olumsuz pay (medyan ürün) %2,0 Yıldızdan türetilmiş | Puan–metin uyumu %93,3 150 yorum · 2,3 sn"
+  },
+  {
+   "senaryo": "model laboratuvarı sekmesi: Karşılaştırma",
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "model laboratuvarı sekmesi: Sınıf bazında F1",
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "model laboratuvarı sekmesi: Karışıklık matrisleri",
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "model laboratuvarı sekmesi: Eğitim eğrileri",
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "model laboratuvarı sekmesi: Genelleme",
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "model laboratuvarı sekmesi: Nihai seçim",
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "model laboratuvarı sekmesi: Bağımsız test",
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "model laboratuvarı sekmesi: Geliştirme bulguları (G17–G23)",
+   "hata_kutusu": 0
+  },
+  {
+   "senaryo": "model laboratuvarı sekmesi: Araştırma (G37–G80)",
+   "hata_kutusu": 0
+  }
+ ],
+ "gorunumler": [
+  {
+   "genislik": 1440,
+   "sayfa": "genel_bakis",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1440,
+   "sayfa": "yorum_analizi",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1440,
+   "sayfa": "toplu_analiz",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1440,
+   "sayfa": "urun_analitigi",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1440,
+   "sayfa": "model_laboratuvari",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1440,
+   "sayfa": "sistem",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1280,
+   "sayfa": "genel_bakis",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1280,
+   "sayfa": "yorum_analizi",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1280,
+   "sayfa": "toplu_analiz",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1280,
+   "sayfa": "urun_analitigi",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1280,
+   "sayfa": "model_laboratuvari",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 3,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1280,
+   "sayfa": "sistem",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1024,
+   "sayfa": "genel_bakis",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1024,
+   "sayfa": "yorum_analizi",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1024,
+   "sayfa": "toplu_analiz",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1024,
+   "sayfa": "urun_analitigi",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1024,
+   "sayfa": "model_laboratuvari",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 6,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 1024,
+   "sayfa": "sistem",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 768,
+   "sayfa": "genel_bakis",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 768,
+   "sayfa": "yorum_analizi",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 768,
+   "sayfa": "toplu_analiz",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 768,
+   "sayfa": "urun_analitigi",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 768,
+   "sayfa": "model_laboratuvari",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 6,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 768,
+   "sayfa": "sistem",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 390,
+   "sayfa": "genel_bakis",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 390,
+   "sayfa": "yorum_analizi",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 390,
+   "sayfa": "toplu_analiz",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 390,
+   "sayfa": "urun_analitigi",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 390,
+   "sayfa": "model_laboratuvari",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 18,
+   "hata_kutusu": 0
+  },
+  {
+   "genislik": 390,
+   "sayfa": "sistem",
+   "yatay_tasma_px": 0,
+   "tasan_oge": 0,
+   "hata_kutusu": 0
+  }
+ ],
+ "kusurlar": [],
+ "ozet": {
+  "sayfa": 6,
+  "senaryo": 26,
+  "gorunum_kontrolu": 30,
+  "toplam_istisna_kutusu": 0,
+  "yatay_tasan_sayfa": [],
+  "ekran_goruntusu": 50
+ }
+}

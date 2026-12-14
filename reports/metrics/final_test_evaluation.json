@@ -1,0 +1,509 @@
+{
+  "stage": "G10 bağımsız test değerlendirmesi",
+  "protocol": {
+    "frozen_model": "G092-T02",
+    "registry_frozen_utc": "2026-12-11T19:19:26Z",
+    "artifact_hashes_verified": true,
+    "split_fingerprint": "4aa0b26ace49a6302b1837cd9b7bd46579a6a6fc4d61797593b238081a7f7aaa",
+    "test_records": 15946,
+    "test_used_for": "Yalnızca nihai ölçüm. Seçim, eşik, kalibrasyon ve ön işleme kararlarında kullanılmadı.",
+    "bootstrap": {
+      "reps": 2000,
+      "seed": 42,
+      "unit": "text_group_id"
+    }
+  },
+  "final_model": {
+    "accuracy": 0.918349,
+    "macro_f1": 0.677277,
+    "weighted_f1": 0.922069,
+    "macro_precision": 0.663377,
+    "macro_recall": 0.694069,
+    "balanced_accuracy": 0.694069,
+    "per_class": {
+      "Olumsuz": {
+        "precision": 0.688985,
+        "recall": 0.72009,
+        "f1": 0.704194,
+        "support": 886
+      },
+      "Nötr": {
+        "precision": 0.327731,
+        "recall": 0.403622,
+        "f1": 0.361739,
+        "support": 773
+      },
+      "Olumlu": {
+        "precision": 0.973415,
+        "recall": 0.958494,
+        "f1": 0.965897,
+        "support": 14287
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Olumsuz",
+        "Nötr",
+        "Olumlu"
+      ],
+      "rows": "gerçek sınıf",
+      "columns": "tahmin edilen sınıf",
+      "values": [
+        [
+          638,
+          176,
+          72
+        ],
+        [
+          159,
+          312,
+          302
+        ],
+        [
+          129,
+          464,
+          13694
+        ]
+      ]
+    },
+    "normalized_confusion_matrix": [
+      [
+        0.7201,
+        0.1986,
+        0.0813
+      ],
+      [
+        0.2057,
+        0.4036,
+        0.3907
+      ],
+      [
+        0.009,
+        0.0325,
+        0.9585
+      ]
+    ],
+    "bootstrap_ci95": {
+      "macro_f1": [
+        0.6586,
+        0.6953
+      ],
+      "accuracy": [
+        0.9122,
+        0.9239
+      ],
+      "f1_Olumsuz": [
+        0.6806,
+        0.7283
+      ],
+      "f1_Nötr": [
+        0.3142,
+        0.4161
+      ],
+      "f1_Olumlu": [
+        0.9627,
+        0.9687
+      ]
+    },
+    "model": "G092-T02",
+    "reliability": {
+      "ece_max_softmax": 0.0297,
+      "ece_calibrated_reliability": 0.0123,
+      "bins_calibrated": [
+        {
+          "bin": [
+            0.0,
+            0.1
+          ],
+          "n": 18,
+          "mean_confidence": 0.0,
+          "accuracy": 0.1667
+        },
+        {
+          "bin": [
+            0.1,
+            0.2
+          ],
+          "n": 1,
+          "mean_confidence": 0.1182,
+          "accuracy": 0.0
+        },
+        {
+          "bin": [
+            0.3,
+            0.4
+          ],
+          "n": 42,
+          "mean_confidence": 0.385,
+          "accuracy": 0.3095
+        },
+        {
+          "bin": [
+            0.4,
+            0.5
+          ],
+          "n": 282,
+          "mean_confidence": 0.4576,
+          "accuracy": 0.4397
+        },
+        {
+          "bin": [
+            0.5,
+            0.6
+          ],
+          "n": 793,
+          "mean_confidence": 0.5411,
+          "accuracy": 0.5397
+        },
+        {
+          "bin": [
+            0.6,
+            0.7
+          ],
+          "n": 606,
+          "mean_confidence": 0.6365,
+          "accuracy": 0.7277
+        },
+        {
+          "bin": [
+            0.7,
+            0.8
+          ],
+          "n": 446,
+          "mean_confidence": 0.7487,
+          "accuracy": 0.7332
+        },
+        {
+          "bin": [
+            0.8,
+            0.9
+          ],
+          "n": 468,
+          "mean_confidence": 0.8981,
+          "accuracy": 0.8205
+        },
+        {
+          "bin": [
+            0.9,
+            1.0
+          ],
+          "n": 13290,
+          "mean_confidence": 0.9789,
+          "accuracy": 0.9725
+        }
+      ],
+      "bins_raw": [
+        {
+          "bin": [
+            0.3,
+            0.4
+          ],
+          "n": 7,
+          "mean_confidence": 0.3787,
+          "accuracy": 0.0
+        },
+        {
+          "bin": [
+            0.4,
+            0.5
+          ],
+          "n": 66,
+          "mean_confidence": 0.4768,
+          "accuracy": 0.3182
+        },
+        {
+          "bin": [
+            0.5,
+            0.6
+          ],
+          "n": 315,
+          "mean_confidence": 0.5506,
+          "accuracy": 0.4476
+        },
+        {
+          "bin": [
+            0.6,
+            0.7
+          ],
+          "n": 359,
+          "mean_confidence": 0.6507,
+          "accuracy": 0.4875
+        },
+        {
+          "bin": [
+            0.7,
+            0.8
+          ],
+          "n": 482,
+          "mean_confidence": 0.7541,
+          "accuracy": 0.6017
+        },
+        {
+          "bin": [
+            0.8,
+            0.9
+          ],
+          "n": 1067,
+          "mean_confidence": 0.854,
+          "accuracy": 0.7385
+        },
+        {
+          "bin": [
+            0.9,
+            1.0
+          ],
+          "n": 13650,
+          "mean_confidence": 0.9818,
+          "accuracy": 0.9692
+        }
+      ],
+      "by_confidence_level": {
+        "Yüksek": {
+          "n": 13757,
+          "share": 0.8627,
+          "accuracy": 0.9673
+        },
+        "Orta": {
+          "n": 688,
+          "share": 0.0431,
+          "accuracy": 0.7515
+        },
+        "Düşük": {
+          "n": 1501,
+          "share": 0.0941,
+          "accuracy": 0.5463
+        }
+      },
+      "note": "Kalibratör yalnızca train içi dev ayrımında fit edildi; testte yalnızca ölçüldü."
+    },
+    "inference": {
+      "records": 15946,
+      "cpu_seconds": 454.8,
+      "texts_per_second": 35.1
+    }
+  },
+  "secondary_references": {
+    "G091-010": {
+      "accuracy": 0.908629,
+      "macro_f1": 0.652187,
+      "weighted_f1": 0.912161,
+      "macro_precision": 0.636095,
+      "macro_recall": 0.670892,
+      "balanced_accuracy": 0.670892,
+      "per_class": {
+        "Olumsuz": {
+          "precision": 0.62359,
+          "recall": 0.68623,
+          "f1": 0.653412,
+          "support": 886
+        },
+        "Nötr": {
+          "precision": 0.317982,
+          "recall": 0.375162,
+          "f1": 0.344214,
+          "support": 773
+        },
+        "Olumlu": {
+          "precision": 0.966712,
+          "recall": 0.951284,
+          "f1": 0.958936,
+          "support": 14287
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Olumsuz",
+          "Nötr",
+          "Olumlu"
+        ],
+        "rows": "gerçek sınıf",
+        "columns": "tahmin edilen sınıf",
+        "values": [
+          [
+            608,
+            136,
+            142
+          ],
+          [
+            157,
+            290,
+            326
+          ],
+          [
+            210,
+            486,
+            13591
+          ]
+        ]
+      },
+      "normalized_confusion_matrix": [
+        [
+          0.6862,
+          0.1535,
+          0.1603
+        ],
+        [
+          0.2031,
+          0.3752,
+          0.4217
+        ],
+        [
+          0.0147,
+          0.034,
+          0.9513
+        ]
+      ],
+      "bootstrap_ci95": {
+        "macro_f1": [
+          0.6329,
+          0.671
+        ],
+        "accuracy": [
+          0.9022,
+          0.9147
+        ],
+        "f1_Olumsuz": [
+          0.627,
+          0.6794
+        ],
+        "f1_Nötr": [
+          0.2928,
+          0.3989
+        ],
+        "f1_Olumlu": [
+          0.9554,
+          0.9621
+        ]
+      },
+      "model": "G091-010"
+    },
+    "E00": {
+      "accuracy": 0.895961,
+      "macro_f1": 0.315042,
+      "weighted_f1": 0.846797,
+      "macro_precision": 0.298654,
+      "macro_recall": 0.333333,
+      "balanced_accuracy": 0.333333,
+      "per_class": {
+        "Olumsuz": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 886
+        },
+        "Nötr": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 773
+        },
+        "Olumlu": {
+          "precision": 0.895961,
+          "recall": 1.0,
+          "f1": 0.945126,
+          "support": 14287
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Olumsuz",
+          "Nötr",
+          "Olumlu"
+        ],
+        "rows": "gerçek sınıf",
+        "columns": "tahmin edilen sınıf",
+        "values": [
+          [
+            0,
+            0,
+            886
+          ],
+          [
+            0,
+            0,
+            773
+          ],
+          [
+            0,
+            0,
+            14287
+          ]
+        ]
+      },
+      "normalized_confusion_matrix": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bootstrap_ci95": {
+        "macro_f1": [
+          0.3136,
+          0.3163
+        ],
+        "accuracy": [
+          0.8882,
+          0.9029
+        ],
+        "f1_Olumsuz": [
+          0.0,
+          0.0
+        ],
+        "f1_Nötr": [
+          0.0,
+          0.0
+        ],
+        "f1_Olumlu": [
+          0.9408,
+          0.949
+        ]
+      },
+      "model": "E00 (çoğunluk: Olumlu)"
+    }
+  },
+  "validation_vs_test": {
+    "accuracy": {
+      "validation": 0.921625,
+      "test": 0.918349
+    },
+    "macro_f1": {
+      "validation": 0.692217,
+      "test": 0.677277
+    },
+    "weighted_f1": {
+      "validation": 0.924993,
+      "test": 0.922069
+    },
+    "macro_precision": {
+      "validation": 0.680882,
+      "test": 0.663377
+    },
+    "macro_recall": {
+      "validation": 0.706533,
+      "test": 0.694069
+    },
+    "f1_Olumsuz": {
+      "validation": 0.719416,
+      "test": 0.704194
+    },
+    "f1_Nötr": {
+      "validation": 0.390526,
+      "test": 0.361739
+    },
+    "f1_Olumlu": {
+      "validation": 0.966708,
+      "test": 0.965897
+    }
+  }
+}

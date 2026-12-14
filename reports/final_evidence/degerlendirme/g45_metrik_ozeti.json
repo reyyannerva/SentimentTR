@@ -1,0 +1,24 @@
+{
+ "seed_runs": 3,
+ "seed_macro_f1_mean": 0.6893,
+ "seed_macro_f1_std": 0.0047,
+ "test": {
+  "G092-T02": {
+   "accuracy": 0.9183,
+   "macro_f1": 0.6773,
+   "f1_Nötr": 0.3617
+  },
+  "G091-010": {
+   "accuracy": 0.9086,
+   "macro_f1": 0.6522,
+   "f1_Nötr": 0.3442
+  },
+  "E00": {
+   "accuracy": 0.896,
+   "macro_f1": 0.315,
+   "f1_Nötr": 0.0
+  }
+ },
+ "e00_val_accuracy": 0.8959,
+ "e00_val_macro_f1": 0.315
+}

@@ -1,0 +1,129 @@
+{
+  "bronze_silver_gold": {
+    "bronze_record_count": 110180,
+    "class_counts": {
+      "Nötr": 5157,
+      "Olumlu": 95243,
+      "Olumsuz": 5904
+    },
+    "foreign_key_errors": 0,
+    "gold_model_ready_record_count": 106304,
+    "gold_text_model_input_record_count": 106304,
+    "integrity_check": "ok",
+    "silver_record_count": 106304,
+    "split_assignments": 0,
+    "valid_bronze_references": 106304
+  },
+  "database_filename": "reviews.db",
+  "database_size_bytes": 81756160,
+  "exact_duplicate_rows_removed": 3876,
+  "gold_model_input_field": "clean_text",
+  "gold_prediction_target": "sentiment_label",
+  "models_or_splits_created": false,
+  "pipeline": "SentimentTR Bronze-Silver-Gold ETL",
+  "predictive_metadata_fields": [
+    "review_id",
+    "source_row_id",
+    "product_name",
+    "review_rating",
+    "split",
+    "text_group_id",
+    "has_rating_conflict",
+    "has_sentiment_conflict"
+  ],
+  "schema_version": 1,
+  "source": {
+    "processed_filename": "reviews_cleaned.csv",
+    "processed_sha256": "200d96bc818db0eb527535386ef7899192afdbfece1cca838a0fbd251485a19e",
+    "raw_filename": "trendyol.csv",
+    "raw_sha256": "ff7bc62104b7351484a97e139df5d362b5a5284bdb31a46436056b19087f6b18"
+  },
+  "sql_analytics": {
+    "average_review_length_by_sentiment": {
+      "Nötr": {
+        "average_clean_char_len": 69.8691,
+        "average_raw_char_len": 69.8693,
+        "review_count": 5157
+      },
+      "Olumlu": {
+        "average_clean_char_len": 67.7285,
+        "average_raw_char_len": 67.7287,
+        "review_count": 95243
+      },
+      "Olumsuz": {
+        "average_clean_char_len": 85.4929,
+        "average_raw_char_len": 85.4929,
+        "review_count": 5904
+      }
+    },
+    "bronze_silver_accounting": {
+      "bronze_minus_silver_record_count": 3876,
+      "bronze_record_count": 110180,
+      "exact_duplicate_rows_removed": 3876,
+      "other_removed_record_count": 0,
+      "silver_record_count": 106304
+    },
+    "duplicate_conflicts": {
+      "conflicting_negative_records": 110,
+      "conflicting_neutral_records": 464,
+      "conflicting_positive_records": 3950,
+      "rating_conflict_group_count": 987,
+      "rating_conflict_record_count": 8616,
+      "sentiment_conflict_group_count": 310,
+      "sentiment_conflict_record_count": 4524,
+      "silver_record_count": 106304,
+      "unique_clean_text_count": 95365
+    },
+    "gold_model_ready": {
+      "record_count": 106304,
+      "unassigned_split_count": 106304
+    },
+    "product_statistics": {
+      "max_reviews_per_product": 1301,
+      "mean_reviews_per_product": 144.6313,
+      "min_reviews_per_product": 1,
+      "unique_products": 735
+    },
+    "rating_distribution": [
+      {
+        "count": 3917,
+        "percentage": 3.6847,
+        "rating": 1
+      },
+      {
+        "count": 1987,
+        "percentage": 1.8692,
+        "rating": 2
+      },
+      {
+        "count": 5157,
+        "percentage": 4.8512,
+        "rating": 3
+      },
+      {
+        "count": 12325,
+        "percentage": 11.5941,
+        "rating": 4
+      },
+      {
+        "count": 82918,
+        "percentage": 78.0008,
+        "rating": 5
+      }
+    ],
+    "sentiment_distribution": {
+      "Nötr": {
+        "count": 5157,
+        "percentage": 4.8512
+      },
+      "Olumlu": {
+        "count": 95243,
+        "percentage": 89.5949
+      },
+      "Olumsuz": {
+        "count": 5904,
+        "percentage": 5.5539
+      }
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "stage": "G23 kalibrasyon karşılaştırması",
+  "fit_split": "dev",
+  "selection_split": "validation",
+  "test_partition_accessed": false,
+  "methods": {
+    "none": {
+      "dev": {
+        "ece_top_label": 0.0228,
+        "brier": 0.1159,
+        "nll": 0.2269,
+        "classwise_ece": [
+          0.0154,
+          0.0258,
+          0.0265
+        ],
+        "aurc": 0.0131,
+        "min_confidence": 0.3685,
+        "rows_sum_to_one": true,
+        "all_finite": true
+      },
+      "validation": {
+        "ece_top_label": 0.0258,
+        "brier": 0.121,
+        "nll": 0.2369,
+        "classwise_ece": [
+          0.0164,
+          0.0298,
+          0.0298
+        ],
+        "aurc": 0.0142,
+        "min_confidence": 0.349,
+        "rows_sum_to_one": true,
+        "all_finite": true,
+        "decision_change_share": 0.0,
+        "macro_f1_after": 0.6922
+      }
+    },
+    "temperature": {
+      "dev": {
+        "ece_top_label": 0.0202,
+        "brier": 0.1139,
+        "nll": 0.2229,
+        "classwise_ece": [
+          0.012,
+          0.029,
+          0.0364
+        ],
+        "aurc": 0.013,
+        "min_confidence": 0.3638,
+        "rows_sum_to_one": true,
+        "all_finite": true
+      },
+      "validation": {
+        "ece_top_label": 0.0181,
+        "brier": 0.1188,
+        "nll": 0.2313,
+        "classwise_ece": [
+          0.0137,
+          0.0324,
+          0.0398
+        ],
+        "aurc": 0.0141,
+        "min_confidence": 0.347,
+        "rows_sum_to_one": true,
+        "all_finite": true,
+        "decision_change_share": 0.0,
+        "macro_f1_after": 0.6922
+      }
+    },
+    "vector": {
+      "dev": {
+        "ece_top_label": 0.008,
+        "brier": 0.1008,
+        "nll": 0.1996,
+        "classwise_ece": [
+          0.0047,
+          0.0062,
+          0.0094
+        ],
+        "aurc": 0.0113,
+        "min_confidence": 0.3468,
+        "rows_sum_to_one": true,
+        "all_finite": true
+      },
+      "validation": {
+        "ece_top_label": 0.0105,
+        "brier": 0.103,
+        "nll": 0.203,
+        "classwise_ece": [
+          0.0061,
+          0.0069,
+          0.0098
+        ],
+        "aurc": 0.0119,
+        "min_confidence": 0.3385,
+        "rows_sum_to_one": true,
+        "all_finite": true,
+        "decision_change_share": 0.0327,
+        "macro_f1_after": 0.6561
+      }
+    },
+    "isotonic_legacy": {
+      "validation": {
+        "ece_top_label": 0.0071,
+        "aurc": 0.014,
+        "share_exact_zero": 0.00169,
+        "min_value": 0.0,
+        "distinct_values": 86,
+        "note": "Sınıf olasılığı değil; NLL/Brier tanımsız."
+      }
+    }
+  },
+  "selection_rule": "Önceden kayıtlı: en düşük validation NLL, ECE ≤ izotonik + 0,005. Belgelenmiş değişiklik: aday, dondurulmuş modelin sınıf kararlarını değiştirmemelidir (karar değişim payı = 0).",
+  "ece_rule_met": false,
+  "chosen": "temperature",
+  "calibration": {
+    "model_id": "G092-T02",
+    "model_sha256": "f35375362b6203eafacd020361fd34c75a367aa1210043f34eccf5b3e113b233",
+    "version": 2,
+    "method": "temperature",
+    "temperature": 1.149228,
+    "thresholds": {
+      "high": 0.95,
+      "medium": 0.86
+    },
+    "fitted_on": "train içi grup-ayrık dev ayrımı (7.441)",
+    "selected_on": "validation (önceden kayıtlı kural)",
+    "targets": {
+      "high_accuracy": 0.95,
+      "medium_accuracy": 0.8
+    },
+    "validation_levels": {
+      "Yüksek": {
+        "share": 0.7091,
+        "accuracy": 0.9856
+      },
+      "Orta": {
+        "share": 0.1455,
+        "accuracy": 0.9159
+      },
+      "Düşük": {
+        "share": 0.1455,
+        "accuracy": 0.6155
+      }
+    },
+    "created": "2026-12-12T18:27:14",
+    "note": "Olasılıklar kalibre edilmiş sınıf olasılıklarıdır; güven = en olası sınıfın kalibre olasılığı. Test kümesinde değerlendirilmemiştir."
+  },
+  "validation_levels": {
+    "Yüksek": {
+      "share": 0.7091,
+      "accuracy": 0.9856
+    },
+    "Orta": {
+      "share": 0.1455,
+      "accuracy": 0.9159
+    },
+    "Düşük": {
+      "share": 0.1455,
+      "accuracy": 0.6155
+    }
+  },
+  "validation_reliability_bins": [
+    {
+      "bin": [
+        0.3,
+        0.4
+      ],
+      "n": 8,
+      "mean_confidence": 0.379,
+      "accuracy": 0.375
+    },
+    {
+      "bin": [
+        0.4,
+        0.5
+      ],
+      "n": 114,
+      "mean_confidence": 0.4732,
+      "accuracy": 0.3333
+    },
+    {
+      "bin": [
+        0.5,
+        0.6
+      ],
+      "n": 357,
+      "mean_confidence": 0.5512,
+      "accuracy": 0.4874
+    },
+    {
+      "bin": [
+        0.6,
+        0.7
+      ],
+      "n": 404,
+      "mean_confidence": 0.6532,
+      "accuracy": 0.5074
+    },
+    {
+      "bin": [
+        0.7,
+        0.8
+      ],
+      "n": 728,
+      "mean_confidence": 0.75,
+      "accuracy": 0.6346
+    },
+    {
+      "bin": [
+        0.8,
+        0.9
+      ],
+      "n": 1456,
+      "mean_confidence": 0.8577,
+      "accuracy": 0.8304
+    },
+    {
+      "bin": [
+        0.9,
+        1.0
+      ],
+      "n": 12882,
+      "mean_confidence": 0.9745,
+      "accuracy": 0.9787
+    }
+  ],
+  "root_cause_zero_reliability": "G09.2'deki izotonik regresyon, *en yüksek softmax olasılığını* \"tahmin\ndoğru mu\" ikili değişkenine eşliyordu. Dev ayrımında en yüksek olasılığı en düşük olan az sayıdaki örneğin hepsi\nyanlış olduğu için izotonik fonksiyonun ilk basamağı 0'a oturdu. Bu, örneklem seyrekliğinden gelen ve üç sınıflı bir\nproblemde anlamsız bir değerdir (en olası sınıfın doğruluk olasılığı pratikte 1/3'ün altına düşmez). Ayrıca çıktı bir\nsınıf olasılık dağılımı değildi.",
+  "original_test_ece_note": "final_test_evaluation.json içindeki test ECE değerleri (0,0297 → 0,0123) eski izotonik güvenilirliğe aittir; yeni kalibrasyon test kümesinde değerlendirilmemiştir."
+}

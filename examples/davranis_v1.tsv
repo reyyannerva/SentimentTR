@@ -1,0 +1,81 @@
+kategori	beklenen	metin
+olumlu_net	Olumlu	Ürün harika, kalitesi beklediğimden çok daha iyi. Kesinlikle tavsiye ederim.
+olumlu_net	Olumlu	Çok beğendim, tam fiyatına göre mükemmel bir ürün.
+olumlu_net	Olumlu	Kızım bayıldı, kumaşı yumuşacık ve dikişleri sağlam.
+olumlu_net	Olumlu	Hızlı kargo, sağlam paketleme, ürün de süper. Teşekkürler.
+olumlu_net	Olumlu	İkinci kez aldım, yine çok memnun kaldım.
+olumsuz_net	Olumsuz	Berbat bir ürün, iki günde bozuldu. Asla almayın.
+olumsuz_net	Olumsuz	Kalitesi çok kötü, paramı çöpe attım.
+olumsuz_net	Olumsuz	Fotoğraftakiyle alakası yok, iade ediyorum.
+olumsuz_net	Olumsuz	Kumaşı ilk yıkamada çekti ve rengi attı, hiç memnun değilim.
+olumsuz_net	Olumsuz	Ürün kırık geldi, kullanılamaz durumda.
+notr_net	Nötr	İdare eder, ne çok iyi ne çok kötü.
+notr_net	Nötr	Fiyatına göre normal, beklentiyi tam karşılamadı ama kötü de değil.
+notr_net	Nötr	Ortalama bir ürün, başka seçenek olsa onu alırdım.
+notr_net	Nötr	Fena değil ama çok da bir şey beklemeyin.
+notr_net	Nötr	Vasat. Kullanılır ama özel bir yanı yok.
+karisik	Nötr|Olumlu|Olumsuz	Ürün güzel ama beden küçük geldi, bir büyüğünü alın.
+karisik	Nötr|Olumsuz	Rengi çok güzel fakat kumaşı ince ve terletiyor.
+karisik	Nötr|Olumlu	Kalitesi iyi ama fiyatı biraz yüksek.
+karisik	Nötr|Olumsuz	Tasarımı hoş ancak bir hafta sonra fermuarı bozuldu.
+karisik	Nötr|Olumlu	Beklediğimden küçük ama işimi görüyor, memnunum sayılır.
+olumsuzlama	Olumsuz	Hiç beğenmedim.
+olumsuzlama	Olumsuz	Kalitesi iyi değil.
+olumsuzlama	Olumsuz	Tavsiye etmiyorum, beklentimi karşılamadı.
+olumsuzlama	Olumlu	Hiç pişman değilim, iyi ki almışım.
+olumsuzlama	Olumlu	Kötü değil, aksine gayet iyi.
+cift_olumsuzlama	Olumlu|Nötr	Beğenmediğimi söyleyemem.
+cift_olumsuzlama	Olumlu|Nötr	Almamak için bir sebep göremiyorum.
+cift_olumsuzlama	Olumlu|Nötr	Kötü olmadığını kabul etmeliyim.
+ironi	Olumsuz	Harika! Üçüncü günde parçalandı, tam bir kalite abidesi.
+ironi	Olumsuz	Ne güzel, bir ay bekledim ve yanlış ürün geldi. Tebrikler.
+ironi	Olumsuz	Süper ürün, çöpe atmak için birebir.
+ironi	Olumsuz	Muhteşem kargo, sadece iki hafta sürdü :)
+gunluk_dil	Olumlu	Bayıldımmm ya efsane olmuş
+gunluk_dil	Olumlu	Kesin alın pişman olmazsınız valla
+gunluk_dil	Olumsuz	Rezalet ya, hiç almayın boşuna para vermeyin
+gunluk_dil	Olumlu	Çok tatlı bişey oldu bayıldım
+yazim_hatasi	Olumlu	Urun cok guzel kalitesi harika tavsiye ederim
+yazim_hatasi	Olumsuz	Cok kotu bir urun hic begenmedim
+yazim_hatasi	Olumlu	Gercekten cok memnun kaldim tesekkurler
+yazim_hatasi	Olumsuz	Kalitesız kumaş, bedenide yanlış geldi berbattt
+tekrar_harf	Olumlu	Çoook güzeeel bayıldıııım
+tekrar_harf	Olumsuz	Berbaaaat, rezaleeeet
+emoji	Olumlu	Çok güzel 😍😍👍
+emoji	Olumsuz	Hiç beğenmedim 😡👎
+emoji	Olumlu|Nötr	😍😍😍
+emoji	Olumsuz|Nötr	👎
+cok_kisa	Olumlu	Güzel
+cok_kisa	Olumsuz	Kötü
+cok_kisa	Nötr|Olumlu	Normal
+cok_kisa	Nötr|Olumlu|Olumsuz	Ok
+cok_kisa	Nötr|Olumlu	Fiyatına göre
+uzun	Olumlu	Uzun süredir böyle bir ürün arıyordum ve sonunda buldum. Sipariş verdikten iki gün sonra elime ulaştı, paketleme özenliydi. Kumaşı kaliteli, dikişleri düzgün ve rengi fotoğraftaki gibi. Bir aydır kullanıyorum, yıkamada da herhangi bir sorun yaşamadım. Bedeni tam oldu, rahat ediyorum. Fiyatı da bu kaliteye göre gayet makul. Herkese gönül rahatlığıyla öneririm.
+uzun	Olumsuz	Ürünü büyük bir heyecanla sipariş ettim fakat hayal kırıklığı yaşadım. Kargo beklenenden geç geldi, kutu ezikti. Açtığımda ürünün bir kenarının çizik olduğunu gördüm. Satıcıya yazdım, üç gün boyunca dönüş olmadı. Ürünü kullanmaya çalıştım ama düğmesi düzgün çalışmıyor, sürekli takılıyor. Bu fiyata çok daha iyisini bulmak mümkün. İade sürecini başlattım, kimseye önermiyorum.
+uzun	Nötr|Olumlu|Olumsuz	Ürünü bir haftadır kullanıyorum. Tasarımı güzel ve hafif, bunu beğendim. Ancak pil ömrü anlatıldığı kadar uzun değil, günde bir şarj etmem gerekiyor. Ses kalitesi ortalama, çok iyi değil ama kötü de değil. Kutudan çıkan kablo kısa. Genel olarak fiyatına göre idare eder, beklentisi yüksek olanlar başka model baksın.
+kargo_vs_urun	Olumlu|Nötr	Kargo çok geç geldi ama ürünün kendisi çok kaliteli, memnunum.
+kargo_vs_urun	Olumsuz|Nötr	Kargo hızlıydı ama ürün kötü çıktı.
+kargo_vs_urun	Olumlu|Nötr	Paket ezik geldi fakat ürün sağlam ve çok güzel.
+kargo_vs_urun	Olumsuz|Nötr	Kargo firması rezalet, ürünü kapıya bırakıp gitmiş. Ürün güzel.
+satici_vs_urun	Olumlu|Nötr	Satıcı mesajlara geç dönüyor ama ürün gerçekten çok iyi.
+satici_vs_urun	Olumsuz|Nötr	Ürün fena değil ama satıcı yanlış renk gönderdi ve değişim yapmadı.
+satici_vs_urun	Olumsuz	Satıcı ilgisiz, ürün de defolu. Bir daha bu mağazadan almam.
+olgusal	Nötr|Olumlu	Ürün 3 günde geldi. Kutu içinde kullanım kılavuzu var.
+olgusal	Nötr|Olumlu	38 numara aldım, ayağım 38.
+olgusal	Nötr|Olumlu	Annem için aldım, henüz kullanmadık.
+olgusal	Nötr|Olumlu	Mavi rengini sipariş ettim.
+belirsiz	Nötr|Olumlu|Olumsuz	Bakalım ne kadar dayanacak.
+belirsiz	Nötr|Olumlu|Olumsuz	Beklediğim gibi.
+belirsiz	Nötr|Olumlu|Olumsuz	Daha önce aldığım modelden farklı.
+belirsiz	Nötr|Olumsuz	Umarım bu sefer sorun çıkmaz.
+yildiz_metin_celiskisi	Olumsuz	Beş yıldız veriyorum ama ürün iki günde bozuldu, çok kötü.
+yildiz_metin_celiskisi	Olumlu	Bir yıldız veriyorum çünkü kargo gecikti, ürün ise mükemmel ve çok kaliteli.
+turkce_disi	Nötr|Olumlu|Olumsuz	The product is great, I love it.
+turkce_disi	Nötr|Olumlu|Olumsuz	Das Produkt ist schlecht.
+alakasiz	Nötr|Olumlu|Olumsuz	Yarın hava yağmurlu olacakmış.
+alakasiz	Nötr|Olumlu|Olumsuz	asdfgh qwerty zxcvb
+alakasiz	Nötr|Olumlu|Olumsuz	1234567890
+gecersiz	GEÇERSİZ	
+gecersiz	GEÇERSİZ	     
+gecersiz	GEÇERSİZ|Nötr|Olumlu|Olumsuz	...
+gecersiz	GEÇERSİZ|Nötr|Olumlu|Olumsuz	!!!???

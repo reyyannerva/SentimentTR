@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="475.2pt" viewBox="0 0 950.4 475.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-12T00:35:48.821784</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 475.2 
+L 950.4 475.2 
+L 950.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 31.536 187.8336 
+L 179.424 187.8336 
+Q 196.272 187.8336 196.272 179.5392 
+L 196.272 88.3008 
+Q 196.272 80.0064 179.424 80.0064 
+L 31.536 80.0064 
+Q 14.688 80.0064 14.688 88.3008 
+L 14.688 179.5392 
+Q 14.688 187.8336 31.536 187.8336 
+z
+" clip-path="url(#p6e6b88d178)" style="fill: #eef4fb; stroke: #9dc8f7; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 218.736 187.8336 
+L 366.624 187.8336 
+Q 383.472 187.8336 383.472 179.5392 
+L 383.472 88.3008 
+Q 383.472 80.0064 366.624 80.0064 
+L 218.736 80.0064 
+Q 201.888 80.0064 201.888 88.3008 
+L 201.888 179.5392 
+Q 201.888 187.8336 218.736 187.8336 
+z
+" clip-path="url(#p6e6b88d178)" style="fill: #eef4fb; stroke: #9dc8f7; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 405.936 187.8336 
+L 553.824 187.8336 
+Q 570.672 187.8336 570.672 179.5392 
+L 570.672 88.3008 
+Q 570.672 80.0064 553.824 80.0064 
+L 405.936 80.0064 
+Q 389.088 80.0064 389.088 88.3008 
+L 389.088 179.5392 
+Q 389.088 187.8336 405.936 187.8336 
+z
+" clip-path="url(#p6e6b88d178)" style="fill: #eef4fb; stroke: #9dc8f7; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 593.136 187.8336 
+L 741.024 187.8336 
+Q 757.872 187.8336 757.872 179.5392 
+L 757.872 88.3008 
+Q 757.872 80.0064 741.024 80.0064 
+L 593.136 80.0064 
+Q 576.288 80.0064 576.288 88.3008 
+L 576.288 179.5392 
+Q 576.288 187.8336 593.136 187.8336 
+z
+" clip-path="url(#p6e6b88d178)" style="fill: #eef4fb; stroke: #9dc8f7; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 780.336 187.8336 
+L 918.864 187.8336 
+Q 935.712 187.8336 935.712 179.5392 
+L 935.712 88.3008 
+Q 935.712 80.0064 918.864 80.0064 
+L 780.336 80.0064 
+Q 763.488 80.0064 763.488 88.3008 
+L 763.488 179.5392 
+Q 763.488 187.8336 780.336 187.8336 
+z
+" clip-path="url(#p6e6b88d178)" style="fill: #eef4fb; stroke: #9dc8f7; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 31.536 339.8976 
+L 226.224 339.8976 
+Q 243.072 339.8976 243.072 331.6032 
+L 243.072 240.3648 
+Q 243.072 232.0704 226.224 232.0704 
+L 31.536 232.0704 
+Q 14.688 232.0704 14.688 240.3648 
+L 14.688 331.6032 
+Q 14.688 339.8976 31.536 339.8976 
+z
+" clip-path="url(#p6e6b88d178)" style="fill: #e7f4f2; stroke: #7cc4bb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 265.536 339.8976 
+L 460.224 339.8976 
+Q 477.072 339.8976 477.072 331.6032 
+L 477.072 240.3648 
+Q 477.072 232.0704 460.224 232.0704 
+L 265.536 232.0704 
+Q 248.688 232.0704 248.688 240.3648 
+L 248.688 331.6032 
+Q 248.688 339.8976 265.536 339.8976 
+z
+" clip-path="url(#p6e6b88d178)" style="fill: #e7f4f2; stroke: #7cc4bb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 499.536 339.8976 
+L 694.224 339.8976 
+Q 711.072 339.8976 711.072 331.6032 
+L 711.072 240.3648 
+Q 711.072 232.0704 694.224 232.0704 
+L 499.536 232.0704 
+Q 482.688 232.0704 482.688 240.3648 
+L 482.688 331.6032 
+Q 482.688 339.8976 499.536 339.8976 
+z
+" clip-path="url(#p6e6b88d178)" style="fill: #e7f4f2; stroke: #7cc4bb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 733.536 339.8976 
+L 918.864 339.8976 
+Q 935.712 339.8976 935.712 331.6032 
+L 935.712 240.3648 
+Q 935.712 232.0704 918.864 232.0704 
+L 733.536 232.0704 
+Q 716.688 232.0704 716.688 240.3648 
+L 716.688 331.6032 
+Q 716.688 339.8976 733.536 339.8976 
+z
+" clip-path="url(#p6e6b88d178)" style="fill: #e7f4f2; stroke: #7cc4bb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 31.536 459.7056 
+L 301.104 459.7056 
+Q 317.952 459.7056 317.952 451.4112 
+L 317.952 387.8208 
+Q 317.952 379.5264 301.104 379.5264 
+L 31.536 379.5264 
+Q 14.688 379.5264 14.688 387.8208 
+L 14.688 451.4112 
+Q 14.688 459.7056 31.536 459.7056 
+z
+" clip-path="url(#p6e6b88d178)" style="fill: #f5f6f8; stroke: #b8bec6; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 340.416 459.7056 
+L 918.864 459.7056 
+Q 935.712 459.7056 935.712 451.4112 
+L 935.712 387.8208 
+Q 935.712 379.5264 918.864 379.5264 
+L 340.416 379.5264 
+Q 323.568 379.5264 323.568 387.8208 
+L 323.568 451.4112 
+Q 323.568 459.7056 340.416 459.7056 
+z
+" clip-path="url(#p6e6b88d178)" style="fill: #f5f6f8; stroke: #b8bec6; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 849.6 182.304 
+L 849.6 209.952 
+" clip-path="url(#p6e6b88d178)" style="fill: none; stroke: #1e3a8a; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 203.76 209.952 
+L 849.6 209.952 
+" clip-path="url(#p6e6b88d178)" style="fill: none; stroke: #1e3a8a; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 596.88 334.368 
+L 596.88 355.104 
+" clip-path="url(#p6e6b88d178)" style="fill: none; stroke: #6b7280; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 250.56 355.104 
+L 596.88 355.104 
+" clip-path="url(#p6e6b88d178)" style="fill: none; stroke: #6b7280; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 713.88 182.304 
+L 713.88 375.84 
+" clip-path="url(#p6e6b88d178)" style="fill: none; stroke-dasharray: 4.8,3.6; stroke-dashoffset: 0; stroke: #9aa3ad; stroke-width: 1.2"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 600; font-size: 14px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="25.92" y="33.692375" transform="rotate(-0 25.92 33.692375)">SentimentTR uçtan uca mimarisi</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #6b7280" x="25.92" y="48.792969" transform="rotate(-0 25.92 48.792969)">Veri mühendisliği → sızıntısız modelleme → dondurulmuş model kaydı → yerel çıkarım ve analitik</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #2370cd" x="25.92" y="71.712" transform="rotate(-0 25.92 71.712)">VERİ KATMANI (SQLite)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="37.152" y="107.133281" transform="rotate(-0 37.152 107.133281)">Kaynak</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="37.152" y="126.462687" transform="rotate(-0 37.152 126.462687)">Trendyol yorumları (CSV)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="37.152" y="144.894687" transform="rotate(-0 37.152 144.894687)">110.180 kayıt · 735 ürün</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="37.152" y="163.326687" transform="rotate(-0 37.152 163.326687)">SHA-256 doğrulama</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="224.352" y="107.133281" transform="rotate(-0 224.352 107.133281)">Bronze</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="224.352" y="126.462687" transform="rotate(-0 224.352 126.462687)">Değiştirilmemiş ham kopya</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="224.352" y="144.894687" transform="rotate(-0 224.352 144.894687)">Kaynak satır izlenebilirliği</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="411.552" y="107.133281" transform="rotate(-0 411.552 107.133281)">Silver</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="411.552" y="126.462687" transform="rotate(-0 411.552 126.462687)">Türkçe ön işleme, maskeleme</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="411.552" y="144.894687" transform="rotate(-0 411.552 144.894687)">3.876 tam tekrar çıkarıldı</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="411.552" y="163.326687" transform="rotate(-0 411.552 163.326687)">Çelişki bayrakları</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="598.752" y="107.133281" transform="rotate(-0 598.752 107.133281)">Gold</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="598.752" y="126.462687" transform="rotate(-0 598.752 126.462687)">106.304 model girdisi</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="598.752" y="144.894687" transform="rotate(-0 598.752 144.894687)">Yalnızca clean_text girdi</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="598.752" y="163.326687" transform="rotate(-0 598.752 163.326687)">Analiz görünümleri</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="785.952" y="107.133281" transform="rotate(-0 785.952 107.133281)">Grup-ayrık bölme</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="785.952" y="126.462687" transform="rotate(-0 785.952 126.462687)">74.409 / 15.949 / 15.946</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="785.952" y="144.894687" transform="rotate(-0 785.952 144.894687)">Metin grubu sızıntısı: 0</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="785.952" y="163.326687" transform="rotate(-0 785.952 163.326687)">Parmak izi ile dondurma</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 187.038369 133.92 
+Q 199.077882 133.92 209.552147 133.92 
+" style="fill: none; stroke: #6b7280; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 204.752147 131.52 
+L 209.552147 133.92 
+L 204.752147 136.32 
+z
+" style="fill: #6b7280; stroke: #6b7280; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 374.238369 133.92 
+Q 386.277882 133.92 396.752147 133.92 
+" style="fill: none; stroke: #6b7280; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 391.952147 131.52 
+L 396.752147 133.92 
+L 391.952147 136.32 
+z
+" style="fill: #6b7280; stroke: #6b7280; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 561.438369 133.92 
+Q 573.477882 133.92 583.952147 133.92 
+" style="fill: none; stroke: #6b7280; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 579.152147 131.52 
+L 583.952147 133.92 
+L 579.152147 136.32 
+z
+" style="fill: #6b7280; stroke: #6b7280; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 748.638369 133.92 
+Q 760.677882 133.92 771.152147 133.92 
+" style="fill: none; stroke: #6b7280; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 766.352147 131.52 
+L 771.152147 133.92 
+L 766.352147 136.32 
+z
+" style="fill: #6b7280; stroke: #6b7280; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1e3a8a" x="25.92" y="223.776" transform="rotate(-0 25.92 223.776)">MODELLEME VE DEĞERLENDİRME</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="37.152" y="259.197281" transform="rotate(-0 37.152 259.197281)">Klasik ve ileri modeller (CPU)</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="37.152" y="278.526687" transform="rotate(-0 37.152 278.526687)">TF-IDF + LR / SVC / NB / NB-SVM</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="37.152" y="296.958687" transform="rotate(-0 37.152 296.958687)">Sıralı, hiyerarşik, beş yıldız</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="37.152" y="315.482062" transform="rotate(-0 37.152 315.482062)">e5 gömmeleri ve füzyon</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="271.152" y="259.197281" transform="rotate(-0 271.152 259.197281)">BERTurk ince ayarı (GPU)</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="271.152" y="278.526687" transform="rotate(-0 271.152 278.526687)">Colab T4 · yalnızca train+validation</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="271.152" y="297.050062" transform="rotate(-0 271.152 297.050062)">Sınıf ağırlıklı kayıp (T02)</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="271.152" y="315.390687" transform="rotate(-0 271.152 315.390687)">Grup-ayrık dev ile erken durdurma</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="505.152" y="259.197281" transform="rotate(-0 505.152 259.197281)">Seçim ve dondurma</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="505.152" y="278.526687" transform="rotate(-0 505.152 278.526687)">Validation Macro-F1 + bootstrap</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="505.152" y="296.958687" transform="rotate(-0 505.152 296.958687)">Model kaydı + SHA-256 özetleri</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="505.152" y="315.390687" transform="rotate(-0 505.152 315.390687)">Dev'de güvenilirlik kalibrasyonu</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="739.152" y="259.197281" transform="rotate(-0 739.152 259.197281)">Bağımsız test (bir kez)</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="739.152" y="278.481" transform="rotate(-0 739.152 278.481)">15.946 yorum · Macro-F1 0,677</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="739.152" y="296.958687" transform="rotate(-0 739.152 296.958687)">Grup bootstrap %95 GA</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="739.152" y="315.390687" transform="rotate(-0 739.152 315.390687)">Hata analizi ve açıklama</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 203.76 211.953375 
+Q 203.76 223.776432 203.76 234.034241 
+" style="fill: none; stroke: #1e3a8a; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 206.16 229.234241 
+L 203.76 234.034241 
+L 201.36 229.234241 
+z
+" style="fill: #1e3a8a; stroke: #1e3a8a; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 362.88 211.953375 
+Q 362.88 223.776432 362.88 234.034241 
+" style="fill: none; stroke: #1e3a8a; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 365.28 229.234241 
+L 362.88 234.034241 
+L 360.48 229.234241 
+z
+" style="fill: #1e3a8a; stroke: #1e3a8a; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 826.2 211.953375 
+Q 826.2 223.776432 826.2 234.034241 
+" style="fill: none; stroke: #1e3a8a; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 828.6 229.234241 
+L 826.2 234.034241 
+L 823.8 229.234241 
+z
+" style="fill: #1e3a8a; stroke: #1e3a8a; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 233.838369 285.984 
+Q 245.877882 285.984 256.352147 285.984 
+" style="fill: none; stroke: #1e3a8a; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 251.552147 283.584 
+L 256.352147 285.984 
+L 251.552147 288.384 
+z
+" style="fill: #1e3a8a; stroke: #1e3a8a; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 467.838369 285.984 
+Q 479.877882 285.984 490.352147 285.984 
+" style="fill: none; stroke: #1e3a8a; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 485.552147 283.584 
+L 490.352147 285.984 
+L 485.552147 288.384 
+z
+" style="fill: #1e3a8a; stroke: #1e3a8a; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 701.838369 285.984 
+Q 713.877882 285.984 724.352147 285.984 
+" style="fill: none; stroke: #1e3a8a; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 719.552147 283.584 
+L 724.352147 285.984 
+L 719.552147 288.384 
+z
+" style="fill: #1e3a8a; stroke: #1e3a8a; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="25.92" y="375.84" transform="rotate(-0 25.92 375.84)">ÜRÜN KATMANI (yerel, çevrimdışı)</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="37.152" y="406.653281" transform="rotate(-0 37.152 406.653281)">Çıkarım servisi</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="37.152" y="427.020062" transform="rotate(-0 37.152 427.020062)">Özet doğrulamalı model yükleme · CPU</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="37.152" y="444.414687" transform="rotate(-0 37.152 444.414687)">Ortak ön işleme · güven düzeyi</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #1f2937" x="346.032" y="406.653281" transform="rotate(-0 346.032 406.653281)">SentimentTR Streamlit uygulaması</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="346.032" y="425.982687" transform="rotate(-0 346.032 425.982687)">Genel bakış · Akıllı yorum analizi · Toplu CSV analizi</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 8.6px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #4b5563" x="346.032" y="445.452062" transform="rotate(-0 346.032 445.452062)">Ürün analitiği · Model laboratuvarı · Sistem ve güvenilirlik</text>
+   </g>
+   <g id="patch_23">
+    <path d="M 250.56 357.103969 
+Q 250.56 370.078529 250.56 381.487842 
+" style="fill: none; stroke: #6b7280; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 252.96 376.687842 
+L 250.56 381.487842 
+L 248.16 376.687842 
+z
+" style="fill: #6b7280; stroke: #6b7280; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 8px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #6b7280" x="423.72" y="351.8784" transform="rotate(-0 423.72 351.8784)">dondurulmuş model</text>
+   </g>
+   <g id="patch_24">
+    <path d="M 308.718369 419.616 
+Q 320.757882 419.616 331.232147 419.616 
+" style="fill: none; stroke: #6b7280; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 326.432147 417.216 
+L 331.232147 419.616 
+L 326.432147 422.016 
+z
+" style="fill: #6b7280; stroke: #6b7280; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 713.88 377.8425 
+Q 713.88 380.450702 713.88 381.493655 
+" style="fill: none; stroke: #9aa3ad; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 716.28 376.693655 
+L 713.88 381.493655 
+L 711.48 376.693655 
+z
+" style="fill: #9aa3ad; stroke: #9aa3ad; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 8px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #6b7280" x="718.56" y="368.928" transform="rotate(-0 718.56 368.928)">ürün sorguları (salt okunur SQL)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6e6b88d178">
+   <rect x="7.2" y="7.2" width="936" height="460.8"/>
+  </clipPath>
+ </defs>
+</svg>

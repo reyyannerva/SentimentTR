@@ -1,0 +1,157 @@
+{
+  "algorithm": "StratifiedGroupKFold, 20 kat; 14/3/3 katı train/validation/test olarak birleştirme",
+  "assignment_fingerprint": "4aa0b26ace49a6302b1837cd9b7bd46579a6a6fc4d61797593b238081a7f7aaa",
+  "candidate_search": {
+    "allocation_candidates_evaluated": 512,
+    "candidate_score": 0.04837757,
+    "folds_combined": {
+      "test": 3,
+      "train": 14,
+      "validation": 3
+    },
+    "random_seed": 42,
+    "selected_candidate_index": 427,
+    "splitter": "sklearn.model_selection.StratifiedGroupKFold",
+    "stratified_group_folds": 20
+  },
+  "class_counts": {
+    "Nötr": 5157,
+    "Olumlu": 95243,
+    "Olumsuz": 5904
+  },
+  "database_validation": {
+    "complete_gold_assignments": 106304,
+    "foreign_key_errors": 0,
+    "integrity_check": "ok",
+    "schema_version": 2
+  },
+  "dataset_fingerprint": "9fc45bc30727cb7b43bf98ac73cf53d513392591d2e0095e68d1bf9da487b2d4",
+  "execution_seconds": 72.594,
+  "group_key": "text_group_id",
+  "leakage_checks": {
+    "all_classes_present_in_all_partitions": true,
+    "complete_record_union": true,
+    "labels_and_conflict_flags_preserved": true,
+    "no_clean_text_overlap": true,
+    "no_missing_or_invalid_split": true,
+    "no_review_id_overlap": true,
+    "no_source_row_id_overlap": true,
+    "no_text_group_id_overlap": true
+  },
+  "limitations": [
+    "Aynı clean_text/text_group_id gruplarının bölümler arası sızıntısı engellendi.",
+    "Anlamsal/yakın kopyalar bu işlemde aranmadı.",
+    "G05 ETL veritabanını yeniden kurduğu için split atamalarını sıfırlar; G05 sonrası G06 yeniden çalıştırılmalıdır.",
+    "G07 ve sonraki eğitim komutları require_complete_splits korumasını çağırmalıdır."
+  ],
+  "mixed_label_groups_stratified_by_actual_record_class_counts": true,
+  "partitions": {
+    "test": {
+      "class_counts": {
+        "Nötr": 773,
+        "Olumlu": 14287,
+        "Olumsuz": 886
+      },
+      "class_deviation_from_full_percentage_points": {
+        "Nötr": 0.0036,
+        "Olumlu": 0.0012,
+        "Olumsuz": 0.0024
+      },
+      "class_percentages": {
+        "Nötr": 4.8476,
+        "Olumlu": 89.5961,
+        "Olumsuz": 5.5563
+      },
+      "percentage": 15.0004,
+      "rating_conflict_group_count": 153,
+      "rating_conflict_record_count": 1338,
+      "record_count": 15946,
+      "sentiment_conflict_group_count": 48,
+      "sentiment_conflict_record_count": 659,
+      "sentiment_conflict_records_by_class": {
+        "Nötr": 94,
+        "Olumlu": 547,
+        "Olumsuz": 18
+      },
+      "target_percentage": 15.0,
+      "target_size_deviation_percentage_points": 0.0004,
+      "unique_text_group_count": 14285
+    },
+    "train": {
+      "class_counts": {
+        "Nötr": 3610,
+        "Olumlu": 66668,
+        "Olumsuz": 4131
+      },
+      "class_deviation_from_full_percentage_points": {
+        "Nötr": 0.0004,
+        "Olumlu": 0.0018,
+        "Olumsuz": 0.0021
+      },
+      "class_percentages": {
+        "Nötr": 4.8516,
+        "Olumlu": 89.5967,
+        "Olumsuz": 5.5517
+      },
+      "percentage": 69.9964,
+      "rating_conflict_group_count": 685,
+      "rating_conflict_record_count": 5976,
+      "record_count": 74409,
+      "sentiment_conflict_group_count": 215,
+      "sentiment_conflict_record_count": 3179,
+      "sentiment_conflict_records_by_class": {
+        "Nötr": 287,
+        "Olumlu": 2822,
+        "Olumsuz": 70
+      },
+      "target_percentage": 70.0,
+      "target_size_deviation_percentage_points": 0.0036,
+      "unique_text_group_count": 66786
+    },
+    "validation": {
+      "class_counts": {
+        "Nötr": 774,
+        "Olumlu": 14288,
+        "Olumsuz": 887
+      },
+      "class_deviation_from_full_percentage_points": {
+        "Nötr": 0.0018,
+        "Olumlu": 0.0094,
+        "Olumsuz": 0.0076
+      },
+      "class_percentages": {
+        "Nötr": 4.853,
+        "Olumlu": 89.5856,
+        "Olumsuz": 5.5615
+      },
+      "percentage": 15.0032,
+      "rating_conflict_group_count": 149,
+      "rating_conflict_record_count": 1302,
+      "record_count": 15949,
+      "sentiment_conflict_group_count": 47,
+      "sentiment_conflict_record_count": 686,
+      "sentiment_conflict_records_by_class": {
+        "Nötr": 83,
+        "Olumlu": 581,
+        "Olumsuz": 22
+      },
+      "target_percentage": 15.0,
+      "target_size_deviation_percentage_points": 0.0032,
+      "unique_text_group_count": 14294
+    }
+  },
+  "pipeline": "SentimentTR leakage-safe stratified group split",
+  "quality_targets": {
+    "partition_size_deviation_below_0_5_pp": true,
+    "per_class_deviation_below_0_5_pp": true
+  },
+  "random_seed": 42,
+  "record_count": 106304,
+  "report_schema_version": 1,
+  "split_version": 1,
+  "target_fractions": {
+    "test": 0.15,
+    "train": 0.7,
+    "validation": 0.15
+  }
+}

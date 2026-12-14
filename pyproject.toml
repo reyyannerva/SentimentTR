@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentimenttr"
+version = "0.1.0"
+description = "Turkish product review sentiment analysis with NLP, machine learning, and a reproducible data engineering pipeline."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --basetemp=.tmp/pytest"
+markers = [
+    "devenv: geliştirme makinesinin kimliğini denetler (proje .venv, sentimenttr çekirdeği); temiz ortamda -m \"not devenv\"",
+]
+
+[tool.setuptools.package-data]
+sentimenttr = ["resources/*.json"]

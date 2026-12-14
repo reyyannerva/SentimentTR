@@ -1,0 +1,215 @@
+{
+ "sayım_uzlaşması": {
+  "ham_bronze": 110180,
+  "silver": 106304,
+  "tam_satır_kopyası_çıkarılan": 3876,
+  "diğer_çıkarılan": 0,
+  "bu_incelemede_train+val": 90358,
+  "uzlaşma_tamam": true
+ },
+ "etl_bilgi_kaybı": {
+  "büyük_harf_içeren_ham_kayıt_payı": 0.5676,
+  "TAMAMI_BÜYÜK_sözcük_içeren_pay": 0.0076,
+  "html_varlık_kaydı": 43,
+  "html_etiket_kaydı": 0,
+  "url_kaydı": 0,
+  "U+FFFD_bozuk_karakter_kaydı": 1,
+  "not": "clean_text küçük harfe çevrilir; harf korunmuş görünüm (cased_masked) G37'den beri araştırmada mevcuttur."
+ },
+ "sınıf_başına_olgu_yaygınlığı": {
+  "olumsuzlama_sözcük": {
+   "Olumsuz": 0.2824,
+   "Nötr": 0.1802,
+   "Olumlu": 0.0559
+  },
+  "olumsuzlama_eki": {
+   "Olumsuz": 0.4273,
+   "Nötr": 0.2901,
+   "Olumlu": 0.1376
+  },
+  "karşıtlık_bağlacı": {
+   "Olumsuz": 0.1909,
+   "Nötr": 0.3353,
+   "Olumlu": 0.1099
+  },
+  "ne_ne_yapısı": {
+   "Olumsuz": 0.0066,
+   "Nötr": 0.0014,
+   "Olumlu": 0.0018
+  },
+  "koşul": {
+   "Olumsuz": 0.0939,
+   "Nötr": 0.0803,
+   "Olumlu": 0.0487
+  },
+  "emoji": {
+   "Olumsuz": 0.0311,
+   "Nötr": 0.0262,
+   "Olumlu": 0.0892
+  },
+  "ünlem_2+": {
+   "Olumsuz": 0.0072,
+   "Nötr": 0.0009,
+   "Olumlu": 0.0007
+  },
+  "soru": {
+   "Olumsuz": 0.0153,
+   "Nötr": 0.0034,
+   "Olumlu": 0.0007
+  },
+  "harf_tekrarı": {
+   "Olumsuz": 0.0132,
+   "Nötr": 0.0094,
+   "Olumlu": 0.0242
+  },
+  "yalnız_rakam/simge": {
+   "Olumsuz": 0.0012,
+   "Nötr": 0.0005,
+   "Olumlu": 0.0011
+  },
+  "türkçe_karaktersiz_3+sözcük": {
+   "Olumsuz": 0.0524,
+   "Nötr": 0.0691,
+   "Olumlu": 0.0558
+  },
+  "çok_kısa_≤2sözcük": {
+   "Olumsuz": 0.0578,
+   "Nötr": 0.0839,
+   "Olumlu": 0.089
+  },
+  "latin_dışı/İngilizce_ipucu": {
+   "Olumsuz": 0.001,
+   "Nötr": 0.0014,
+   "Olumlu": 0.0006
+  },
+  "yön:kargo_teslimat": {
+   "Olumsuz": 0.0544,
+   "Nötr": 0.0438,
+   "Olumlu": 0.0655
+  },
+  "yön:paketleme": {
+   "Olumsuz": 0.0624,
+   "Nötr": 0.0607,
+   "Olumlu": 0.0721
+  },
+  "yön:satıcı": {
+   "Olumsuz": 0.0385,
+   "Nötr": 0.0144,
+   "Olumlu": 0.0208
+  },
+  "yön:fiyat": {
+   "Olumsuz": 0.0407,
+   "Nötr": 0.075,
+   "Olumlu": 0.0893
+  },
+  "yön:kalite": {
+   "Olumsuz": 0.1347,
+   "Nötr": 0.1362,
+   "Olumlu": 0.1273
+  },
+  "yön:beden_boyut": {
+   "Olumsuz": 0.1945,
+   "Nötr": 0.2144,
+   "Olumlu": 0.1242
+  }
+ },
+ "uzunluk_kovası_sınıf_içi_dağılım": {
+  "Nötr": {
+   "1–2": 0.0839,
+   "3–5": 0.2673,
+   "6–10": 0.2897,
+   "11–20": 0.2354,
+   "21–40": 0.1024,
+   "41+": 0.0212
+  },
+  "Olumlu": {
+   "1–2": 0.089,
+   "3–5": 0.2959,
+   "6–10": 0.2859,
+   "11–20": 0.221,
+   "21–40": 0.0903,
+   "41+": 0.0179
+  },
+  "Olumsuz": {
+   "1–2": 0.0578,
+   "3–5": 0.2158,
+   "6–10": 0.2635,
+   "11–20": 0.2802,
+   "21–40": 0.1491,
+   "41+": 0.0337
+  }
+ },
+ "uzunluk_kovası_satır_dağılımı": {
+  "Nötr": {
+   "1–2": 0.0468,
+   "3–5": 0.0447,
+   "6–10": 0.0493,
+   "11–20": 0.0508,
+   "21–40": 0.0528,
+   "41+": 0.0544
+  },
+  "Olumlu": {
+   "1–2": 0.9163,
+   "3–5": 0.914,
+   "6–10": 0.8993,
+   "11–20": 0.8801,
+   "21–40": 0.8592,
+   "41+": 0.8469
+  },
+  "Olumsuz": {
+   "1–2": 0.0369,
+   "3–5": 0.0413,
+   "6–10": 0.0514,
+   "11–20": 0.0692,
+   "21–40": 0.088,
+   "41+": 0.0988
+  }
+ },
+ "ürün": {
+  "fit_ürün": 731,
+  "ürün_başına_kayıt_medyan": 52.0,
+  "en_büyük_10_ürün_payı": 0.087,
+  "val_kayıtlarının_ürünü_fitte_görülmüş_payı": 0.9999,
+  "not": "Özgün bölümleme metin grubuna göre yapıldı, ürüne göre değil; ürün bağlamı kullanan her model ürün ezberleyebilir — ürün-ayrık iç bölümde ayrıca ölçülmelidir (G65)."
+ },
+ "şablon_tekrarları": {
+  "≥5_üründe_görülen_metin_anahtarı": 509,
+  "bu_anahtarlı_kayıt": 8673,
+  "sınıf_dağılımı": {
+   "Olumlu": 0.96,
+   "Nötr": 0.0307,
+   "Olumsuz": 0.0093
+  },
+  "en_sık_10_anahtar_uzunluğu_sözcük": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   3,
+   2,
+   3,
+   2
+  ]
+ },
+ "normal_anahtar_çakışması": {
+  "dev_kayıtlarının_fit_ile_normal_anahtar_paylaşan_payı": 0.096,
+  "dev_paylaşan_kayıt_sınıf_payı": {
+   "Olumsuz": 0.0097,
+   "Nötr": 0.0748,
+   "Olumlu": 0.1024
+  },
+  "dev_paylaşanların_ort_sözcük": 2.37,
+  "val_kayıtlarının_fit_ile_normal_anahtar_paylaşan_payı": 0.0898,
+  "val_paylaşan_kayıt_sınıf_payı": {
+   "Olumsuz": 0.0147,
+   "Nötr": 0.0543,
+   "Olumlu": 0.0342
+  },
+  "val_paylaşanların_ort_sözcük": 2.43,
+  "val_kayıtlarının_dev_ile_normal_anahtar_paylaşan_payı": 0.034,
+  "yorum": "Özgün bölümleme tam metin grubunu ayırır; normalleştirme sonrası paylaşılan anahtarların çoğu 1–3 sözcüklük genel ifadelerdir (\"çok güzel\"). Bu, ezber değil dilin doğal tekrarıdır; yine de bu kayıtlarda metin-yalnız en iyi karar çoğunluk etiketidir."
+ },
+ "kapsam": "train (fit+dev) + validation; test satırları yüklenmedi"
+}

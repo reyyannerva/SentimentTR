@@ -1,0 +1,27 @@
+{
+ "kontroller": {
+  "review_id: train∩validation = 0": true,
+  "review_id: train∩test = 0": true,
+  "review_id: validation∩test = 0": true,
+  "source_row_id: train∩validation = 0": true,
+  "source_row_id: train∩test = 0": true,
+  "source_row_id: validation∩test = 0": true,
+  "text_group_id: train∩validation = 0": true,
+  "text_group_id: train∩test = 0": true,
+  "text_group_id: validation∩test = 0": true,
+  "clean_text: train∩validation = 0": true,
+  "clean_text: train∩test = 0": true,
+  "clean_text: validation∩test = 0": true,
+  "G10 test tahminleri yalnızca test kayıtları": true
+ },
+ "hepsi_gecti": true,
+ "bilgi": {
+  "noktalama/boşluk-normalize anahtar train∩test (yakın kopya vekili)": 327,
+  "train∩test ortak ürün sayısı": 703,
+  "ürün sayısı (toplam)": 735,
+  "kalibrasyon raporunda 'test' kullanımı ifadesi": [
+   "test_partition_accessed"
+  ]
+ },
+ "yorum": "Bölme grup anahtarı text_group_id'dir (aynı temiz metin aynı bölümde). Ürün düzeyinde ayrım YAPILMAMIŞTIR: aynı ürünün yorumları farklı bölümlerde olabilir; bu, ürün-genellemesi iddiasını sınırlar (yeni ürünlere genelleme ölçülmedi). Noktalama/boşluk farkıyla ayrışan yakın kopyalar farklı gruplara düşebilir; sayısı 'bilgi' altında raporlanır ve bir sınırlılıktır."
+}

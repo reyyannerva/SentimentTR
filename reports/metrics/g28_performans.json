@@ -1,0 +1,37 @@
+{
+  "stage": "G28 performans",
+  "run": "2026-12-13T08:11:26",
+  "model_id": "G092-T02",
+  "calibration": true,
+  "threads": 8,
+  "cpu": "Intel i9-13900H (20 iş parçacığı)",
+  "concurrent_load_note": "Eşzamanlı eğitim yükü yok (eğitim kuyruğu bitti)",
+  "load_seconds": 3.96,
+  "rss_mb": {
+    "before_load": 20.0,
+    "after_load": 410.3,
+    "after_measurement": 1198.0
+  },
+  "single_prediction_ms": {
+    "n": 144,
+    "median": 21.0,
+    "p95": 26.9,
+    "max": 59.7
+  },
+  "batch": {
+    "texts": 640,
+    "chunk": 64,
+    "seconds": 13.98,
+    "texts_per_second": 45.8
+  },
+  "explanation_ms_median": 120.1,
+  "experimental_star_model": {
+    "model_id": "G21-MT",
+    "single_prediction_ms_median": 25.2,
+    "additional_rss_mb": 376.7
+  },
+  "protocol_budget": {
+    "cpu_ms_single": 60,
+    "ram_gb": 1.5
+  }
+}

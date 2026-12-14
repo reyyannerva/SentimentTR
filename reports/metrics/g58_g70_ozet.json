@@ -1,0 +1,704 @@
+{
+ "kapsam": "G58–G70 veri odaklı araştırma; tüm sayılar validation (daha önce incelenmiş geliştirme verisi) — test kullanılmadı",
+ "t02_val_offset": {
+  "macro_f1": 0.6938,
+  "accuracy": 0.9201,
+  "balanced_accuracy": 0.7037,
+  "min_class_f1": 0.4051,
+  "f1_Olumsuz": 0.7099,
+  "f1_Nötr": 0.4051,
+  "f1_Olumlu": 0.9663,
+  "precision_Nötr": 0.3448,
+  "recall_Nötr": 0.491,
+  "nll": 0.2369,
+  "ece": 0.0258
+ },
+ "karşılaştırma": [
+  {
+   "model": "T02 (dağıtımdaki)",
+   "anahtar": "tek:T02",
+   "val_macro_f1": 0.6938,
+   "val_f1_Olumsuz": 0.7099,
+   "val_f1_Nötr": 0.4051,
+   "val_f1_Olumlu": 0.9663,
+   "val_accuracy": 0.9201,
+   "val_balanced_accuracy": 0.7037,
+   "val_P_Nötr": 0.3448,
+   "val_R_Nötr": 0.491,
+   "Δ_T02": 0.0,
+   "GA95": null,
+   "p_holm": NaN
+  },
+  {
+   "model": "G21-R43 (T02 tarifi, tohum 43)",
+   "anahtar": "tek:G21-R43",
+   "val_macro_f1": 0.6956,
+   "val_f1_Olumsuz": 0.7133,
+   "val_f1_Nötr": 0.4063,
+   "val_f1_Olumlu": 0.9673,
+   "val_accuracy": 0.9226,
+   "val_balanced_accuracy": 0.7039,
+   "val_P_Nötr": 0.3607,
+   "val_R_Nötr": 0.4651,
+   "Δ_T02": 0.0019,
+   "GA95": [
+    -0.0075,
+    0.0112
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "model": "G57 K1b Qwen3-0,6B + LoRA",
+   "anahtar": "tek:K1b",
+   "val_macro_f1": 0.6481,
+   "val_f1_Olumsuz": 0.6678,
+   "val_f1_Nötr": 0.315,
+   "val_f1_Olumlu": 0.9614,
+   "val_accuracy": 0.9115,
+   "val_balanced_accuracy": 0.6548,
+   "val_P_Nötr": 0.2956,
+   "val_R_Nötr": 0.3372,
+   "Δ_T02": -0.0457,
+   "GA95": [
+    -0.0605,
+    -0.0318
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "model": "G57 K2 BERTurk + TAPT",
+   "anahtar": "tek:K2",
+   "val_macro_f1": 0.6892,
+   "val_f1_Olumsuz": 0.714,
+   "val_f1_Nötr": 0.3881,
+   "val_f1_Olumlu": 0.9656,
+   "val_accuracy": 0.9196,
+   "val_balanced_accuracy": 0.7023,
+   "val_P_Nötr": 0.3436,
+   "val_R_Nötr": 0.4457,
+   "Δ_T02": -0.0045,
+   "GA95": [
+    -0.0152,
+    0.0061
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "model": "G57 K2 tohum 43",
+   "anahtar": "tek:K2-S43",
+   "val_macro_f1": 0.6838,
+   "val_f1_Olumsuz": 0.7223,
+   "val_f1_Nötr": 0.3694,
+   "val_f1_Olumlu": 0.9595,
+   "val_accuracy": 0.9093,
+   "val_balanced_accuracy": 0.7204,
+   "val_P_Nötr": 0.3037,
+   "val_R_Nötr": 0.4716,
+   "Δ_T02": -0.01,
+   "GA95": [
+    -0.021,
+    0.0013
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "model": "G57 K3 XLM-R large",
+   "anahtar": "tek:K3",
+   "val_macro_f1": 0.6815,
+   "val_f1_Olumsuz": 0.7022,
+   "val_f1_Nötr": 0.3833,
+   "val_f1_Olumlu": 0.959,
+   "val_accuracy": 0.9079,
+   "val_balanced_accuracy": 0.714,
+   "val_P_Nötr": 0.3073,
+   "val_R_Nötr": 0.509,
+   "Δ_T02": -0.0123,
+   "GA95": [
+    -0.0237,
+    -0.0004
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "model": "TF-IDF P4 (yerel, CPU)",
+   "anahtar": "tek:LEX",
+   "val_macro_f1": 0.6578,
+   "val_f1_Olumsuz": 0.6824,
+   "val_f1_Nötr": 0.3343,
+   "val_f1_Olumlu": 0.9567,
+   "val_accuracy": 0.9071,
+   "val_balanced_accuracy": 0.6715,
+   "val_P_Nötr": 0.2993,
+   "val_R_Nötr": 0.3786,
+   "Δ_T02": -0.036,
+   "GA95": [
+    -0.0492,
+    -0.023
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "model": "Ortalama: T02+K2+K3+K1b",
+   "anahtar": "ortalama:çeşitli(T02,K2,K3,K1b)",
+   "val_macro_f1": 0.6972,
+   "val_f1_Olumsuz": 0.7349,
+   "val_f1_Nötr": 0.3895,
+   "val_f1_Olumlu": 0.9673,
+   "val_accuracy": 0.9238,
+   "val_balanced_accuracy": 0.7116,
+   "val_P_Nötr": 0.3631,
+   "val_R_Nötr": 0.4199,
+   "Δ_T02": 0.0034,
+   "GA95": [
+    -0.0057,
+    0.0129
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "model": "Yığın: 8 transformer + MT5 + TF-IDF (en iyi)",
+   "anahtar": "yığın:3sınıf+MT5+LEX",
+   "val_macro_f1": 0.6999,
+   "val_f1_Olumsuz": 0.7308,
+   "val_f1_Nötr": 0.4016,
+   "val_f1_Olumlu": 0.9672,
+   "val_accuracy": 0.9229,
+   "val_balanced_accuracy": 0.7139,
+   "val_P_Nötr": 0.3579,
+   "val_R_Nötr": 0.4574,
+   "Δ_T02": 0.0061,
+   "GA95": [
+    -0.0035,
+    0.0158
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "model": "Sıralı karar: beklenen yıldız",
+   "anahtar": "sıralı:MT5_beklenen_yıldız",
+   "val_macro_f1": 0.6839,
+   "val_f1_Olumsuz": 0.7159,
+   "val_f1_Nötr": 0.3702,
+   "val_f1_Olumlu": 0.9657,
+   "val_accuracy": 0.9187,
+   "val_balanced_accuracy": 0.708,
+   "val_P_Nötr": 0.3351,
+   "val_R_Nötr": 0.4134,
+   "Δ_T02": -0.0099,
+   "GA95": [
+    -0.0216,
+    0.0011
+   ],
+   "p_holm": 1.0
+  },
+  {
+   "model": "Yığın + ürün bağlamı (ayrı görev)",
+   "anahtar": "bağlam",
+   "val_macro_f1": 0.699,
+   "val_f1_Olumsuz": 0.7321,
+   "val_f1_Nötr": 0.3969,
+   "val_f1_Olumlu": 0.9681,
+   "val_accuracy": 0.9248,
+   "val_balanced_accuracy": 0.7099,
+   "val_P_Nötr": 0.3684,
+   "val_R_Nötr": 0.4302,
+   "Δ_T02": 0.0052,
+   "GA95": [
+    -0.005,
+    0.0158
+   ],
+   "p_holm": 1.0
+  }
+ ],
+ "en_iyi_ölçülen": {
+  "model": "Yığın: 8 transformer + MT5 + TF-IDF (en iyi)",
+  "val_macro_f1": 0.6999,
+  "val_f1_Nötr": 0.4016,
+  "val_f1_Olumsuz": 0.7308,
+  "val_accuracy": 0.9229,
+  "Δ_T02": 0.0061,
+  "GA95": [
+   -0.0035,
+   0.0158
+  ],
+  "p_holm": 1.0
+ },
+ "hedef": {
+  "Macro-F1": 0.85,
+  "Nötr F1": 0.6
+ },
+ "hedefe_ulaşıldı": false,
+ "herhangi_biri_doğru_duyarlılık": {
+  "Olumsuz": 0.8546,
+  "Nötr": 0.6835,
+  "Olumlu": 0.9822
+ },
+ "tarama": [
+  {
+   "deney": "A_C0.25",
+   "dev_cf_macro_f1": 0.6564,
+   "dev_cf_f1_Nötr": 0.3293,
+   "dev_cf_f1_Olumsuz": 0.6792,
+   "dev_raw_macro_f1": 0.6502,
+   "gap": 0.1295,
+   "sn": 29.3
+  },
+  {
+   "deney": "A_C0.5",
+   "dev_cf_macro_f1": 0.6425,
+   "dev_cf_f1_Nötr": 0.3421,
+   "dev_cf_f1_Olumsuz": 0.6264,
+   "dev_raw_macro_f1": 0.6526,
+   "gap": 0.1795,
+   "sn": 35.6
+  },
+  {
+   "deney": "A_C1.0",
+   "dev_cf_macro_f1": 0.6429,
+   "dev_cf_f1_Nötr": 0.3152,
+   "dev_cf_f1_Olumsuz": 0.6559,
+   "dev_raw_macro_f1": 0.6505,
+   "gap": 0.2349,
+   "sn": 40.9
+  },
+  {
+   "deney": "A_C2.0",
+   "dev_cf_macro_f1": 0.6401,
+   "dev_cf_f1_Nötr": 0.3207,
+   "dev_cf_f1_Olumsuz": 0.6404,
+   "dev_raw_macro_f1": 0.6429,
+   "gap": 0.2784,
+   "sn": 45.2
+  },
+  {
+   "deney": "B_P0",
+   "dev_cf_macro_f1": 0.6562,
+   "dev_cf_f1_Nötr": 0.324,
+   "dev_cf_f1_Olumsuz": 0.6847,
+   "dev_raw_macro_f1": 0.6474,
+   "gap": 0.1309,
+   "sn": 31.9
+  },
+  {
+   "deney": "B_P1",
+   "dev_cf_macro_f1": 0.661,
+   "dev_cf_f1_Nötr": 0.3359,
+   "dev_cf_f1_Olumsuz": 0.687,
+   "dev_raw_macro_f1": 0.6474,
+   "gap": 0.1315,
+   "sn": 29.5
+  },
+  {
+   "deney": "B_P2",
+   "dev_cf_macro_f1": 0.6564,
+   "dev_cf_f1_Nötr": 0.3293,
+   "dev_cf_f1_Olumsuz": 0.6792,
+   "dev_raw_macro_f1": 0.6502,
+   "gap": 0.1295,
+   "sn": 42.0
+  },
+  {
+   "deney": "B_P3",
+   "dev_cf_macro_f1": 0.6562,
+   "dev_cf_f1_Nötr": 0.3228,
+   "dev_cf_f1_Olumsuz": 0.686,
+   "dev_raw_macro_f1": 0.6472,
+   "gap": 0.1329,
+   "sn": 40.9
+  },
+  {
+   "deney": "B_P4",
+   "dev_cf_macro_f1": 0.6647,
+   "dev_cf_f1_Nötr": 0.3556,
+   "dev_cf_f1_Olumsuz": 0.6777,
+   "dev_raw_macro_f1": 0.6531,
+   "gap": 0.1246,
+   "sn": 30.5
+  },
+  {
+   "deney": "B_P5",
+   "dev_cf_macro_f1": 0.6617,
+   "dev_cf_f1_Nötr": 0.3437,
+   "dev_cf_f1_Olumsuz": 0.6823,
+   "dev_raw_macro_f1": 0.6525,
+   "gap": 0.1259,
+   "sn": 35.1
+  },
+  {
+   "deney": "B_P6",
+   "dev_cf_macro_f1": 0.6596,
+   "dev_cf_f1_Nötr": 0.3407,
+   "dev_cf_f1_Olumsuz": 0.6789,
+   "dev_raw_macro_f1": 0.652,
+   "gap": 0.1274,
+   "sn": 43.6
+  },
+  {
+   "deney": "B_P7",
+   "dev_cf_macro_f1": 0.6531,
+   "dev_cf_f1_Nötr": 0.34,
+   "dev_cf_f1_Olumsuz": 0.6616,
+   "dev_raw_macro_f1": 0.6466,
+   "gap": 0.1339,
+   "sn": 57.7
+  },
+  {
+   "deney": "B_P8",
+   "dev_cf_macro_f1": 0.6593,
+   "dev_cf_f1_Nötr": 0.3409,
+   "dev_cf_f1_Olumsuz": 0.678,
+   "dev_raw_macro_f1": 0.6586,
+   "gap": 0.1234,
+   "sn": 50.5
+  },
+  {
+   "deney": "B_P9",
+   "dev_cf_macro_f1": 0.659,
+   "dev_cf_f1_Nötr": 0.3465,
+   "dev_cf_f1_Olumsuz": 0.674,
+   "dev_raw_macro_f1": 0.6496,
+   "gap": 0.1249,
+   "sn": 67.7
+  },
+  {
+   "deney": "B_P10",
+   "dev_cf_macro_f1": 0.638,
+   "dev_cf_f1_Nötr": 0.3258,
+   "dev_cf_f1_Olumsuz": 0.6366,
+   "dev_raw_macro_f1": 0.647,
+   "gap": 0.1325,
+   "sn": 42.2
+  },
+  {
+   "deney": "B_P11",
+   "dev_cf_macro_f1": 0.6628,
+   "dev_cf_f1_Nötr": 0.3519,
+   "dev_cf_f1_Olumsuz": 0.6763,
+   "dev_raw_macro_f1": 0.6536,
+   "gap": 0.1275,
+   "sn": 37.6
+  },
+  {
+   "deney": "C_yalniz_urun",
+   "dev_cf_macro_f1": 0.4126,
+   "dev_cf_f1_Nötr": 0.1273,
+   "dev_cf_f1_Olumsuz": 0.2188,
+   "dev_raw_macro_f1": 0.3934,
+   "gap": 0.0091,
+   "sn": 4.9
+  },
+  {
+   "deney": "C_yorum_urun",
+   "dev_cf_macro_f1": 0.6484,
+   "dev_cf_f1_Nötr": 0.3287,
+   "dev_cf_f1_Olumsuz": 0.6545,
+   "dev_raw_macro_f1": 0.6578,
+   "gap": 0.1317,
+   "sn": 35.7
+  },
+  {
+   "deney": "C_urun_ayrik_yorum",
+   "heldout_cf_macro_f1": 0.6676,
+   "heldout_cf_f1_Nötr": 0.3745
+  },
+  {
+   "deney": "C_urun_ayrik_yorum_urun",
+   "heldout_cf_macro_f1": 0.6588,
+   "heldout_cf_f1_Nötr": 0.3619
+  },
+  {
+   "deney": "D_P2_dilsel",
+   "dev_cf_macro_f1": 0.6511,
+   "dev_cf_f1_Nötr": 0.3483,
+   "dev_cf_f1_Olumsuz": 0.6478,
+   "dev_raw_macro_f1": 0.6493,
+   "gap": 0.1255,
+   "sn": 51.6
+  }
+ ],
+ "seçici_tahmin": [
+  {
+   "hedef_kapsama_dev": 1.0,
+   "güven_eşiği": 0.0,
+   "val_kapsama": 1.0,
+   "val_macro_f1": 0.6999,
+   "val_f1_Nötr": 0.4016,
+   "val_f1_Olumsuz": 0.7308,
+   "val_accuracy": 0.9229,
+   "reddedilen_Nötr_payı": 0.0
+  },
+  {
+   "hedef_kapsama_dev": 0.95,
+   "güven_eşiği": 0.5679,
+   "val_kapsama": 0.9442,
+   "val_macro_f1": 0.6608,
+   "val_f1_Nötr": 0.1796,
+   "val_f1_Olumsuz": 0.8237,
+   "val_accuracy": 0.9542,
+   "reddedilen_Nötr_payı": 0.4276
+  },
+  {
+   "hedef_kapsama_dev": 0.9,
+   "güven_eşiği": 0.7905,
+   "val_kapsama": 0.8893,
+   "val_macro_f1": 0.6236,
+   "val_f1_Nötr": 0.0,
+   "val_f1_Olumsuz": 0.8822,
+   "val_accuracy": 0.976,
+   "reddedilen_Nötr_payı": 0.6563
+  },
+  {
+   "hedef_kapsama_dev": 0.85,
+   "güven_eşiği": 0.8889,
+   "val_kapsama": 0.8433,
+   "val_macro_f1": 0.6181,
+   "val_f1_Nötr": 0.0,
+   "val_f1_Olumsuz": 0.8629,
+   "val_accuracy": 0.983,
+   "reddedilen_Nötr_payı": 0.7558
+  },
+  {
+   "hedef_kapsama_dev": 0.8,
+   "güven_eşiği": 0.9436,
+   "val_kapsama": 0.7858,
+   "val_macro_f1": 0.3313,
+   "val_f1_Nötr": 0.0,
+   "val_f1_Olumsuz": 0.0,
+   "val_accuracy": 0.9879,
+   "reddedilen_Nötr_payı": 0.8398
+  },
+  {
+   "hedef_kapsama_dev": 0.7,
+   "güven_eşiği": 0.968,
+   "val_kapsama": 0.725,
+   "val_macro_f1": 0.3318,
+   "val_f1_Nötr": 0.0,
+   "val_f1_Olumsuz": 0.0,
+   "val_accuracy": 0.9907,
+   "reddedilen_Nötr_payı": 0.8928
+  },
+  {
+   "hedef_kapsama_dev": 0.6,
+   "güven_eşiği": 0.9832,
+   "val_kapsama": 0.6146,
+   "val_macro_f1": 0.3321,
+   "val_f1_Nötr": 0.0,
+   "val_f1_Olumsuz": 0.0,
+   "val_accuracy": 0.9926,
+   "reddedilen_Nötr_payı": 0.9302
+  },
+  {
+   "hedef_kapsama_dev": 0.5,
+   "güven_eşiği": 0.9888,
+   "val_kapsama": 0.5135,
+   "val_macro_f1": 0.3323,
+   "val_f1_Nötr": 0.0,
+   "val_f1_Olumsuz": 0.0,
+   "val_accuracy": 0.9937,
+   "reddedilen_Nötr_payı": 0.9535
+  }
+ ],
+ "etiket_kalitesi": {
+  "cl_sınıf": {
+   "Olumsuz": {
+    "kayıt": 3718,
+    "bayraklı": 911,
+    "pay": 0.245,
+    "ort_öz_güven": 0.5561
+   },
+   "Nötr": {
+    "kayıt": 3249,
+    "bayraklı": 1073,
+    "pay": 0.3303,
+    "ort_öz_güven": 0.3139
+   },
+   "Olumlu": {
+    "kayıt": 60001,
+    "bayraklı": 4386,
+    "pay": 0.0731,
+    "ort_öz_güven": 0.8592
+   }
+  },
+  "tekrarlı_metin_tavanı": {
+   "tekrarlı_anahtar_kayıt": 9882,
+   "fit_payı": 0.1476,
+   "sınıf_payı_tekrarlı": {
+    "Olumsuz": 0.0436,
+    "Nötr": 0.0926,
+    "Olumlu": 0.157
+   },
+   "çoğunluk_oyu_duyarlılık": {
+    "Olumsuz": 0.716,
+    "Nötr": 0.2159,
+    "Olumlu": 0.9963
+   },
+   "varsayım": "Normalleştirilmiş (küçük harf, harf tekrarı, noktalama) metni aynı olan kayıtlar için metin-yalnız en iyi karar çoğunluk etiketidir. Yalnız tekrar eden kısa metinleri kapsar; genel üst sınır DEĞİLDİR."
+  },
+  "ağırlık_deneyi": {
+   "taban": 0.6564,
+   "bayrak_0.5": 0.6546,
+   "bayrak_0.2": 0.6571,
+   "öz_güven_yumuşak": 0.655
+  }
+ },
+ "veri": {
+  "karşıtlık_bağlacı": {
+   "Olumsuz": 0.1909,
+   "Nötr": 0.3353,
+   "Olumlu": 0.1099
+  },
+  "olumsuzlama_eki": {
+   "Olumsuz": 0.4273,
+   "Nötr": 0.2901,
+   "Olumlu": 0.1376
+  }
+ },
+ "g57_kurtarma": {
+  "T02": {
+   "macro_f1": 0.6938,
+   "accuracy": 0.9201,
+   "balanced_accuracy": 0.7037,
+   "min_class_f1": 0.4051,
+   "f1_Olumsuz": 0.7099,
+   "f1_Nötr": 0.4051,
+   "f1_Olumlu": 0.9663,
+   "precision_Nötr": 0.3448,
+   "recall_Nötr": 0.491,
+   "nll": 0.2369,
+   "ece": 0.0258
+  },
+  "K1b": {
+   "macro_f1": 0.6481,
+   "accuracy": 0.9115,
+   "balanced_accuracy": 0.6548,
+   "min_class_f1": 0.315,
+   "f1_Olumsuz": 0.6678,
+   "f1_Nötr": 0.315,
+   "f1_Olumlu": 0.9614,
+   "precision_Nötr": 0.2956,
+   "recall_Nötr": 0.3372,
+   "nll": 0.2617,
+   "ece": 0.0339
+  },
+  "K2": {
+   "macro_f1": 0.6892,
+   "accuracy": 0.9196,
+   "balanced_accuracy": 0.7023,
+   "min_class_f1": 0.3881,
+   "f1_Olumsuz": 0.714,
+   "f1_Nötr": 0.3881,
+   "f1_Olumlu": 0.9656,
+   "precision_Nötr": 0.3436,
+   "recall_Nötr": 0.4457,
+   "nll": 0.2647,
+   "ece": 0.0387
+  },
+  "K2-S43": {
+   "macro_f1": 0.6838,
+   "accuracy": 0.9093,
+   "balanced_accuracy": 0.7204,
+   "min_class_f1": 0.3694,
+   "f1_Olumsuz": 0.7223,
+   "f1_Nötr": 0.3694,
+   "f1_Olumlu": 0.9595,
+   "precision_Nötr": 0.3037,
+   "recall_Nötr": 0.4716,
+   "nll": 0.2525,
+   "ece": 0.0281
+  },
+  "K3": {
+   "macro_f1": 0.6815,
+   "accuracy": 0.9079,
+   "balanced_accuracy": 0.714,
+   "min_class_f1": 0.3833,
+   "f1_Olumsuz": 0.7022,
+   "f1_Nötr": 0.3833,
+   "f1_Olumlu": 0.959,
+   "precision_Nötr": 0.3073,
+   "recall_Nötr": 0.509,
+   "nll": 0.2302,
+   "ece": 0.0182
+  },
+  "K2-ORT (tohum ortalaması)": {
+   "macro_f1": 0.6945,
+   "accuracy": 0.9238,
+   "balanced_accuracy": 0.7,
+   "min_class_f1": 0.3904,
+   "f1_Olumsuz": 0.7259,
+   "f1_Nötr": 0.3904,
+   "f1_Olumlu": 0.9672,
+   "precision_Nötr": 0.3629,
+   "recall_Nötr": 0.4225,
+   "nll": 0.2369,
+   "ece": 0.0166
+  },
+  "FÜZYON (T02+K1b+K2-ORT+K3)": {
+   "macro_f1": 0.6949,
+   "accuracy": 0.9141,
+   "balanced_accuracy": 0.7293,
+   "min_class_f1": 0.3937,
+   "f1_Olumsuz": 0.7287,
+   "f1_Nötr": 0.3937,
+   "f1_Olumlu": 0.9623,
+   "precision_Nötr": 0.3252,
+   "recall_Nötr": 0.4987,
+   "nll": 0.2205,
+   "ece": 0.0198
+  }
+ },
+ "karar_matrisi": [
+  {
+   "yön": "G57 tek modelleri (Qwen3 LoRA, BERTurk+TAPT, XLM-R large)",
+   "kanıt": "val −0,005 … −0,046; hiçbiri terfi ölçütünü sağlamadı",
+   "karar": "reddedildi"
+  },
+  {
+   "yön": "Çeşitli kodlayıcı yığını (8 model + MT5 + TF-IDF)",
+   "kanıt": "val 0,6999 (Δ +0,0061, %95 GA −0,0035 … +0,0158, Holm p 1,00)",
+   "karar": "anlamlı değil; T02 korunur"
+  },
+  {
+   "yön": "Ön işleme görünümleri P0–P11",
+   "kanıt": "dev 0,638–0,665; en iyi P4 +0,008 (gürültü eşiği ≈0,015)",
+   "karar": "transformer eğitimi gerekçesi yok"
+  },
+  {
+   "yön": "Ürün bağlamı",
+   "kanıt": "dev −0,008; ürün-ayrık −0,009; ürün adı tek başına 0,41",
+   "karar": "reddedildi"
+  },
+  {
+   "yön": "Dilsel özellikler",
+   "kanıt": "dev −0,005",
+   "karar": "reddedildi"
+  },
+  {
+   "yön": "Gürültü-farkında ağırlık (CL)",
+   "kanıt": "dev −0,002 … +0,001",
+   "karar": "reddedildi"
+  },
+  {
+   "yön": "Sıralı (beklenen yıldız) karar",
+   "kanıt": "val −0,010",
+   "karar": "reddedildi"
+  },
+  {
+   "yön": "Seçici tahmin (genel güven eşiği)",
+   "kanıt": "Nötr ilk reddedilir; kabul edilenlerde Macro-F1 düşer",
+   "karar": "Macro-F1 için reddedildi"
+  },
+  {
+   "yön": "İnsan etiketiyle görev yeniden tanımı",
+   "kanıt": "yıldız→duygu vekilinin tavanı (G63, literatür)",
+   "karar": "SAHİBİN ONAYI GEREKİR"
+  },
+  {
+   "yön": "Yeni GPU defteri (08)",
+   "kanıt": "taramada desteklenen aday yok",
+   "karar": "hazırlanmadı (gerekçeli)"
+  }
+ ],
+ "yerel_eğitim_süresi_dk": 15.3,
+ "test_partition_accessed": false,
+ "deployment_changed": false
+}

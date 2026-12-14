@@ -1,0 +1,70 @@
+saat,kosu,deney,asama,dev_macro_f1,val_macro_f1,val_f1_Notr,val_f1_Olumsuz,sure_dk,aciklama
+11:03:12,A00-P,A00,pilot,0.6896,0.6755,0.369,0.697,2.4,"Kontrollü referans: T02 tarifi (BERTurk cased, ağırlıklı CE p=0,5, 72 token, 3 epok)"
+11:05:45,P01-P,P01,pilot,0.6853,0.678,0.378,0.693,2.4,Girdi: özgün harf düzeni (cased_masked)
+11:08:14,P02-P,P02,pilot,0.6739,0.6719,0.367,0.691,2.3,Girdi: klasik agresif temizlik (noktalama/emoji/rakam yok)
+11:10:47,P03-P,P03,pilot,0.681,0.6739,0.374,0.686,2.4,Girdi: cased + karakter tekrarı normalizasyonu
+11:13:20,B01-P,B01,pilot,0.6821,0.6699,0.346,0.701,2.4,Hibrit örnekleme 70/15/15 (≈ karekök)
+11:15:52,B02-P,B02,pilot,0.6846,0.6739,0.369,0.696,2.4,Hibrit örnekleme 60/20/20
+11:18:23,B03-P,B03,pilot,0.6688,0.6513,0.317,0.686,2.3,Hibrit örnekleme 50/25/25
+11:20:56,B04-P,B04,pilot,0.6555,0.657,0.335,0.69,2.4,Hibrit tam denge (keşif)
+11:24:24,B05-P,B05,pilot,0.6857,0.6733,0.367,0.695,3.3,Sınıf-farkında parti 60/20/20
+11:26:57,B06-P,B06,pilot,0.6854,0.6704,0.351,0.702,2.4,"Ertelenmiş örnekleme (DRS): 1. epok özgün, sonra 60/20/20"
+11:29:27,B07-P,B07,pilot,0.6831,0.6717,0.378,0.676,2.3,Dönen alt örnekleme 60/20/20 (her epok farklı çoğunluk alt kümesi)
+11:31:59,B08-P,B08,pilot,0.682,0.6808,0.375,0.704,2.4,Azınlık çoğaltma 70/15/15
+11:34:32,B09-P,B09,pilot,0.6824,0.6674,0.358,0.685,2.4,WeightedRandomSampler 70/15/15
+11:37:03,C01-P,C01,pilot,0.6563,0.6596,0.298,0.712,2.4,Ağırlıksız CE (T01 tarifi; ağırlığın etkisi)
+11:39:35,C02-P,C02,pilot,0.6615,0.6573,0.335,0.696,2.4,"Balanced Softmax (önsel düzeltmeli, ağırlıksız)"
+11:42:08,C03-P,C03,pilot,0.6857,0.6706,0.343,0.708,2.4,"LDAM-DRW (kosinüs başlık, s=30, m_max=0,5; ağırlık %67 adımdan sonra)"
+11:44:40,C04-P,C04,pilot,0.6757,0.6754,0.367,0.699,2.4,Focal γ=1 + T02 ağırlıkları
+11:47:12,C05-P,C05,pilot,0.6831,0.6775,0.395,0.678,2.4,"Class-Balanced CE β=0,9999"
+11:49:44,C06-P,C06,pilot,0.6817,0.6805,0.374,0.706,2.4,"Etiket yumuşatma ε=0,1 + T02 ağırlıkları"
+11:52:15,C07-P,C07,pilot,0.6839,0.6773,0.379,0.693,2.4,"Ordinal komşu yumuşatma ε=0,1 + T02 ağırlıkları"
+11:54:47,C08-P,C08,pilot,0.6867,0.667,0.344,0.695,2.4,"Symmetric CE (α=1, β=0,5) + T02 ağırlıkları"
+11:57:19,C09-P,C09,pilot,0.6751,0.6687,0.342,0.698,2.4,"Generalized CE q=0,7 + T02 ağırlıkları"
+11:59:51,C10-P,C10,pilot,0.6825,0.6779,0.363,0.71,2.4,"Ertelenmiş yeniden ağırlıklandırma (DRW): CE, ağırlıklar %67 adımdan sonra"
+12:03:14,D01-P,D01,pilot,0.6917,0.6805,0.381,0.696,3.1,BERTurk 128k cased
+12:05:48,D02-P,D02,pilot,0.6888,0.6747,0.36,0.703,2.3,Türkçe ELECTRA base (LR 5e-5)
+12:09:56,D03-P,D03,pilot,0.6844,0.6831,0.377,0.712,3.8,"TabiBERT (ModernBERT, Apache-2.0; LR 3e-5)"
+12:12:32,D04-P,D04,pilot,0.6823,0.6727,0.351,0.708,2.4,YTÜ Cosmos BERT base uncased
+12:17:10,D05-P,D05,pilot,0.6636,0.6615,0.346,0.68,4.3,XLM-RoBERTa base (çok dilli)
+12:19:42,E01-P,E01,pilot,0.6806,0.6723,0.363,0.693,2.4,"Katman bazlı LR azaltımı 0,9 + LR 3e-5"
+12:22:28,E02-P,E02,pilot,0.672,0.6736,0.378,0.68,2.6,"EMA (0,999) ağırlıklarla değerlendirme"
+12:25:04,E03-P,E03,pilot,0.692,0.6813,0.375,0.707,2.4,"Çoklu örnek dropout ×5 (başlık dropout 0,3)"
+12:28:32,E04-P,E04,pilot,0.6938,0.6788,0.373,0.703,3.3,R-Drop α=1 (≈2× hesap)
+12:31:05,E05-P,E05,pilot,0.6881,0.6825,0.378,0.708,2.4,"Dizi uzunluğu 128 (kesilme %0,7 → %0)"
+12:33:24,E06-P,E06,pilot,0.6743,0.6725,0.396,0.657,2.1,LP-FT: ilk 300 adım yalnız başlık eğitilir
+12:35:56,E07-P,E07,pilot,0.687,0.6777,0.376,0.696,2.4,4 epok eşdeğeri + kosinüs (T02 dev F1 son adımda hâlâ en iyiydi)
+12:38:28,E08-P,E08,pilot,0.6857,0.6772,0.367,0.703,2.4,"Dropout 0,2 + ağırlık azaltımı 0,05"
+12:41:00,F01-P,F01,pilot,0.6019,0.5916,0.112,0.697,2.4,Hiyerarşik yumuşak: Olumlu/değil → Olumsuz/Nötr (ağırlıksız ikili kayıplar)
+12:43:33,F02-P,F02,pilot,0.6582,0.6546,0.296,0.699,2.4,Hiyerarşik yumuşak: Nötr/değil → Olumlu/Olumsuz (Nötr uzmanı; ağırlıksız)
+12:46:06,F03-P,F03,pilot,0.6524,0.6545,0.292,0.703,2.4,"Bire-karşı-hepsi uzmanlar (ortak kodlayıcı, 3 ikili başlık; ağırlıksız)"
+12:48:43,G01-P,G01,pilot,0.6928,0.6724,0.364,0.694,2.5,"Çok görevli CORN yıldız (λ=0,5)"
+12:51:17,G02-P,G02,pilot,0.6832,0.6733,0.353,0.705,2.4,"Çok görevli yıldız dağılımı öğrenmesi (Gauss σ=0,75)"
+12:53:56,G03-P,G03,pilot,0.686,0.6721,0.353,0.702,2.5,"Çok görevli CE5 + duygu–yıldız tutarlılığı (0,2) + belirsizlik ağırlığı"
+12:56:27,G04-P,G04,pilot,0.6798,0.6711,0.343,0.703,2.4,Yalnız 5 yıldız (CE5) → 3 sınıf olasılık birleşimi
+12:59:00,G05-P,G05,pilot,0.6815,0.6816,0.377,0.707,2.4,"Çok görevli CORAL (λ=0,5)"
+13:01:39,G06-P,G06,pilot,0.6523,0.6475,0.273,0.701,2.5,Yalnız CORN yıldız → 3 sınıf birleşimi
+13:04:14,H01-P,H01,pilot,0.6849,0.6825,0.377,0.709,2.4,"CE(ağırlıklı) + 0,1·SupCon (τ=0,1, grup-farkında)"
+13:07:44,H02-P,H02,pilot,0.6794,0.6728,0.368,0.693,3.3,SupCon + sınıf-farkında parti 60/20/20 (ağırlıksız CE)
+13:09:41,H03-P,H03,pilot,0.6732,0.6597,0.346,0.671,1.8,SupCon sıralı farkında (Olumsuz↔Olumlu negatif ağırlığı 2)
+13:12:16,H04-P,H04,pilot,0.6773,0.6671,0.349,0.69,2.4,"İki aşamalı: 1. epok yalnız SupCon, sonra CE + SupCon"
+13:14:48,I01-P,I01,pilot,0.6784,0.6716,0.363,0.692,2.4,Ampirik grup yumuşak hedefi (λ=1; yalnız fit gruplarından)
+13:17:20,I02-P,I02,pilot,0.6877,0.6765,0.371,0.7,2.4,"OOF şüpheli örnek ağırlığı 0,5 (sınıf içi)"
+13:19:52,I03-P,I03,pilot,0.6901,0.6747,0.363,0.702,2.4,"OOF yumuşak hedef 0,8·özgün + 0,2·OOF"
+13:22:25,I04-P,I04,pilot,0.6893,0.6756,0.371,0.694,2.4,"Veri haritası: A00'ın 'zor' bölgesi ağırlık 0,5 (sınıf içi yüzdelik)"
+13:24:59,I05-P,I05,pilot,0.688,0.6744,0.365,0.698,2.4,"Müfredat: OOF zorluğuna göre sınıf içi sıralı ağırlık 0,3→1 (ilk 1,5 epok)"
+13:34:45,A00,A00,tam,0.6983,0.6847,0.382,0.706,9.5,"Kontrollü referans: T02 tarifi (BERTurk cased, ağırlıklı CE p=0,5, 72 token, 3 epok)"
+13:46:09,E04,E04,tam,0.6981,0.6877,0.387,0.716,11.2,R-Drop α=1 (≈2× hesap)
+13:56:22,G01,G01,tam,0.7019,0.6834,0.38,0.705,10.0,"Çok görevli CORN yıldız (λ=0,5)"
+14:06:23,E03,E03,tam,0.7028,0.6911,0.393,0.715,9.8,"Çoklu örnek dropout ×5 (başlık dropout 0,3)"
+14:19:24,D01,D01,tam,0.7036,0.6845,0.386,0.705,12.8,BERTurk 128k cased
+14:29:10,I03,I03,tam,0.7021,0.6833,0.372,0.714,9.5,"OOF yumuşak hedef 0,8·özgün + 0,2·OOF"
+14:38:55,I04,I04,tam,0.6968,0.6757,0.36,0.702,9.5,"Veri haritası: A00'ın 'zor' bölgesi ağırlık 0,5 (sınıf içi yüzdelik)"
+14:47:00,D02,D02,tam,0.7008,0.6873,0.389,0.709,7.8,Türkçe ELECTRA base (LR 5e-5)
+14:56:47,C08,C08,tam,0.6965,0.6768,0.363,0.7,9.6,"Symmetric CE (α=1, β=0,5) + T02 ağırlıkları"
+15:06:58,G03,G03,tam,0.6971,0.6872,0.38,0.716,10.0,"Çok görevli CE5 + duygu–yıldız tutarlılığı (0,2) + belirsizlik ağırlığı"
+15:18:21,B05,B05,tam,0.6889,0.6845,0.38,0.713,11.2,Sınıf-farkında parti 60/20/20
+15:31:26,D01-S43,D01,tohum,0.7007,0.6842,0.378,0.71,12.8,BERTurk 128k cased
+15:41:13,A00-S43,A00,tohum,0.6927,0.6885,0.382,0.718,9.6,"Kontrollü referans: T02 tarifi (BERTurk cased, ağırlıklı CE p=0,5, 72 token, 3 epok)"
+15:54:12,D01-S44,D01,tohum,0.6996,0.6852,0.371,0.724,12.8,BERTurk 128k cased
+16:00:44,A00-S44,A00,tohum,0.6877,0.6851,0.374,0.717,6.3,"Kontrollü referans: T02 tarifi (BERTurk cased, ağırlıklı CE p=0,5, 72 token, 3 epok)"

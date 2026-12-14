@@ -1,0 +1,40 @@
+{
+  "stage": "G23 girdi kalitesi",
+  "lexicon": {
+    "source": "train clean_text, en az 3 belge",
+    "size": 17517
+  },
+  "validation_records": 15949,
+  "validation_status_counts": {
+    "ok": 15918,
+    "warning": 28,
+    "unsupported": 1,
+    "invalid": 2
+  },
+  "validation_rejection_share": 0.00019,
+  "validation_warning_share": 0.00176,
+  "ms_per_text": 1.03,
+  "probes": {
+    "İyi.": "ok",
+    "Kötü.": "ok",
+    "Süper": "ok",
+    "Berbat": "ok",
+    "Eh": "ok",
+    "cok guzel urun": "ok",
+    "Çoook güzeeel": "ok",
+    "mükemmmeeele": "ok",
+    "verimsizdi": "ok",
+    "asdfgh qwerty zxcvb": "unsupported",
+    "sdfsdf": "unsupported",
+    "1234567890": "invalid",
+    "...": "invalid",
+    "!!!???": "invalid",
+    "👎": "warning",
+    "😍😍😍": "warning",
+    "Çok güzel 😍": "ok",
+    "The product is great, I love it.": "ok",
+    "Das Produkt ist schlecht.": "unsupported",
+    "   ": "invalid"
+  },
+  "note": "Reddedilen 2 validation kaydı yalnızca noktalardan oluşur. Sezgisel denetimdir; genel OOD tespiti değildir."
+}

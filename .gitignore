@@ -1,0 +1,137 @@
+# =============================================================
+# SentimentTR — .gitignore
+# İlke: kod, SQL, dokümantasyon ve toplu (agregat) metrikler
+# sürüm kontrolüne girer; ham veri, yorum metni içeren her çıktı,
+# kimlik bilgileri ve kişisel belgeler girmez.
+# =============================================================
+
+# --- Sanal ortam ve geçici kurulum dosyaları ---
+.venv/
+venv/
+env/
+.tmp/
+tmp/
+*.tmp
+
+# --- Python ve test önbellekleri ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# --- Veri (ham, işlenmiş, veritabanı) ---
+data/raw/*
+data/processed/*
+data/database/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/database/.gitkeep
+*.csv
+*.csv.zip
+*.zip
+*.parquet
+*.feather
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Toplu metrik CSV'lerine izin (yorum metni İÇERMEMELİ — G15'te denetlenir)
+!reports/metrics/*.csv
+# G79/G80 kanıt CSV'leri — yalnız adıyla; toplu metrik/envanter, yorum metni içermediği G80'de denetlendi
+!reports/final_evidence/tum_deneyler_envanteri.csv
+!reports/final_evidence/nihai_model_karsilastirmasi.csv
+!reports/final_evidence/nihai_sinif_metrikleri.csv
+!reports/final_evidence/g81_uyum_ozeti.csv
+!reports/final_evidence/g81_sinif_metrikleri.csv
+!reports/final_evidence/g81_karisiklik_matrisleri.csv
+!reports/data_centric_research/g60_literatur_matrisi.csv
+!reports/data_centric_research/karar_matrisi.csv
+!reports/g37_kurtarma/g37_kosu_ozeti.csv
+
+# --- Model ve büyük çıktılar (TF-IDF sözlüğü yorum parçaları içerir) ---
+artifacts/models/*
+!artifacts/models/.gitkeep
+*.joblib
+*.pkl
+*.pickle
+*.npz
+
+# --- Kimlik bilgileri ve gizli dosyalar ---
+.env
+.env.*
+*.env
+kaggle.json
+access_token
+.kaggle/
+*.pem
+*.key
+secrets.*
+.streamlit/secrets.toml
+
+# --- Kişisel ve özel akademik belgeler ---
+*.docx
+*.doc
+*.pdf
+!reports/final_rapor/*.pdf
+~$*
+
+# --- Elle inceleme dosyaları (ham yorum içerir) ---
+reports/manual_review/
+
+# --- İşletim sistemi / editör ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# --- Yerel model/indirme önbellekleri (HF_HOME, TORCH_HOME vb.) ---
+.cache/
+
+# G09.2 Colab dışa aktarımı (yerel, asla commit edilmez)
+data/export/
+
+# Satır düzeyinde değerlendirme çıktıları (test tahminleri dahil; asla commit edilmez)
+artifacts/evaluation/
+
+# Sentetik demo yorumları (gerçek veri değildir; commit edilebilir)
+!examples/*.csv
+
+# Teslim klasörü (rapor, sunum ve kişisel akademik bilgiler; yerelde kalır)
+deliverables/
+
+# G55: gerçek yorum alıntıları (maskeli) yerel kalır; scripts/error_examples_g46.py ile yeniden üretilir
+reports/final_evidence/hata_analizi/
+
+# G84: birleşik yazım kaynağı yorum metni örnekleri içerir (yalnız yerel)
+reports/FINAL_RAPOR_YAZIM_KAYNAGI.md
+# G84: kaynak paketi özet tabloları (yorum metni yok)
+!reports/final_rapor_kaynak_paketi/tablolar/*.csv
+
+# G86: yerini uygulama_final/ alan eski kabul ekran görüntüleri yerelde arşivlenir (yayımlanmaz)
+reports/figures/uygulama_g52/
+reports/figures/uygulama_g70/
+reports/figures/uygulama_g80/
+
+# G86: ek güvenlik kuralları (model ağırlıkları, ara diziler, loglar, yapay zekâ oturum dosyaları)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+optimizer.pt
+*.log
+.claude/
+CLAUDE.md
+*.local.json

@@ -1,0 +1,16 @@
+﻿definition,duplicate_groups,affected_rows,redundant_rows_beyond_first,rating_conflict_groups,sentiment_conflict_groups,sentiment,affected_rows_in_class
+A: Tüm özgün sütunlarda tam satır,3618,7494,3876,0,0,Olumsuz,156
+A: Tüm özgün sütunlarda tam satır,3618,7494,3876,0,0,Nötr,189
+A: Tüm özgün sütunlarda tam satır,3618,7494,3876,0,0,Olumlu,7149
+B: Ürünler arasında birebir ham yorum metni,5268,18375,13107,925,269,Olumsuz,317
+B: Ürünler arasında birebir ham yorum metni,5268,18375,13107,925,269,Nötr,603
+B: Ürünler arasında birebir ham yorum metni,5268,18375,13107,925,269,Olumlu,17455
+C: Aynı ürün içinde birebir ham yorum metni,3795,7970,4175,290,76,Olumsuz,177
+C: Aynı ürün içinde birebir ham yorum metni,3795,7970,4175,290,76,Nötr,251
+C: Aynı ürün içinde birebir ham yorum metni,3795,7970,4175,290,76,Olumlu,7542
+D: Ürünler arasında tanısal normalize metin,5321,20136,14815,987,310,Olumsuz,386
+D: Ürünler arasında tanısal normalize metin,5321,20136,14815,987,310,Nötr,670
+D: Ürünler arasında tanısal normalize metin,5321,20136,14815,987,310,Olumlu,19080
+E: Aynı ürün içinde tanısal normalize metin,4073,8934,4861,407,105,Olumsuz,184
+E: Aynı ürün içinde tanısal normalize metin,4073,8934,4861,407,105,Nötr,286
+E: Aynı ürün içinde tanısal normalize metin,4073,8934,4861,407,105,Olumlu,8464

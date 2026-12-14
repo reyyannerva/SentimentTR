@@ -1,0 +1,78 @@
+{
+ "denetim": [
+  {
+   "öğe": "T02/model/model.safetensors",
+   "beklenen": "f35375362b6203ea",
+   "ok": true
+  },
+  {
+   "öğe": "T02/model/config.json",
+   "beklenen": "0607264bc48be204",
+   "ok": true
+  },
+  {
+   "öğe": "T02/tokenizer/tokenizer.json",
+   "beklenen": "e82f3a65aa9fd24f",
+   "ok": true
+  },
+  {
+   "öğe": "T02/tokenizer/vocab.txt",
+   "beklenen": "ca72d2012b1e46ed",
+   "ok": true
+  },
+  {
+   "öğe": "T02/tokenizer/tokenizer_config.json",
+   "beklenen": "a863b0d6fdec6d08",
+   "ok": true
+  },
+  {
+   "öğe": "T02/tokenizer/special_tokens_map.json",
+   "beklenen": "b6d346be366a7d1d",
+   "ok": true
+  },
+  {
+   "öğe": "T02/training_config.json",
+   "beklenen": "efb28581ed6dfe04",
+   "ok": true
+  },
+  {
+   "öğe": "T02/label_map.json",
+   "beklenen": "7ad2291e2dc51d26",
+   "ok": true
+  },
+  {
+   "öğe": "T02/reliability_calibrator.joblib",
+   "beklenen": "665ec4446608927a",
+   "ok": true
+  },
+  {
+   "öğe": "data/raw/trendyol.csv",
+   "beklenen": "ff7bc62104b73514",
+   "ok": true
+  },
+  {
+   "öğe": "data/processed/reviews_cleaned.csv",
+   "beklenen": "200d96bc818db0eb",
+   "ok": true
+  },
+  {
+   "öğe": "split_manifest bölüm sayıları",
+   "beklenen": "74409/15949/15946",
+   "ok": true
+  },
+  {
+   "öğe": "sentimenttr_g37_colab_paketi.zip",
+   "beklenen": "b7ac7aa2cd2dd7e1",
+   "ok": true
+  },
+  {
+   "öğe": "korunan izlenen yollar (g58-baslangic-kontrol-noktasi → çalışma kopyası)",
+   "beklenen": "fark yok",
+   "ok": true,
+   "farklı": []
+  }
+ ],
+ "toplam": 14,
+ "geçen": 14,
+ "bölümleme_parmak_izi_kayıtlı": "4aa0b26ace49a630"
+}

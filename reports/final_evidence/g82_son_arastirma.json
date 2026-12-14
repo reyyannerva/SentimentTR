@@ -1,0 +1,645 @@
+{
+ "protokol": "dev 5-kat grup-ayrık dış çapraz uydurma; ofsetler dev'de; validation bir kez; test yok; Holm ailesi = tüm G82 adayları (T02'ye karşı)",
+ "parca_raporu": {
+  "dev": {
+   "kayit": 7441,
+   "cok_parcali_kayit": 1773,
+   "parca": 4799
+  },
+  "val": {
+   "kayit": 15949,
+   "cok_parcali_kayit": 3915,
+   "parca": 10718
+  },
+  "a60": {
+   "kayit": 60,
+   "cok_parcali_kayit": 20,
+   "parca": 61
+  },
+  "a60_tam_metin_max_logit_farki": 1.3113021850585938e-06
+ },
+ "parca_ozellik_adlari": [
+  "ilk_Olumsuz",
+  "ilk_Nötr",
+  "ilk_Olumlu",
+  "son_Olumsuz",
+  "son_Nötr",
+  "son_Olumlu",
+  "maks_Olumsuz",
+  "maks_Nötr",
+  "maks_Olumlu",
+  "min_Olumsuz",
+  "min_Nötr",
+  "min_Olumlu",
+  "catisma",
+  "ilk_son_farkli",
+  "log_parca",
+  "cok_parcali"
+ ],
+ "hedef_dilim_teshisi": {
+  "çok parçalı": {
+   "n": 3915,
+   "nötr_payı": 0.076,
+   "T02 (referans)": {
+    "macro_f1": 0.6887,
+    "f1_Nötr": 0.4145
+   },
+   "M9 (öğretmen)": {
+    "macro_f1": 0.6893,
+    "f1_Nötr": 0.4105
+   },
+   "A2_KD_M9_dogrusal": {
+    "macro_f1": 0.69,
+    "f1_Nötr": 0.4133
+   },
+   "B0_T02_yeniden_kalibrasyon": {
+    "macro_f1": 0.6929,
+    "f1_Nötr": 0.426
+   },
+   "B1_T02+parca_ozellikleri": {
+    "macro_f1": 0.6841,
+    "f1_Nötr": 0.4255
+   },
+   "B2_M9+parca_ozellikleri": {
+    "macro_f1": 0.6951,
+    "f1_Nötr": 0.4256
+   }
+  },
+  "kutup çatışması ≥ 0,25": {
+   "n": 684,
+   "nötr_payı": 0.14,
+   "T02 (referans)": {
+    "macro_f1": 0.6452,
+    "f1_Nötr": 0.4238
+   },
+   "M9 (öğretmen)": {
+    "macro_f1": 0.6271,
+    "f1_Nötr": 0.3891
+   },
+   "A2_KD_M9_dogrusal": {
+    "macro_f1": 0.6501,
+    "f1_Nötr": 0.4219
+   },
+   "B0_T02_yeniden_kalibrasyon": {
+    "macro_f1": 0.649,
+    "f1_Nötr": 0.4286
+   },
+   "B1_T02+parca_ozellikleri": {
+    "macro_f1": 0.6374,
+    "f1_Nötr": 0.4393
+   },
+   "B2_M9+parca_ozellikleri": {
+    "macro_f1": 0.6329,
+    "f1_Nötr": 0.4016
+   }
+  }
+ },
+ "dev_siralamasi": [
+  "B2_M9+parca_ozellikleri",
+  "A5_sinif_duyarli_KD_dogrusal",
+  "B0_T02_yeniden_kalibrasyon",
+  "A1_fit+dev_sert_dogrusal",
+  "B1_T02+parca_ozellikleri",
+  "A6_fit+dev_sert_MLP",
+  "A2_KD_M9_dogrusal",
+  "A3_KD_M9_T2_dogrusal",
+  "A0_fit_sert_dogrusal",
+  "A4_KD_sert+yumusak_dogrusal",
+  "A7_KD_M9_MLP"
+ ],
+ "adaylar": {
+  "T02 (referans)": {
+   "dev_cf_macro_f1": 0.6807,
+   "dev_cf_f1_Nötr": 0.375,
+   "val_macro_f1": 0.6938,
+   "val_f1_Nötr": 0.4051,
+   "val_f1_Olumsuz": 0.7099,
+   "val_f1_Olumlu": 0.9663,
+   "val_precision_Nötr": 0.3448,
+   "val_recall_Nötr": 0.491,
+   "val_balanced_accuracy": 0.7037,
+   "aile": "referans"
+  },
+  "M9 (öğretmen)": {
+   "dev_cf_macro_f1": 0.7141,
+   "dev_cf_f1_Nötr": 0.4078,
+   "val_macro_f1": 0.7004,
+   "val_f1_Nötr": 0.4032,
+   "val_f1_Olumsuz": 0.7307,
+   "val_f1_Olumlu": 0.9674,
+   "val_precision_Nötr": 0.3605,
+   "val_recall_Nötr": 0.4574,
+   "val_balanced_accuracy": 0.7144,
+   "aile": "referans"
+  },
+  "A0_fit_sert_dogrusal": {
+   "dev_cf_macro_f1": 0.6799,
+   "dev_cf_f1_Nötr": 0.3667,
+   "val_macro_f1": 0.688,
+   "val_f1_Nötr": 0.4033,
+   "val_f1_Olumsuz": 0.695,
+   "val_f1_Olumlu": 0.9658,
+   "val_precision_Nötr": 0.3368,
+   "val_recall_Nötr": 0.5026,
+   "val_balanced_accuracy": 0.6992,
+   "aile": "A: damıtma",
+   "hipotez": "Kontrol: yalnız fit sert etiket (G56 cRT benzeri)",
+   "sure_sn": 3.7,
+   "a60_orneklem_ici": true,
+   "vs_T02": {
+    "fark": -0.0057,
+    "ga95": [
+     -0.0123,
+     0.0005
+    ],
+    "p_holm": 1.0,
+    "nötr_fark": -0.0018,
+    "nötr_ga95": [
+     -0.0144,
+     0.011
+    ]
+   },
+   "terfi": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": false,
+     "neutral_precision": true,
+     "dev_consistent": false
+    },
+    "eligible": false
+   }
+  },
+  "A1_fit+dev_sert_dogrusal": {
+   "dev_cf_macro_f1": 0.6827,
+   "dev_cf_f1_Nötr": 0.3783,
+   "val_macro_f1": 0.6903,
+   "val_f1_Nötr": 0.399,
+   "val_f1_Olumsuz": 0.7073,
+   "val_f1_Olumlu": 0.9647,
+   "val_precision_Nötr": 0.3348,
+   "val_recall_Nötr": 0.4935,
+   "val_balanced_accuracy": 0.7073,
+   "aile": "A: damıtma",
+   "hipotez": "Kontrol: dev'i sert etiketle eklemek (veri miktarı etkisi)",
+   "sure_sn": 8.9,
+   "a60_orneklem_ici": true,
+   "vs_T02": {
+    "fark": -0.0034,
+    "ga95": [
+     -0.0101,
+     0.0035
+    ],
+    "p_holm": 1.0,
+    "nötr_fark": -0.0062,
+    "nötr_ga95": [
+     -0.0196,
+     0.007
+    ]
+   },
+   "terfi": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": true,
+     "neutral_precision": true,
+     "dev_consistent": true
+    },
+    "eligible": false
+   }
+  },
+  "A2_KD_M9_dogrusal": {
+   "dev_cf_macro_f1": 0.6809,
+   "dev_cf_f1_Nötr": 0.3698,
+   "val_macro_f1": 0.6927,
+   "val_f1_Nötr": 0.3978,
+   "val_f1_Olumsuz": 0.7145,
+   "val_f1_Olumlu": 0.9657,
+   "val_precision_Nötr": 0.3511,
+   "val_recall_Nötr": 0.4587,
+   "val_balanced_accuracy": 0.7097,
+   "aile": "A: damıtma",
+   "hipotez": "M9 yumuşak hedefleri dev'de doğrusal öğrenciye aktarılır",
+   "sure_sn": 11.0,
+   "a60_orneklem_ici": true,
+   "vs_T02": {
+    "fark": -0.0011,
+    "ga95": [
+     -0.0086,
+     0.0063
+    ],
+    "p_holm": 1.0,
+    "nötr_fark": -0.0074,
+    "nötr_ga95": [
+     -0.0218,
+     0.0061
+    ]
+   },
+   "terfi": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": true,
+     "neutral_precision": true,
+     "dev_consistent": true
+    },
+    "eligible": false
+   },
+   "vs_M9": {
+    "fark": -0.0078,
+    "ga95": [
+     -0.0172,
+     0.0017
+    ],
+    "p_holm": 1.0
+   }
+  },
+  "A3_KD_M9_T2_dogrusal": {
+   "dev_cf_macro_f1": 0.6804,
+   "dev_cf_f1_Nötr": 0.3655,
+   "val_macro_f1": 0.6907,
+   "val_f1_Nötr": 0.3884,
+   "val_f1_Olumsuz": 0.7159,
+   "val_f1_Olumlu": 0.9679,
+   "val_precision_Nötr": 0.3782,
+   "val_recall_Nötr": 0.3992,
+   "val_balanced_accuracy": 0.6921,
+   "aile": "A: damıtma",
+   "hipotez": "Yumuşatılmış (T=2) öğretmen hedefleri",
+   "sure_sn": 10.9,
+   "a60_orneklem_ici": true,
+   "vs_T02": {
+    "fark": -0.003,
+    "ga95": [
+     -0.0119,
+     0.005
+    ],
+    "p_holm": 1.0,
+    "nötr_fark": -0.0167,
+    "nötr_ga95": [
+     -0.0363,
+     0.0003
+    ]
+   },
+   "terfi": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": false,
+     "neutral_precision": true,
+     "dev_consistent": false
+    },
+    "eligible": false
+   }
+  },
+  "A4_KD_sert+yumusak_dogrusal": {
+   "dev_cf_macro_f1": 0.6776,
+   "dev_cf_f1_Nötr": 0.3747,
+   "val_macro_f1": 0.6905,
+   "val_f1_Nötr": 0.4017,
+   "val_f1_Olumsuz": 0.7043,
+   "val_f1_Olumlu": 0.9656,
+   "val_precision_Nötr": 0.3418,
+   "val_recall_Nötr": 0.4871,
+   "val_balanced_accuracy": 0.7044,
+   "aile": "A: damıtma",
+   "hipotez": "Sert ve yumuşak hedefin eşit karışımı",
+   "sure_sn": 9.1,
+   "a60_orneklem_ici": true,
+   "vs_T02": {
+    "fark": -0.0033,
+    "ga95": [
+     -0.0095,
+     0.0027
+    ],
+    "p_holm": 1.0,
+    "nötr_fark": -0.0034,
+    "nötr_ga95": [
+     -0.016,
+     0.0081
+    ]
+   },
+   "terfi": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": true,
+     "neutral_precision": true,
+     "dev_consistent": false
+    },
+    "eligible": false
+   }
+  },
+  "A5_sinif_duyarli_KD_dogrusal": {
+   "dev_cf_macro_f1": 0.6863,
+   "dev_cf_f1_Nötr": 0.3872,
+   "val_macro_f1": 0.6909,
+   "val_f1_Nötr": 0.399,
+   "val_f1_Olumsuz": 0.7091,
+   "val_f1_Olumlu": 0.9647,
+   "val_precision_Nötr": 0.336,
+   "val_recall_Nötr": 0.491,
+   "val_balanced_accuracy": 0.7083,
+   "aile": "A: damıtma",
+   "hipotez": "Yalnız Nötr sınırındaki kayıtlarda yumuşak bilgi",
+   "sure_sn": 8.6,
+   "a60_orneklem_ici": true,
+   "vs_T02": {
+    "fark": -0.0029,
+    "ga95": [
+     -0.0094,
+     0.0038
+    ],
+    "p_holm": 1.0,
+    "nötr_fark": -0.0062,
+    "nötr_ga95": [
+     -0.0198,
+     0.0072
+    ]
+   },
+   "terfi": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": true,
+     "neutral_precision": true,
+     "dev_consistent": true
+    },
+    "eligible": false
+   }
+  },
+  "A6_fit+dev_sert_MLP": {
+   "dev_cf_macro_f1": 0.6815,
+   "dev_cf_f1_Nötr": 0.3691,
+   "val_macro_f1": 0.6865,
+   "val_f1_Nötr": 0.3915,
+   "val_f1_Olumsuz": 0.7006,
+   "val_f1_Olumlu": 0.9673,
+   "val_precision_Nötr": 0.3523,
+   "val_recall_Nötr": 0.4406,
+   "val_balanced_accuracy": 0.6833,
+   "aile": "A: damıtma",
+   "hipotez": "Kontrol: kapasite (MLP 256)",
+   "sure_sn": 65.9,
+   "a60_orneklem_ici": true,
+   "vs_T02": {
+    "fark": -0.0073,
+    "ga95": [
+     -0.0148,
+     -0.0003
+    ],
+    "p_holm": 1.0,
+    "nötr_fark": -0.0136,
+    "nötr_ga95": [
+     -0.0298,
+     0.0011
+    ]
+   },
+   "terfi": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": false,
+     "neutral_precision": true,
+     "dev_consistent": true
+    },
+    "eligible": false
+   }
+  },
+  "A7_KD_M9_MLP": {
+   "dev_cf_macro_f1": 0.6772,
+   "dev_cf_f1_Nötr": 0.372,
+   "val_macro_f1": 0.6871,
+   "val_f1_Nötr": 0.3865,
+   "val_f1_Olumsuz": 0.7077,
+   "val_f1_Olumlu": 0.967,
+   "val_precision_Nötr": 0.3517,
+   "val_recall_Nötr": 0.4289,
+   "val_balanced_accuracy": 0.6853,
+   "aile": "A: damıtma",
+   "hipotez": "M9 yumuşak hedefleri, MLP öğrenci (öğretmeni taklit kapasitesi)",
+   "sure_sn": 70.9,
+   "a60_orneklem_ici": true,
+   "vs_T02": {
+    "fark": -0.0067,
+    "ga95": [
+     -0.0142,
+     0.0002
+    ],
+    "p_holm": 1.0,
+    "nötr_fark": -0.0186,
+    "nötr_ga95": [
+     -0.0363,
+     -0.0034
+    ]
+   },
+   "terfi": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": false,
+     "neutral_precision": true,
+     "dev_consistent": false
+    },
+    "eligible": false
+   },
+   "vs_M9": {
+    "fark": -0.0134,
+    "ga95": [
+     -0.0236,
+     -0.0034
+    ],
+    "p_holm": 1.0
+   }
+  },
+  "B0_T02_yeniden_kalibrasyon": {
+   "dev_cf_macro_f1": 0.6833,
+   "dev_cf_f1_Nötr": 0.3791,
+   "val_macro_f1": 0.6923,
+   "val_f1_Nötr": 0.408,
+   "val_f1_Olumsuz": 0.7033,
+   "val_f1_Olumlu": 0.9657,
+   "val_precision_Nötr": 0.337,
+   "val_recall_Nötr": 0.5168,
+   "val_balanced_accuracy": 0.7054,
+   "aile": "B: parça birleştirme",
+   "hipotez": "Kontrol: yalnız T02 tam metin log-olasılığı üzerinde LR",
+   "C": 1.0,
+   "sure_sn": 2.7,
+   "vs_T02": {
+    "fark": -0.0015,
+    "ga95": [
+     -0.0059,
+     0.0031
+    ],
+    "p_holm": 1.0,
+    "nötr_fark": 0.0028,
+    "nötr_ga95": [
+     -0.0057,
+     0.012
+    ]
+   },
+   "terfi": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": true,
+     "neutral_precision": true,
+     "dev_consistent": true
+    },
+    "eligible": false
+   }
+  },
+  "B1_T02+parca_ozellikleri": {
+   "dev_cf_macro_f1": 0.6827,
+   "dev_cf_f1_Nötr": 0.3814,
+   "val_macro_f1": 0.6916,
+   "val_f1_Nötr": 0.4052,
+   "val_f1_Olumsuz": 0.7051,
+   "val_f1_Olumlu": 0.9645,
+   "val_precision_Nötr": 0.3296,
+   "val_recall_Nötr": 0.5258,
+   "val_balanced_accuracy": 0.7093,
+   "aile": "B: parça birleştirme",
+   "hipotez": "Cümle/karşıtlık parçalarının duygu özetleri T02'ye bilgi ekler",
+   "C": 0.03,
+   "sure_sn": 4.0,
+   "vs_T02": {
+    "fark": -0.0022,
+    "ga95": [
+     -0.0079,
+     0.0035
+    ],
+    "p_holm": 1.0,
+    "nötr_fark": 0.0001,
+    "nötr_ga95": [
+     -0.011,
+     0.0116
+    ]
+   },
+   "terfi": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": true,
+     "neutral_precision": true,
+     "dev_consistent": true
+    },
+    "eligible": false
+   }
+  },
+  "B2_M9+parca_ozellikleri": {
+   "dev_cf_macro_f1": 0.6975,
+   "dev_cf_f1_Nötr": 0.3888,
+   "val_macro_f1": 0.6994,
+   "val_f1_Nötr": 0.4039,
+   "val_f1_Olumsuz": 0.7271,
+   "val_f1_Olumlu": 0.9674,
+   "val_precision_Nötr": 0.3624,
+   "val_recall_Nötr": 0.4561,
+   "val_balanced_accuracy": 0.7163,
+   "aile": "B: parça birleştirme",
+   "hipotez": "Parça özetleri 9 modelli yığına tamamlayıcı bilgi ekler",
+   "C": 0.3,
+   "sure_sn": 8.2,
+   "vs_T02": {
+    "fark": 0.0057,
+    "ga95": [
+     -0.0053,
+     0.017
+    ],
+    "p_holm": 1.0,
+    "nötr_fark": -0.0012,
+    "nötr_ga95": [
+     -0.0218,
+     0.0187
+    ]
+   },
+   "terfi": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": true,
+     "neutral_precision": true,
+     "dev_consistent": true
+    },
+    "eligible": false
+   },
+   "vs_M9": {
+    "fark": -0.001,
+    "ga95": [
+     -0.0079,
+     0.0058
+    ],
+    "p_holm": 1.0
+   }
+  }
+ },
+ "a60_teshis": {
+  "not": "A60 eğitimde kullanılmadı. A60 fit bölümündedir: T02 ve A ailesi için örneklem-içi; B ailesinin birleştiricisi dev'de eğitildi ama T02 girdisi örneklem-içidir. n = 60.",
+  "sonuclar": {
+   "T02 (referans)": {
+    "n": 60,
+    "uyum": 0.75,
+    "kappa": 0.615,
+    "macro_f1": 0.696
+   },
+   "A0_fit_sert_dogrusal": {
+    "n": 60,
+    "uyum": 0.783,
+    "kappa": 0.668,
+    "macro_f1": 0.735
+   },
+   "A1_fit+dev_sert_dogrusal": {
+    "n": 60,
+    "uyum": 0.8,
+    "kappa": 0.686,
+    "macro_f1": 0.738
+   },
+   "A2_KD_M9_dogrusal": {
+    "n": 60,
+    "uyum": 0.833,
+    "kappa": 0.734,
+    "macro_f1": 0.768
+   },
+   "A3_KD_M9_T2_dogrusal": {
+    "n": 60,
+    "uyum": 0.817,
+    "kappa": 0.708,
+    "macro_f1": 0.754
+   },
+   "A4_KD_sert+yumusak_dogrusal": {
+    "n": 60,
+    "uyum": 0.8,
+    "kappa": 0.686,
+    "macro_f1": 0.738
+   },
+   "A5_sinif_duyarli_KD_dogrusal": {
+    "n": 60,
+    "uyum": 0.8,
+    "kappa": 0.686,
+    "macro_f1": 0.738
+   },
+   "A6_fit+dev_sert_MLP": {
+    "n": 60,
+    "uyum": 0.733,
+    "kappa": 0.59,
+    "macro_f1": 0.681
+   },
+   "A7_KD_M9_MLP": {
+    "n": 60,
+    "uyum": 0.75,
+    "kappa": 0.611,
+    "macro_f1": 0.695
+   },
+   "B0_T02_yeniden_kalibrasyon": {
+    "n": 60,
+    "uyum": 0.75,
+    "kappa": 0.615,
+    "macro_f1": 0.696
+   },
+   "B1_T02+parca_ozellikleri": {
+    "n": 60,
+    "uyum": 0.8,
+    "kappa": 0.69,
+    "macro_f1": 0.751
+   },
+   "yildiz_etiketi": {
+    "n": 60,
+    "uyum": 0.733,
+    "kappa": 0.577,
+    "macro_f1": 0.648
+   }
+  }
+ },
+ "sure_sn": 310.7
+}

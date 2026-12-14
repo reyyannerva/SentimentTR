@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "seconds": 19.0,
+ "cells": 26,
+ "errors": [],
+ "stderr_outputs": [
+  {
+   "cell": 12,
+   "text": "<proje_koku>\\.venv\\Lib\\site-packages\\tqdm\\auto.py:21: TqdmWarning: IProgress not found. Please update jupyter and ipywidgets. See https://ipywidgets.readthedocs.io/en/stable/user_install.html\n  from .autonotebook import tqdm as notebook_tqdm\n"
+  }
+ ],
+ "packages": [
+  "g57_ara_S1_20261214_1215.zip",
+  "g57_ara_S2_20261214_1215.zip",
+  "g57_sonuclar_SMOKE_TEST_20261214_1215.zip"
+ ],
+ "result_table_exists": true,
+ "note": "CPU, SMOKE_TEST, küçük rastgele modeller: kod yolu denetimi; skorlar anlamsızdır, GPU davranışı doğrulanmaz."
+}

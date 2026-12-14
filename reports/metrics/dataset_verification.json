@@ -1,0 +1,162 @@
+{
+  "acquisition": {
+    "archive_members": [
+      {
+        "compressed_size_bytes": 3166810,
+        "is_directory": false,
+        "name": "trendyol.csv",
+        "uncompressed_size_bytes": 16559393
+      }
+    ],
+    "copied_archive_sha256": "8f241151d2a12a867639676da6a690005c9db6b1a18d4e8cf67b6ecf00c70725",
+    "copied_archive_size_bytes": 3166972,
+    "original_and_copy_sha256_match": true,
+    "original_archive_sha256": "8f241151d2a12a867639676da6a690005c9db6b1a18d4e8cf67b6ecf00c70725",
+    "original_archive_size_bytes": 3166972,
+    "original_archive_unchanged_during_acquisition": true,
+    "project_archive_filename": "trendyol.csv.zip",
+    "selected_member": "trendyol.csv",
+    "source_archive_filename": "trendyol.csv.zip"
+  },
+  "dataset_file": {
+    "archive_member_sha256": "ff7bc62104b7351484a97e139df5d362b5a5284bdb31a46436056b19087f6b18",
+    "columns": [
+      "product_name",
+      "review_rating",
+      "review_body"
+    ],
+    "compressed_member_size_bytes": 3166810,
+    "csv_parser_field_types": {
+      "product_name": "string",
+      "review_body": "string",
+      "review_rating": "string"
+    },
+    "delimiter": ",",
+    "duplicates": {
+      "exact_duplicate_groups": 3618,
+      "exact_duplicate_rows_beyond_first": 3876,
+      "rows_beyond_first_in_multiple_rating_text_groups": 7076,
+      "rows_in_exact_duplicate_groups": 7494,
+      "rows_in_multiple_rating_text_groups": 8001,
+      "rows_in_multiple_sentiment_text_groups": 3980,
+      "unique_nonblank_raw_review_texts": 97073,
+      "unique_raw_texts_with_multiple_ratings": 925,
+      "unique_raw_texts_with_multiple_sentiments": 269
+    },
+    "encoding": "utf-8",
+    "file_matches_archive_member": true,
+    "filename": "trendyol.csv",
+    "invalid_rating_count": 0,
+    "logical_column_types": {
+      "product_name": "string",
+      "review_body": "string",
+      "review_rating": "integer-like text, validated as integer"
+    },
+    "missing_values_by_column": {
+      "product_name": 0,
+      "review_body": 0,
+      "review_rating": 0
+    },
+    "missing_values_total": 0,
+    "rating_counts": {
+      "1": 3974,
+      "2": 2008,
+      "3": 5252,
+      "4": 12646,
+      "5": 86300
+    },
+    "rating_out_of_range_count": 0,
+    "rating_value_types": {
+      "integer": 110180,
+      "missing": 0,
+      "non_integer_numeric": 0,
+      "non_numeric": 0,
+      "whitespace_only": 0
+    },
+    "rating_whitespace_padded_count": 0,
+    "required_columns": [
+      "product_name",
+      "review_rating",
+      "review_body"
+    ],
+    "row_count": 110180,
+    "sentiment_counts": {
+      "Nötr": 5252,
+      "Olumlu": 98946,
+      "Olumsuz": 5982
+    },
+    "sentiment_percentages": {
+      "Nötr": 4.77,
+      "Olumlu": 89.8,
+      "Olumsuz": 5.43
+    },
+    "sha256": "ff7bc62104b7351484a97e139df5d362b5a5284bdb31a46436056b19087f6b18",
+    "size_bytes": 16559393,
+    "uncompressed_member_size_bytes": 16559393,
+    "unexpected_columns": [],
+    "unique_nonblank_products": 735,
+    "valid_rating_count": 110180,
+    "validation": {
+      "errors": [],
+      "malformed_record_count": 0,
+      "status": "passed"
+    },
+    "whitespace_only_values_by_column": {
+      "product_name": 0,
+      "review_body": 0,
+      "review_rating": 0
+    },
+    "whitespace_only_values_total": 0
+  },
+  "historical_proposal_comparison": {
+    "duplicate_counting_definition": "Metin çakışmaları review_body değerinin birebir eşitliğiyle hesaplanır; boş/yalnızca boşluk içeren metinler dışarıda bırakılır. Puan çakışması geçerli tamsayı yıldız puanlarındaki farklılıktır; duygu çakışması türetilmiş sınıflardaki farklılıktır.",
+    "historical_978_explanation": "Birebir boş olmayan ham review_body için 925 farklı puan çakışmalı metin grubu, bu gruplarda 8001 satır ve ilk satır dışında 7076 tekrar vardır. Bu açık sayımların hiçbiri 978 değildir. Başka normalizasyon veya ürün anahtarı tanımları bu temel doğrulamada uygulanmamıştır.",
+    "historical_978_reproduced": false,
+    "reported": {
+      "exact_duplicate_rows_beyond_first": 3876,
+      "missing_values": 0,
+      "reviews": 110180,
+      "reviews_repeated_with_different_ratings": 978,
+      "sentiment_percentages": {
+        "Nötr": 4.8,
+        "Olumlu": 89.8,
+        "Olumsuz": 5.4
+      },
+      "unique_products": 735
+    },
+    "source": "Önceki proje önerisinde bildirilen değerler; yerel kaynak olarak bağımsız doğrulanmamış tarihsel beyan.",
+    "verified": {
+      "exact_duplicate_rows_beyond_first": 3876,
+      "missing_values": 0,
+      "reviews": 110180,
+      "rows_beyond_first_in_multiple_rating_text_groups": 7076,
+      "rows_in_multiple_rating_text_groups": 8001,
+      "sentiment_percentages": {
+        "Nötr": 4.77,
+        "Olumlu": 89.8,
+        "Olumsuz": 5.43
+      },
+      "unique_products": 735,
+      "unique_raw_texts_with_multiple_ratings": 925
+    }
+  },
+  "official_source": {
+    "collection_method": "Kaggle sayfasında web scraping olarak açıklanmıştır.",
+    "description": "Trendyol.com ürün yorumları ve puanları; Kaggle sayfasına göre web kazıyıcıyla toplanmıştır.",
+    "license": "MIT",
+    "local_archive_identity_confirmed_by_official_checksum": false,
+    "official_displayed_file_size": "16.56 MB",
+    "official_file_name": "trendyol.csv",
+    "official_page_version": 1,
+    "public_metadata_verified": true,
+    "publisher": "alpsencerzdemir",
+    "scraper_source_url": "https://github.com/Alpsencer68/trendyol_comment_scraper",
+    "url": "https://www.kaggle.com/datasets/alpsencerzdemir/trendyol-product-reviews-and-ratings-dataset"
+  },
+  "report_schema_version": 1,
+  "validation": {
+    "errors": [],
+    "status": "passed"
+  },
+  "verified_at_utc": "2026-12-11T12:59:31.782127+00:00"
+}

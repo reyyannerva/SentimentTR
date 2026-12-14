@@ -1,0 +1,38 @@
+{
+ "stage": "G30 temiz ortam yeniden test",
+ "run": "2026-12-13T11:42:10",
+ "environment": ".tmp/temiz_ortam (G27'de sıfırdan kurulan ayrı venv; bu turda YENİDEN KURULMADI, aynı ortam yeniden kullanıldı; paket -e ile kurulu olduğundan güncel kaynak test edildi)",
+ "pip_check": "No broken requirements found.",
+ "portable_suite": {
+  "command": "pytest -m \"not devenv\"",
+  "passed": 279,
+  "failed": 0,
+  "deselected": 2,
+  "warnings": 3
+ },
+ "full_suite_in_clean_env": {
+  "command": "pytest",
+  "passed": 279,
+  "failed": 2,
+  "failed_tests": [
+   "tests/test_environment.py::test_interpreter_is_project_venv",
+   "tests/test_environment.py::test_notebook_execution_with_project_kernel"
+  ],
+  "reason": "Bu iki test `devenv` olarak işaretlendi: geliştirme makinesinin kimliğini (proje .venv, 'sentimenttr' Jupyter çekirdeği) denetler. Testler zayıflatılmadı veya silinmedi; geliştirme ortamında varsayılan pytest bunları çalıştırır ve geçerler. Taşınabilir karşılık: test_notebook_execution_with_current_interpreter."
+ },
+ "dev_env_suite": {
+  "command": "pytest",
+  "passed": 281,
+  "failed": 0,
+  "warnings": 3
+ },
+ "warnings_explained": [
+  "sklearn MLPClassifier: test_advanced duman testinde bilinçli olarak çok küçük sentetik veri (batch_size kırpma uyarısı ve log(0) çalışma zamanı uyarısı) — test verisi kaynaklı, üretim kodunu etkilemez",
+  "zmq/tornado: Windows Proactor olay döngüsü uyarısı (üçüncü taraf, Jupyter çekirdeği testi)"
+ ],
+ "not_covered": [
+  "Bu turda sıfırdan yeni venv kurulumu yapılmadı (G27 kurulumu yeniden kullanıldı)",
+  "Başka makine / işletim sistemi denenmedi",
+  "Colab GPU ortamı yerelde test edilemez"
+ ]
+}

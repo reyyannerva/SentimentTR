@@ -1,0 +1,13 @@
+grup,aday,açıklama,accuracy,macro_f1,weighted_f1,f1_Olumsuz,f1_Nötr,f1_Olumlu,genelleme_açığı,eğitim_sn,çıkarım
+G08,E00,Çoğunluk sınıfı tabanı,0.895856,0.315022,0.846644,0.0,0.0,0.945067,,0.102,"0.007 sn (15.949 metin, vektörler hazır)"
+G08,E02,Kelime TF-IDF + Dengeli Lojistik Regresyon,0.856041,0.617094,0.880614,0.640562,0.282821,0.9279,,15.268,"0.008 sn (15.949 metin, vektörler hazır)"
+G09,G09-049,"Kelime+karakter TF-IDF, LR+LinearSVC skor topluluğu",0.908207,0.653243,0.911516,0.675283,0.326579,0.957868,0.18192,34.827,"0.126 sn (15.949 metin, vektörler hazır)"
+G09,G09-050,G09-049 + OOF ofset,0.89711,0.652197,0.906659,0.666667,0.337536,0.952388,0.172352,34.827,"0.126 sn (15.949 metin, vektörler hazır)"
+G09.1,G091-002,Hiyerarşik (olumlu/değil → olumsuz/nötr),0.904508,0.634064,0.908218,0.609415,0.334954,0.957823,0.162728,25.762,"0.080 sn (15.949 metin, vektörler hazır)"
+G09.1,G091-003,"Beş yıldız hedefli, üç sınıfa toplanmış",0.920434,0.635033,0.913582,0.67433,0.267327,0.963443,0.210418,252.586,"0.086 sn (15.949 metin, vektörler hazır)"
+G09.1,G091-010,"min_df=3 kelime+karakter, LR+SVC topluluğu (G09.1 seçilen)",0.908333,0.657076,0.91211,0.681011,0.332355,0.957863,0.165278,63.47,"0.112 sn (15.949 metin, vektörler hazır)"
+G09.1,G091-012,Dondurulmuş e5-small gömme + LR,0.88551,0.606144,0.893556,0.588177,0.284761,0.945493,0.023206,21.456,"0.080 sn (15.949 metin, vektörler hazır)"
+G09.1,G091-019,Sözcüksel + e5 skor füzyonu (w=0.2),0.909461,0.656841,0.912617,0.680279,0.331737,0.958508,0.156576,0.0,"0.172 sn (15.949 metin, vektörler hazır)"
+G09.2,T01,BERTurk ince ayar,0.924196,0.651274,0.919223,0.698327,0.288387,0.967109,0.043224,295.9,30.3 ms/metin (CPU)
+G09.2,T02,BERTurk ince ayar,0.921625,0.692217,0.924993,0.719416,0.390526,0.966708,0.148974,589.1,28.5 ms/metin (CPU)
+G09.2,T04(T02+G091-010),Füzyon w=0.6,0.921939,0.6925,0.924863,0.721569,0.389443,0.966488,,,

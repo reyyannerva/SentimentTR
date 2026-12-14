@@ -1,0 +1,14 @@
+{
+ "notebook": "notebooks/06_sentimenttr_advanced_research_colab.ipynb",
+ "code_cells": 35,
+ "executed_cells": 35,
+ "errors": [],
+ "client_error": null,
+ "seconds": 174.8,
+ "result_zips": [
+  "g37_sonuclar_SMOKE_TEST_20261213_1316.zip"
+ ],
+ "figures": 26,
+ "note": "Küçük rastgele model, CPU, SMOKE_TEST. Skorlar anlamsızdır; GPU eğitimi değildir.",
+ "ok": true
+}

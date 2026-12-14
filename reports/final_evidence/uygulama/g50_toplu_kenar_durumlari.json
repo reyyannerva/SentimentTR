@@ -1,0 +1,353 @@
+{
+ "durum_sayisi": 17,
+ "uyumlu": 17,
+ "beklenmeyen_istisna": 0,
+ "durumlar": [
+  {
+   "durum": "gecerli_utf8",
+   "bayt": 76,
+   "beklenen": "kabul",
+   "sonuc": "kabul",
+   "kodlama": "utf-8-sig",
+   "satir": 3,
+   "sutunlar": [
+    "yorum",
+    "puan"
+   ],
+   "secilen_metin_sutunu": "yorum",
+   "gecerli_tahmin": 3,
+   "gecersiz": 0,
+   "girdi_durumlari": {
+    "ok": 3
+   },
+   "tahminler": {
+    "Olumlu": 1,
+    "Olumsuz": 1,
+    "Nötr": 1
+   },
+   "indirilen_satir": 3,
+   "indirmede_tehlikeli_hucre": 0,
+   "satir_kaybi_yok": true,
+   "sure_s": 0.079,
+   "uyumlu": true
+  },
+  {
+   "durum": "gecerli_utf8_bom",
+   "bayt": 79,
+   "beklenen": "kabul",
+   "sonuc": "kabul",
+   "kodlama": "utf-8-sig",
+   "satir": 3,
+   "sutunlar": [
+    "yorum",
+    "puan"
+   ],
+   "secilen_metin_sutunu": "yorum",
+   "gecerli_tahmin": 3,
+   "gecersiz": 0,
+   "girdi_durumlari": {
+    "ok": 3
+   },
+   "tahminler": {
+    "Olumlu": 1,
+    "Olumsuz": 1,
+    "Nötr": 1
+   },
+   "indirilen_satir": 3,
+   "indirmede_tehlikeli_hucre": 0,
+   "satir_kaybi_yok": true,
+   "sure_s": 0.028,
+   "uyumlu": true
+  },
+  {
+   "durum": "gecerli_noktali_virgul",
+   "bayt": 76,
+   "beklenen": "kabul",
+   "sonuc": "kabul",
+   "kodlama": "utf-8-sig",
+   "satir": 3,
+   "sutunlar": [
+    "yorum",
+    "puan"
+   ],
+   "secilen_metin_sutunu": "yorum",
+   "gecerli_tahmin": 3,
+   "gecersiz": 0,
+   "girdi_durumlari": {
+    "ok": 3
+   },
+   "tahminler": {
+    "Olumlu": 1,
+    "Olumsuz": 1,
+    "Nötr": 1
+   },
+   "indirilen_satir": 3,
+   "indirmede_tehlikeli_hucre": 0,
+   "satir_kaybi_yok": true,
+   "sure_s": 0.026,
+   "uyumlu": true
+  },
+  {
+   "durum": "gecerli_cp1254",
+   "bayt": 69,
+   "beklenen": "kabul",
+   "sonuc": "kabul",
+   "kodlama": "cp1254",
+   "satir": 3,
+   "sutunlar": [
+    "yorum",
+    "puan"
+   ],
+   "secilen_metin_sutunu": "yorum",
+   "gecerli_tahmin": 3,
+   "gecersiz": 0,
+   "girdi_durumlari": {
+    "ok": 3
+   },
+   "tahminler": {
+    "Olumlu": 1,
+    "Olumsuz": 1,
+    "Nötr": 1
+   },
+   "indirilen_satir": 3,
+   "indirmede_tehlikeli_hucre": 0,
+   "satir_kaybi_yok": true,
+   "sure_s": 0.026,
+   "uyumlu": true
+  },
+  {
+   "durum": "bos_dosya",
+   "bayt": 0,
+   "beklenen": "hata",
+   "sonuc": "hata",
+   "mesaj": "Dosya boş.",
+   "uyumlu": true
+  },
+  {
+   "durum": "yalniz_baslik",
+   "bayt": 11,
+   "beklenen": "hata",
+   "sonuc": "hata",
+   "mesaj": "CSV dosyasında veri satırı bulunamadı.",
+   "uyumlu": true
+  },
+  {
+   "durum": "yalniz_bosluk",
+   "bayt": 7,
+   "beklenen": "hata",
+   "sonuc": "hata",
+   "mesaj": "Dosya boş.",
+   "uyumlu": true
+  },
+  {
+   "durum": "metin_sutunu_adi_yok",
+   "bayt": 41,
+   "beklenen": "kabul (sütun tahmini)",
+   "sonuc": "kabul",
+   "kodlama": "utf-8-sig",
+   "satir": 2,
+   "sutunlar": [
+    "aciklama",
+    "x"
+   ],
+   "secilen_metin_sutunu": "aciklama",
+   "gecerli_tahmin": 2,
+   "gecersiz": 0,
+   "girdi_durumlari": {
+    "ok": 2
+   },
+   "tahminler": {
+    "Olumlu": 1,
+    "Olumsuz": 1
+   },
+   "indirilen_satir": 2,
+   "indirmede_tehlikeli_hucre": 0,
+   "satir_kaybi_yok": true,
+   "sure_s": 0.021,
+   "uyumlu": true
+  },
+  {
+   "durum": "gecersiz_puanlar",
+   "bayt": 55,
+   "beklenen": "kabul (puan yok sayılır/işaretlenir)",
+   "sonuc": "kabul",
+   "kodlama": "utf-8-sig",
+   "satir": 4,
+   "sutunlar": [
+    "yorum",
+    "puan"
+   ],
+   "secilen_metin_sutunu": "yorum",
+   "gecerli_tahmin": 4,
+   "gecersiz": 0,
+   "girdi_durumlari": {
+    "ok": 4
+   },
+   "tahminler": {
+    "Olumlu": 2,
+    "Olumsuz": 1,
+    "Nötr": 1
+   },
+   "indirilen_satir": 4,
+   "indirmede_tehlikeli_hucre": 0,
+   "satir_kaybi_yok": true,
+   "sure_s": 0.02,
+   "uyumlu": true
+  },
+  {
+   "durum": "bos_ve_anlamsiz_satirlar",
+   "bayt": 46,
+   "beklenen": "kabul (satırlar geçersiz olarak işaretlenir, atılmaz)",
+   "sonuc": "kabul",
+   "kodlama": "utf-8-sig",
+   "satir": 4,
+   "sutunlar": [
+    "yorum"
+   ],
+   "secilen_metin_sutunu": "yorum",
+   "gecerli_tahmin": 2,
+   "gecersiz": 2,
+   "girdi_durumlari": {
+    "invalid": 1,
+    "unsupported": 1,
+    "warning": 1,
+    "ok": 1
+   },
+   "tahminler": {
+    "Olumlu": 2
+   },
+   "indirilen_satir": 4,
+   "indirmede_tehlikeli_hucre": 0,
+   "satir_kaybi_yok": true,
+   "sure_s": 0.044,
+   "uyumlu": true
+  },
+  {
+   "durum": "yinelenen_satirlar",
+   "bayt": 48,
+   "beklenen": "kabul",
+   "sonuc": "kabul",
+   "kodlama": "utf-8-sig",
+   "satir": 3,
+   "sutunlar": [
+    "yorum"
+   ],
+   "secilen_metin_sutunu": "yorum",
+   "gecerli_tahmin": 3,
+   "gecersiz": 0,
+   "girdi_durumlari": {
+    "ok": 3
+   },
+   "tahminler": {
+    "Olumlu": 3
+   },
+   "indirilen_satir": 3,
+   "indirmede_tehlikeli_hucre": 0,
+   "satir_kaybi_yok": true,
+   "sure_s": 0.023,
+   "uyumlu": true
+  },
+  {
+   "durum": "formul_enjeksiyonu",
+   "bayt": 111,
+   "beklenen": "kabul + indirmede nötrleştirme",
+   "sonuc": "kabul",
+   "kodlama": "utf-8-sig",
+   "satir": 4,
+   "sutunlar": [
+    "yorum",
+    "not"
+   ],
+   "secilen_metin_sutunu": "yorum",
+   "gecerli_tahmin": 2,
+   "gecersiz": 2,
+   "girdi_durumlari": {
+    "unsupported": 2,
+    "warning": 1,
+    "ok": 1
+   },
+   "tahminler": {
+    "Olumlu": 1,
+    "Nötr": 1
+   },
+   "indirilen_satir": 4,
+   "indirmede_tehlikeli_hucre": 0,
+   "satir_kaybi_yok": true,
+   "sure_s": 0.044,
+   "indirilen_ornek": [
+    {
+     "yorum": "'=HYPERLINK(\"http://ornek.invalid\",\"tikla\")",
+     "not": "'=1+1"
+    },
+    {
+     "yorum": "'+SUM(A1:A2)",
+     "not": "'-2"
+    },
+    {
+     "yorum": "'@cmd",
+     "not": "'\tx"
+    }
+   ],
+   "uyumlu": true
+  },
+  {
+   "durum": "html_icerik",
+   "bayt": 69,
+   "beklenen": "kabul (metin olarak)",
+   "sonuc": "kabul",
+   "kodlama": "utf-8-sig",
+   "satir": 2,
+   "sutunlar": [
+    "yorum"
+   ],
+   "secilen_metin_sutunu": "yorum",
+   "gecerli_tahmin": 2,
+   "gecersiz": 0,
+   "girdi_durumlari": {
+    "ok": 2
+   },
+   "tahminler": {
+    "Olumlu": 1,
+    "Olumsuz": 1
+   },
+   "indirilen_satir": 2,
+   "indirmede_tehlikeli_hucre": 0,
+   "satir_kaybi_yok": true,
+   "sure_s": 0.046,
+   "uyumlu": true
+  },
+  {
+   "durum": "satir_siniri_asimi_2001",
+   "bayt": 36915,
+   "beklenen": "hata",
+   "sonuc": "hata",
+   "mesaj": "Satır sayısı 2.000 sınırını aşıyor. Dosyayı bölerek yükleyin.",
+   "uyumlu": true
+  },
+  {
+   "durum": "boyut_siniri_asimi_6mb",
+   "bayt": 6306306,
+   "beklenen": "hata",
+   "sonuc": "hata",
+   "mesaj": "Dosya boyutu 6,0 MB; üst sınır 5 MB.",
+   "uyumlu": true
+  },
+  {
+   "durum": "ikili_dosya",
+   "bayt": 12800,
+   "beklenen": "hata",
+   "sonuc": "hata",
+   "mesaj": "CSV okunamadı (ParserError). Ayırıcıyı ve tırnak işaretlerini kontrol edin.",
+   "uyumlu": true
+  },
+  {
+   "durum": "bozuk_tirnak",
+   "bayt": 42,
+   "beklenen": "kabul veya anlaşılır hata",
+   "sonuc": "hata",
+   "mesaj": "CSV okunamadı (ParserError). Ayırıcıyı ve tırnak işaretlerini kontrol edin.",
+   "uyumlu": true
+  }
+ ],
+ "not": "Sentetik test dosyaları .tmp/g50_csv/ altındadır; eğitimde kullanılmaz."
+}

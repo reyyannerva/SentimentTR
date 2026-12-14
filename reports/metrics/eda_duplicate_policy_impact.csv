@@ -1,0 +1,16 @@
+﻿policy,sentiment,original_rows,removed_rows,retained_rows,removed_percent,removed_total
+Yalnız tam satır tekrarlarını kaldır,Olumsuz,5982,78,5904,1.3039,3876
+Yalnız tam satır tekrarlarını kaldır,Nötr,5252,95,5157,1.8088,3876
+Yalnız tam satır tekrarlarını kaldır,Olumlu,98946,3703,95243,3.7424,3876
+Tutarlı normalize metinde tek temsilci,Olumsuz,5982,261,5721,4.3631,15125
+Tutarlı normalize metinde tek temsilci,Nötr,5252,575,4677,10.9482,15125
+Tutarlı normalize metinde tek temsilci,Olumlu,98946,14289,84657,14.4412,15125
+"Tüm kayıtları koru, normalize grubu bölme",Olumsuz,5982,0,5982,0.0,0
+"Tüm kayıtları koru, normalize grubu bölme",Nötr,5252,0,5252,0.0,0
+"Tüm kayıtları koru, normalize grubu bölme",Olumlu,98946,0,98946,0.0,0
+Yalnız duygu çelişkili grupları karantinaya al,Olumsuz,5982,113,5869,1.889,5245
+Yalnız duygu çelişkili grupları karantinaya al,Nötr,5252,479,4773,9.1203,5245
+Yalnız duygu çelişkili grupları karantinaya al,Olumlu,98946,4653,94293,4.7026,5245
+Çelişkili grupları yalnız eğitimde tut,Olumsuz,5982,0,5982,0.0,0
+Çelişkili grupları yalnız eğitimde tut,Nötr,5252,0,5252,0.0,0
+Çelişkili grupları yalnız eğitimde tut,Olumlu,98946,0,98946,0.0,0

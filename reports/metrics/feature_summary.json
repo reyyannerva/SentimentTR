@@ -1,0 +1,90 @@
+{
+  "representations": {
+    "word": {
+      "representation": "word",
+      "config": {
+        "analyzer": "word",
+        "token_pattern": "(?u)\\w+|[^\\w\\s]",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "lowercase": false,
+        "dtype": "float32"
+      },
+      "vocabulary_size": 77053,
+      "fit_transform_train_seconds": 5.44,
+      "transform_validation_seconds": 0.899,
+      "train_matrix": {
+        "shape": [
+          74409,
+          77053
+        ],
+        "nnz": 1266367,
+        "density": 0.00022087,
+        "sparsity": 0.99977913,
+        "mean_nnz_per_row": 17.019,
+        "empty_rows": 102
+      },
+      "validation_matrix": {
+        "shape": [
+          15949,
+          77053
+        ],
+        "nnz": 259942,
+        "density": 0.00021152,
+        "sparsity": 0.99978848,
+        "mean_nnz_per_row": 16.298,
+        "empty_rows": 45
+      }
+    },
+    "char": {
+      "representation": "char",
+      "config": {
+        "analyzer": "char",
+        "ngram_range": [
+          3,
+          5
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "lowercase": false,
+        "dtype": "float32"
+      },
+      "vocabulary_size": 162561,
+      "fit_transform_train_seconds": 29.435,
+      "transform_validation_seconds": 5.974,
+      "train_matrix": {
+        "shape": [
+          74409,
+          162561
+        ],
+        "nnz": 13808062,
+        "density": 0.00114154,
+        "sparsity": 0.99885846,
+        "mean_nnz_per_row": 185.57,
+        "empty_rows": 14
+      },
+      "validation_matrix": {
+        "shape": [
+          15949,
+          162561
+        ],
+        "nnz": 2944704,
+        "density": 0.00113577,
+        "sparsity": 0.99886423,
+        "mean_nnz_per_row": 184.633,
+        "empty_rows": 4
+      }
+    }
+  },
+  "pipeline": "SentimentTR G07 TF-IDF features",
+  "input_column": "clean_text",
+  "fit_partition": "train",
+  "transform_partitions": [
+    "validation"
+  ],
+  "assignment_fingerprint": "4aa0b26ace49a6302b1837cd9b7bd46579a6a6fc4d61797593b238081a7f7aaa"
+}

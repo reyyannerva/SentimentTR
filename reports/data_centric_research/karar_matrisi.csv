@@ -1,0 +1,11 @@
+yön,kanıt,karar
+"G57 tek modelleri (Qwen3 LoRA, BERTurk+TAPT, XLM-R large)","val −0,005 … −0,046; hiçbiri terfi ölçütünü sağlamadı",reddedildi
+Çeşitli kodlayıcı yığını (8 model + MT5 + TF-IDF),"val 0,6999 (Δ +0,0061, %95 GA −0,0035 … +0,0158, Holm p 1,00)",anlamlı değil; T02 korunur
+Ön işleme görünümleri P0–P11,"dev 0,638–0,665; en iyi P4 +0,008 (gürültü eşiği ≈0,015)",transformer eğitimi gerekçesi yok
+Ürün bağlamı,"dev −0,008; ürün-ayrık −0,009; ürün adı tek başına 0,41",reddedildi
+Dilsel özellikler,"dev −0,005",reddedildi
+Gürültü-farkında ağırlık (CL),"dev −0,002 … +0,001",reddedildi
+Sıralı (beklenen yıldız) karar,"val −0,010",reddedildi
+Seçici tahmin (genel güven eşiği),Nötr ilk reddedilir; kabul edilenlerde Macro-F1 düşer,Macro-F1 için reddedildi
+İnsan etiketiyle görev yeniden tanımı,"yıldız→duygu vekilinin tavanı (G63, literatür)",SAHİBİN ONAYI GEREKİR
+Yeni GPU defteri (08),taramada desteklenen aday yok,hazırlanmadı (gerekçeli)

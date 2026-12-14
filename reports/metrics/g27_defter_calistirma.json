@@ -1,0 +1,56 @@
+{
+  "stage": "G27 defter yürütme",
+  "kernel": "python3 (proje .venv)",
+  "python": "3.12.3",
+  "executed_copies": ".tmp/g27/notebooks (Git dışı)",
+  "run": "2026-12-14T12:15:32",
+  "notebooks": [
+    {
+      "notebook": "01_veri_analizi.ipynb",
+      "status": "başarılı",
+      "error": null,
+      "seconds": 11.9,
+      "code_cells": 6,
+      "executed_cells": 6,
+      "error_outputs": 0
+    },
+    {
+      "notebook": "02_modelleme_ve_model_secimi.ipynb",
+      "status": "başarılı",
+      "error": null,
+      "seconds": 1.5,
+      "code_cells": 9,
+      "executed_cells": 9,
+      "error_outputs": 0
+    },
+    {
+      "notebook": "03_berturk_gpu_egitimi.ipynb",
+      "status": "çalıştırılmadı",
+      "reason": "Colab T4 GPU eğitim defteri; yerel CPU'da tam eğitim ~5 saat/koşu ve Colab'a özgü hücreler (Drive bağlama) içerir. Aynı eğitim mantığı sentimenttr.finetune modülünde CPU'da ayrıca doğrulandı."
+    },
+    {
+      "notebook": "04_nihai_degerlendirme_ve_hata_analizi.ipynb",
+      "status": "başarılı",
+      "error": null,
+      "seconds": 1.4,
+      "code_cells": 8,
+      "executed_cells": 8,
+      "error_outputs": 0
+    },
+    {
+      "notebook": "05_ileri_model_optimizasyonu_colab.ipynb",
+      "status": "çalıştırılmadı",
+      "reason": "G35 Colab GPU defteri; GPU yokken ilk kod hücresinde bilinçli olarak durur (uzun CPU eğitimi engeli). Statik doğrulama: tests/test_colab_notebook.py; koşucu duman testi: reports/metrics/g35_duman_testi.json."
+    },
+    {
+      "notebook": "06_sentimenttr_advanced_research_colab.ipynb",
+      "status": "çalıştırılmadı",
+      "reason": "G37 Colab GPU araştırma defteri; Colab paket ZIP'ini çalışma dizininde bekler. Yerel uçtan uca denetim (SMOKE_TEST, küçük model): scripts/run_notebook_06_local.py → reports/metrics/g37_defter_yerel_yurutme.json."
+    },
+    {
+      "notebook": "07_sentimenttr_final_transfer_learning_colab.ipynb",
+      "status": "çalıştırılmadı",
+      "reason": "G57 Colab GPU transfer öğrenme defteri; Colab paket ZIP'ini çalışma dizininde bekler. Yerel uçtan uca denetim (SMOKE_TEST): scripts/run_notebook_07_local.py → reports/metrics/g57_defter_yerel_yurutme.json."
+    }
+  ]
+}

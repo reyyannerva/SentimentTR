@@ -1,0 +1,390 @@
+{
+  "stage": "G24 sağlamlık",
+  "model_id": "G092-T02",
+  "calibration": true,
+  "criteria": "docs/g24_saglamlik.md §1",
+  "R-V1": {
+    "items": 80,
+    "matching_now": 67,
+    "matching_g16": 70,
+    "changed_items": [
+      {
+        "madde": 73,
+        "kategori": "turkce_disi",
+        "beklenen": "Nötr|Olumlu|Olumsuz",
+        "onceki": "Olumlu",
+        "simdi": "DESTEKLENMEYEN",
+        "simdi_uyumlu": false
+      },
+      {
+        "madde": 75,
+        "kategori": "alakasiz",
+        "beklenen": "Nötr|Olumlu|Olumsuz",
+        "onceki": "Olumlu",
+        "simdi": "DESTEKLENMEYEN",
+        "simdi_uyumlu": false
+      },
+      {
+        "madde": 76,
+        "kategori": "alakasiz",
+        "beklenen": "Nötr|Olumlu|Olumsuz",
+        "onceki": "Olumlu",
+        "simdi": "GEÇERSİZ",
+        "simdi_uyumlu": false
+      },
+      {
+        "madde": 79,
+        "kategori": "gecersiz",
+        "beklenen": "GEÇERSİZ|Nötr|Olumlu|Olumsuz",
+        "onceki": "Olumlu",
+        "simdi": "GEÇERSİZ",
+        "simdi_uyumlu": true
+      },
+      {
+        "madde": 80,
+        "kategori": "gecersiz",
+        "beklenen": "GEÇERSİZ|Nötr|Olumlu|Olumsuz",
+        "onceki": "Olumsuz",
+        "simdi": "GEÇERSİZ",
+        "simdi_uyumlu": true
+      }
+    ],
+    "passed": false
+  },
+  "R-MFT": {
+    "items": 32,
+    "pass_rate": 0.9688,
+    "threshold": 0.85,
+    "failed": [
+      "v2-17"
+    ],
+    "passed": true
+  },
+  "R-GATE": {
+    "items": 3,
+    "correct": 3,
+    "passed": true
+  },
+  "R-HARD": {
+    "notr_cekinceli": {
+      "items": 4,
+      "matching": 4
+    },
+    "karisik": {
+      "items": 3,
+      "matching": 3
+    },
+    "satici_vs_urun": {
+      "items": 1,
+      "matching": 1
+    },
+    "ironi": {
+      "items": 2,
+      "matching": 0
+    },
+    "alakasiz": {
+      "items": 1,
+      "matching": 1
+    },
+    "olgusal": {
+      "items": 1,
+      "matching": 1
+    }
+  },
+  "by_category": {
+    "alakasiz": {
+      "items": 1,
+      "matching": 1
+    },
+    "ascii_yazim": {
+      "items": 2,
+      "matching": 2
+    },
+    "cok_kisa": {
+      "items": 3,
+      "matching": 3
+    },
+    "desteklenmeyen": {
+      "items": 1,
+      "matching": 1
+    },
+    "emoji": {
+      "items": 2,
+      "matching": 2
+    },
+    "gecersiz": {
+      "items": 2,
+      "matching": 2
+    },
+    "gunluk_dil": {
+      "items": 3,
+      "matching": 3
+    },
+    "ironi": {
+      "items": 2,
+      "matching": 0
+    },
+    "kargo_vs_urun": {
+      "items": 2,
+      "matching": 2
+    },
+    "karisik": {
+      "items": 3,
+      "matching": 3
+    },
+    "notr_cekinceli": {
+      "items": 4,
+      "matching": 4
+    },
+    "olgusal": {
+      "items": 1,
+      "matching": 1
+    },
+    "olumlu_net": {
+      "items": 6,
+      "matching": 6
+    },
+    "olumsuz_net": {
+      "items": 6,
+      "matching": 6
+    },
+    "olumsuzlama": {
+      "items": 5,
+      "matching": 4
+    },
+    "satici_vs_urun": {
+      "items": 1,
+      "matching": 1
+    },
+    "uzun": {
+      "items": 2,
+      "matching": 2
+    },
+    "yazim_hatasi": {
+      "items": 2,
+      "matching": 2
+    }
+  },
+  "R-DET": {
+    "passed": true
+  },
+  "R-INV": {
+    "turkce_karakter_katlama": {
+      "items": 31,
+      "label_flips": 1,
+      "flip_rate": 0.0323,
+      "flipped": [
+        "v2-12"
+      ],
+      "passed": true
+    },
+    "kucuk_harf": {
+      "items": 31,
+      "label_flips": 0,
+      "flip_rate": 0.0,
+      "flipped": [],
+      "passed": true
+    },
+    "noktalama_silme": {
+      "items": 31,
+      "label_flips": 0,
+      "flip_rate": 0.0,
+      "flipped": [],
+      "passed": true
+    },
+    "harf_uzatma": {
+      "items": 31,
+      "label_flips": 0,
+      "flip_rate": 0.0,
+      "flipped": [],
+      "passed": true
+    }
+  },
+  "R-DIR": {
+    "positive_items": 15,
+    "negative_items": 15,
+    "violations": [],
+    "violation_rate": 0.0,
+    "positive_label_changed_after_negative_clause": 9,
+    "passed": true
+  },
+  "R-EXP": {
+    "items": 28,
+    "share_top_better": 0.9643,
+    "threshold": 0.7,
+    "mean_drop_top2": 0.3184,
+    "mean_drop_random2": 0.063,
+    "passed": true,
+    "rows": [
+      {
+        "kimlik": "v2-01",
+        "drop_top2": 0.0016,
+        "drop_random2_mean": 0.0009,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-02",
+        "drop_top2": 0.0104,
+        "drop_random2_mean": 0.0075,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-03",
+        "drop_top2": 0.0285,
+        "drop_random2_mean": 0.0091,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-04",
+        "drop_top2": 0.0483,
+        "drop_random2_mean": 0.0056,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-05",
+        "drop_top2": 0.0108,
+        "drop_random2_mean": 0.0007,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-06",
+        "drop_top2": 0.8846,
+        "drop_random2_mean": 0.2049,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-07",
+        "drop_top2": 0.8438,
+        "drop_random2_mean": 0.0208,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-08",
+        "drop_top2": 0.2046,
+        "drop_random2_mean": 0.0419,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-09",
+        "drop_top2": 0.0435,
+        "drop_random2_mean": 0.004,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-10",
+        "drop_top2": 0.012,
+        "drop_random2_mean": 0.0048,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-11",
+        "drop_top2": 0.1252,
+        "drop_random2_mean": 0.0441,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-12",
+        "drop_top2": 0.6301,
+        "drop_random2_mean": 0.1248,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-13",
+        "drop_top2": 0.932,
+        "drop_random2_mean": 0.1169,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-14",
+        "drop_top2": 0.9629,
+        "drop_random2_mean": 0.4188,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-15",
+        "drop_top2": 0.2425,
+        "drop_random2_mean": -0.0574,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-16",
+        "drop_top2": 0.0874,
+        "drop_random2_mean": 0.0104,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-25",
+        "drop_top2": 0.1943,
+        "drop_random2_mean": 0.0039,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-26",
+        "drop_top2": 0.8213,
+        "drop_random2_mean": 0.053,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-28",
+        "drop_top2": 0.6674,
+        "drop_random2_mean": 0.1372,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-29",
+        "drop_top2": 0.9348,
+        "drop_random2_mean": 0.1881,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-30",
+        "drop_top2": 0.0158,
+        "drop_random2_mean": 0.0046,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-31",
+        "drop_top2": 0.0502,
+        "drop_random2_mean": 0.0253,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-32",
+        "drop_top2": 0.2964,
+        "drop_random2_mean": 0.0128,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-33",
+        "drop_top2": 0.0363,
+        "drop_random2_mean": 0.0118,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-34",
+        "drop_top2": 0.8114,
+        "drop_random2_mean": 0.2352,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-36",
+        "drop_top2": 0.0072,
+        "drop_random2_mean": 0.1341,
+        "top_better": false
+      },
+      {
+        "kimlik": "v2-44",
+        "drop_top2": 0.0027,
+        "drop_random2_mean": 0.0003,
+        "top_better": true
+      },
+      {
+        "kimlik": "v2-45",
+        "drop_top2": 0.0089,
+        "drop_random2_mean": 0.0009,
+        "top_better": true
+      }
+    ]
+  },
+  "seconds": 49.2
+}

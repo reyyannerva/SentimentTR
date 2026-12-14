@@ -1,0 +1,30 @@
+# SentimentTR — doğrudan bağımlılıklar (insan tarafından düzenlenir).
+# Tam kilitli sürüm listesi: requirements.txt (pip freeze çıktısı).
+
+# Veri işleme ve seyrek sayısal hesaplama
+numpy==2.2.6
+scipy==1.14.0
+pandas==2.3.3
+
+# Klasik makine öğrenmesi ve model serileştirme
+scikit-learn==1.8.0
+joblib==1.5.3
+
+# Görselleştirme
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# Notebook çalıştırma
+ipykernel==7.4.0
+nbconvert==7.18.0
+nbclient==0.11.0
+nbformat==5.11.1
+
+# Test
+pytest==9.0.3
+
+# Demo uygulaması
+streamlit==1.52.2
+
+# Veri edinme (gerekirse; Kaggle kimliği şu an zorunlu değil)
+kagglehub==1.0.3

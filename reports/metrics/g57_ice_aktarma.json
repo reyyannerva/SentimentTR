@@ -1,0 +1,687 @@
+{
+ "sources": {
+  "g57_ara_K1b_20261213_2111.zip": {
+   "sha256_verified": true,
+   "kind": "ara_paket",
+   "files": 10
+  },
+  "g57_ara_K2-S43_20261213_2237.zip": {
+   "sha256_verified": true,
+   "kind": "ara_paket",
+   "files": 9
+  },
+  "g57_ara_K2_20261213_2134.zip": {
+   "sha256_verified": true,
+   "kind": "ara_paket",
+   "files": 10
+  },
+  "g57_ara_K3_20261213_2222.zip": {
+   "sha256_verified": true,
+   "kind": "ara_paket",
+   "files": 9
+  }
+ },
+ "t02_local": {
+  "dev_raw": {
+   "macro_f1": 0.6939,
+   "accuracy": 0.925,
+   "balanced_accuracy": 0.7021,
+   "min_class_f1": 0.3792,
+   "f1_Olumsuz": 0.7348,
+   "f1_Nötr": 0.3792,
+   "f1_Olumlu": 0.9678,
+   "precision_Nötr": 0.366,
+   "recall_Nötr": 0.3934,
+   "nll": 0.2269,
+   "ece": 0.0228
+  },
+  "dev_crossfit": {
+   "macro_f1": 0.6807,
+   "accuracy": 0.9168,
+   "balanced_accuracy": 0.693,
+   "min_class_f1": 0.375,
+   "f1_Olumsuz": 0.702,
+   "f1_Nötr": 0.375,
+   "f1_Olumlu": 0.9651,
+   "precision_Nötr": 0.3221,
+   "recall_Nötr": 0.4488,
+   "nll": 0.2269,
+   "ece": 0.0228
+  },
+  "crossfit_offsets": [
+   [
+    1.0,
+    0.8,
+    0.0
+   ],
+   [
+    -1.7,
+    0.2,
+    0.0
+   ]
+  ],
+  "offsets": [
+   -1.3,
+   0.1,
+   0.0
+  ],
+  "val_raw": {
+   "macro_f1": 0.6922,
+   "accuracy": 0.9216,
+   "balanced_accuracy": 0.7065,
+   "min_class_f1": 0.3905,
+   "f1_Olumsuz": 0.7194,
+   "f1_Nötr": 0.3905,
+   "f1_Olumlu": 0.9667,
+   "precision_Nötr": 0.3532,
+   "recall_Nötr": 0.4367,
+   "nll": 0.2369,
+   "ece": 0.0258
+  },
+  "val_offset": {
+   "macro_f1": 0.6938,
+   "accuracy": 0.9201,
+   "balanced_accuracy": 0.7037,
+   "min_class_f1": 0.4051,
+   "f1_Olumsuz": 0.7099,
+   "f1_Nötr": 0.4051,
+   "f1_Olumlu": 0.9663,
+   "precision_Nötr": 0.3448,
+   "recall_Nötr": 0.491,
+   "nll": 0.2369,
+   "ece": 0.0258
+  }
+ },
+ "runs": {
+  "K1b": {
+   "source": "g57_ara_K1b_20261213_2111.zip",
+   "eval": {
+    "dev_raw": {
+     "macro_f1": 0.674,
+     "accuracy": 0.9108,
+     "balanced_accuracy": 0.7072,
+     "min_class_f1": 0.3581,
+     "f1_Olumsuz": 0.7044,
+     "f1_Nötr": 0.3581,
+     "f1_Olumlu": 0.9593,
+     "precision_Nötr": 0.3196,
+     "recall_Nötr": 0.4072,
+     "nll": 0.2532,
+     "ece": 0.0324
+    },
+    "dev_crossfit": {
+     "macro_f1": 0.6611,
+     "accuracy": 0.9062,
+     "balanced_accuracy": 0.688,
+     "min_class_f1": 0.3509,
+     "f1_Olumsuz": 0.6745,
+     "f1_Nötr": 0.3509,
+     "f1_Olumlu": 0.958,
+     "precision_Nötr": 0.2994,
+     "recall_Nötr": 0.4238,
+     "nll": 0.2532,
+     "ece": 0.0324
+    },
+    "crossfit_offsets": [
+     [
+      0.5,
+      0.4,
+      0.0
+     ],
+     [
+      -1.0,
+      -0.4,
+      0.0
+     ]
+    ],
+    "offsets": [
+     -0.7,
+     -0.4,
+     0.0
+    ],
+    "val_raw": {
+     "macro_f1": 0.648,
+     "accuracy": 0.9008,
+     "balanced_accuracy": 0.6852,
+     "min_class_f1": 0.3234,
+     "f1_Olumsuz": 0.6649,
+     "f1_Nötr": 0.3234,
+     "f1_Olumlu": 0.9556,
+     "precision_Nötr": 0.2755,
+     "recall_Nötr": 0.3915,
+     "nll": 0.2617,
+     "ece": 0.0339
+    },
+    "val_offset": {
+     "macro_f1": 0.6481,
+     "accuracy": 0.9115,
+     "balanced_accuracy": 0.6548,
+     "min_class_f1": 0.315,
+     "f1_Olumsuz": 0.6678,
+     "f1_Nötr": 0.315,
+     "f1_Olumlu": 0.9614,
+     "precision_Nötr": 0.2956,
+     "recall_Nötr": 0.3372,
+     "nll": 0.2617,
+     "ece": 0.0339
+    }
+   },
+   "val_confusion_offset": [
+    [
+     594,
+     177,
+     116
+    ],
+    [
+     137,
+     261,
+     376
+    ],
+    [
+     161,
+     445,
+     13682
+    ]
+   ],
+   "colab_reported_val_macro_f1": 0.648,
+   "recompute_mismatch": false,
+   "train_min": 44.18,
+   "params": {
+    "model_id": "Qwen/Qwen3-0.6B-Base",
+    "kind": "decoder",
+    "peft": "lora",
+    "lora_target_counts": {
+     "q_proj": 28,
+     "k_proj": 28,
+     "v_proj": 28,
+     "o_proj": 28,
+     "gate_proj": 28,
+     "up_proj": 28,
+     "down_proj": 28
+    },
+    "lora_scaling": 2.0,
+    "params_total": 606145539,
+    "params_trainable": 10095619,
+    "trainable_share": 0.016655,
+    "hidden": 1024
+   },
+   "updates_skipped": 6,
+   "vs_t02_val_offset": {
+    "diff": -0.045696214607354846,
+    "ci95": [
+     -0.060538684531856415,
+     -0.031808618705184886
+    ],
+    "class_diff": {
+     "Olumsuz": -0.04208191060045363,
+     "Nötr": -0.09009011327533384,
+     "Olumlu": -0.00491661994627679
+    },
+    "class_ci95": {
+     "Olumsuz": [
+      -0.06467805733216919,
+      -0.0206300660792551
+     ],
+     "Nötr": [
+      -0.12020062607315303,
+      -0.05904211843555193
+     ],
+     "Olumlu": [
+      -0.00664632614928351,
+      -0.003161422904307063
+     ]
+    },
+    "p_one_sided": 1.0,
+    "reps": 2000,
+    "unit": "metin grubu",
+    "p_holm": 1.0
+   },
+   "promotion": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": false,
+     "neutral_precision": false,
+     "dev_consistent": false
+    },
+    "eligible": false
+   }
+  },
+  "K2-S43": {
+   "source": "g57_ara_K2-S43_20261213_2237.zip",
+   "eval": {
+    "dev_raw": {
+     "macro_f1": 0.703,
+     "accuracy": 0.9164,
+     "balanced_accuracy": 0.7424,
+     "min_class_f1": 0.3918,
+     "f1_Olumsuz": 0.7551,
+     "f1_Nötr": 0.3918,
+     "f1_Olumlu": 0.9621,
+     "precision_Nötr": 0.334,
+     "recall_Nötr": 0.4737,
+     "nll": 0.2387,
+     "ece": 0.0283
+    },
+    "dev_crossfit": {
+     "macro_f1": 0.7057,
+     "accuracy": 0.9231,
+     "balanced_accuracy": 0.7261,
+     "min_class_f1": 0.399,
+     "f1_Olumsuz": 0.7523,
+     "f1_Nötr": 0.399,
+     "f1_Olumlu": 0.9658,
+     "precision_Nötr": 0.3647,
+     "recall_Nötr": 0.4404,
+     "nll": 0.2387,
+     "ece": 0.0283
+    },
+    "crossfit_offsets": [
+     [
+      -0.9,
+      -0.6,
+      0.0
+     ],
+     [
+      -0.4,
+      -0.2,
+      0.0
+     ]
+    ],
+    "offsets": [
+     -0.5,
+     -0.2,
+     0.0
+    ],
+    "val_raw": {
+     "macro_f1": 0.6766,
+     "accuracy": 0.9057,
+     "balanced_accuracy": 0.7237,
+     "min_class_f1": 0.3574,
+     "f1_Olumsuz": 0.7148,
+     "f1_Nötr": 0.3574,
+     "f1_Olumlu": 0.9576,
+     "precision_Nötr": 0.2933,
+     "recall_Nötr": 0.4574,
+     "nll": 0.2525,
+     "ece": 0.0281
+    },
+    "val_offset": {
+     "macro_f1": 0.6838,
+     "accuracy": 0.9093,
+     "balanced_accuracy": 0.7204,
+     "min_class_f1": 0.3694,
+     "f1_Olumsuz": 0.7223,
+     "f1_Nötr": 0.3694,
+     "f1_Olumlu": 0.9595,
+     "precision_Nötr": 0.3037,
+     "recall_Nötr": 0.4716,
+     "nll": 0.2525,
+     "ece": 0.0281
+    }
+   },
+   "val_confusion_offset": [
+    [
+     662,
+     162,
+     63
+    ],
+    [
+     147,
+     365,
+     262
+    ],
+    [
+     137,
+     675,
+     13476
+    ]
+   ],
+   "colab_reported_val_macro_f1": 0.6766,
+   "recompute_mismatch": false,
+   "train_min": 12.96,
+   "params": {
+    "model_id": "dbmdz/bert-base-turkish-cased",
+    "kind": "encoder",
+    "peft": "none",
+    "params_total": 110075907,
+    "params_trainable": 110075907,
+    "trainable_share": 1.0,
+    "hidden": 768
+   },
+   "updates_skipped": 4,
+   "vs_t02_val_offset": {
+    "diff": -0.010020358399098539,
+    "ci95": [
+     -0.02095588233330987,
+     0.001347422146165234
+    ],
+    "class_diff": {
+     "Olumsuz": 0.012440343484069416,
+     "Nötr": -0.03568407240834576,
+     "Olumlu": -0.006817346273018998
+    },
+    "class_ci95": {
+     "Olumsuz": [
+      -0.005747345129184914,
+      0.03098268400096897
+     ],
+     "Nötr": [
+      -0.056304707653899055,
+      -0.014542516418134338
+     ],
+     "Olumlu": [
+      -0.00856786743340437,
+      -0.0050469501731797
+     ]
+    },
+    "p_one_sided": 0.9630184907546226,
+    "reps": 2000,
+    "unit": "metin grubu",
+    "p_holm": 1.0
+   },
+   "promotion": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": false,
+     "neutral_precision": false,
+     "dev_consistent": true
+    },
+    "eligible": false
+   }
+  },
+  "K2": {
+   "source": "g57_ara_K2_20261213_2134.zip",
+   "eval": {
+    "dev_raw": {
+     "macro_f1": 0.701,
+     "accuracy": 0.9255,
+     "balanced_accuracy": 0.7118,
+     "min_class_f1": 0.3842,
+     "f1_Olumsuz": 0.7512,
+     "f1_Nötr": 0.3842,
+     "f1_Olumlu": 0.9676,
+     "precision_Nötr": 0.3659,
+     "recall_Nötr": 0.4044,
+     "nll": 0.2498,
+     "ece": 0.0356
+    },
+    "dev_crossfit": {
+     "macro_f1": 0.7042,
+     "accuracy": 0.9266,
+     "balanced_accuracy": 0.7103,
+     "min_class_f1": 0.3906,
+     "f1_Olumsuz": 0.7539,
+     "f1_Nötr": 0.3906,
+     "f1_Olumlu": 0.9681,
+     "precision_Nötr": 0.3706,
+     "recall_Nötr": 0.4127,
+     "nll": 0.2498,
+     "ece": 0.0356
+    },
+    "crossfit_offsets": [
+     [
+      -0.8,
+      -0.1,
+      0.0
+     ],
+     [
+      -0.6,
+      -0.2,
+      0.0
+     ]
+    ],
+    "offsets": [
+     -0.8,
+     -0.1,
+     0.0
+    ],
+    "val_raw": {
+     "macro_f1": 0.6912,
+     "accuracy": 0.9202,
+     "balanced_accuracy": 0.7095,
+     "min_class_f1": 0.3811,
+     "f1_Olumsuz": 0.727,
+     "f1_Nötr": 0.3811,
+     "f1_Olumlu": 0.9656,
+     "precision_Nötr": 0.3437,
+     "recall_Nötr": 0.4276,
+     "nll": 0.2647,
+     "ece": 0.0387
+    },
+    "val_offset": {
+     "macro_f1": 0.6892,
+     "accuracy": 0.9196,
+     "balanced_accuracy": 0.7023,
+     "min_class_f1": 0.3881,
+     "f1_Olumsuz": 0.714,
+     "f1_Nötr": 0.3881,
+     "f1_Olumlu": 0.9656,
+     "precision_Nötr": 0.3436,
+     "recall_Nötr": 0.4457,
+     "nll": 0.2647,
+     "ece": 0.0387
+    }
+   },
+   "val_confusion_offset": [
+    [
+     623,
+     175,
+     89
+    ],
+    [
+     130,
+     345,
+     299
+    ],
+    [
+     105,
+     484,
+     13699
+    ]
+   ],
+   "colab_reported_val_macro_f1": 0.6912,
+   "recompute_mismatch": false,
+   "train_min": 14.09,
+   "params": {
+    "model_id": "dbmdz/bert-base-turkish-cased",
+    "kind": "encoder",
+    "peft": "none",
+    "params_total": 110075907,
+    "params_trainable": 110075907,
+    "trainable_share": 1.0,
+    "hidden": 768
+   },
+   "updates_skipped": 5,
+   "vs_t02_val_offset": {
+    "diff": -0.004548018437594337,
+    "ci95": [
+     -0.015156648352942299,
+     0.006059697785891153
+    ],
+    "class_diff": {
+     "Olumsuz": 0.004167310252187195,
+     "Nötr": -0.017040780350217388,
+     "Olumlu": -0.0007705852147528169
+    },
+    "class_ci95": {
+     "Olumsuz": [
+      -0.012380524475180885,
+      0.021900809234915403
+     ],
+     "Nötr": [
+      -0.0375242604419439,
+      0.003566901625236055
+     ],
+     "Olumlu": [
+      -0.0019560448640220966,
+      0.00048747833192314236
+     ]
+    },
+    "p_one_sided": 0.8075962018990505,
+    "reps": 2000,
+    "unit": "metin grubu",
+    "p_holm": 1.0
+   },
+   "promotion": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": false,
+     "neutral_precision": true,
+     "dev_consistent": true
+    },
+    "eligible": false
+   }
+  },
+  "K3": {
+   "source": "g57_ara_K3_20261213_2222.zip",
+   "eval": {
+    "dev_raw": {
+     "macro_f1": 0.6997,
+     "accuracy": 0.9231,
+     "balanced_accuracy": 0.7087,
+     "min_class_f1": 0.3892,
+     "f1_Olumsuz": 0.7429,
+     "f1_Nötr": 0.3892,
+     "f1_Olumlu": 0.967,
+     "precision_Nötr": 0.3487,
+     "recall_Nötr": 0.4404,
+     "nll": 0.2135,
+     "ece": 0.0191
+    },
+    "dev_crossfit": {
+     "macro_f1": 0.6927,
+     "accuracy": 0.9141,
+     "balanced_accuracy": 0.7227,
+     "min_class_f1": 0.3835,
+     "f1_Olumsuz": 0.7327,
+     "f1_Nötr": 0.3835,
+     "f1_Olumlu": 0.9619,
+     "precision_Nötr": 0.3209,
+     "recall_Nötr": 0.4765,
+     "nll": 0.2135,
+     "ece": 0.0191
+    },
+    "crossfit_offsets": [
+     [
+      1.4,
+      0.8,
+      0.0
+     ],
+     [
+      0.3,
+      0.3,
+      0.0
+     ]
+    ],
+    "offsets": [
+     0.5,
+     0.5,
+     0.0
+    ],
+    "val_raw": {
+     "macro_f1": 0.6877,
+     "accuracy": 0.9174,
+     "balanced_accuracy": 0.7054,
+     "min_class_f1": 0.3965,
+     "f1_Olumsuz": 0.7019,
+     "f1_Nötr": 0.3965,
+     "f1_Olumlu": 0.9645,
+     "precision_Nötr": 0.3421,
+     "recall_Nötr": 0.4716,
+     "nll": 0.2302,
+     "ece": 0.0182
+    },
+    "val_offset": {
+     "macro_f1": 0.6815,
+     "accuracy": 0.9079,
+     "balanced_accuracy": 0.714,
+     "min_class_f1": 0.3833,
+     "f1_Olumsuz": 0.7022,
+     "f1_Nötr": 0.3833,
+     "f1_Olumlu": 0.959,
+     "precision_Nötr": 0.3073,
+     "recall_Nötr": 0.509,
+     "nll": 0.2302,
+     "ece": 0.0182
+    }
+   },
+   "val_confusion_offset": [
+    [
+     612,
+     202,
+     73
+    ],
+    [
+     116,
+     394,
+     264
+    ],
+    [
+     128,
+     686,
+     13474
+    ]
+   ],
+   "colab_reported_val_macro_f1": 0.6877,
+   "recompute_mismatch": false,
+   "train_min": 46.56,
+   "params": {
+    "model_id": "FacebookAI/xlm-roberta-large",
+    "kind": "encoder",
+    "peft": "none",
+    "params_total": 558843907,
+    "params_trainable": 558843907,
+    "trainable_share": 1.0,
+    "hidden": 1024
+   },
+   "updates_skipped": 8,
+   "vs_t02_val_offset": {
+    "diff": -0.01226175004137553,
+    "ci95": [
+     -0.023733269624197945,
+     -0.00037218450918197654
+    ],
+    "class_diff": {
+     "Olumsuz": -0.007635282846363389,
+     "Nötr": -0.021848788298640176,
+     "Olumlu": -0.0073011789791224135
+    },
+    "class_ci95": {
+     "Olumsuz": [
+      -0.026622782939502106,
+      0.011566460676602225
+     ],
+     "Nötr": [
+      -0.04369283664223829,
+      9.999143919567587e-05
+     ],
+     "Olumlu": [
+      -0.009203982430231263,
+      -0.005536773526391769
+     ]
+    },
+    "p_one_sided": 0.9785107446276862,
+    "reps": 2000,
+    "unit": "metin grubu",
+    "p_holm": 1.0
+   },
+   "promotion": {
+    "checks": {
+     "bootstrap_holm": false,
+     "no_class_drop": false,
+     "neutral_precision": false,
+     "dev_consistent": true
+    },
+    "eligible": false
+   }
+  }
+ },
+ "promotion_rule": {
+  "alpha": 0.05,
+  "max_class_f1_drop": 0.01,
+  "max_neutral_precision_drop": 0.03,
+  "aciklama": "Aday yalnız şu durumda T02'nin yerine önerilebilir: validation'da T02'ye karşı grup bootstrap %95 GA alt sınırı > 0 ve Holm düzeltilmiş p < 0,05; hiçbir sınıf F1'i 0,01'den fazla düşmez; Nötr kesinliği 0,03'ten fazla düşmez; dev çapraz uydurmalı skor da T02'den yüksektir. Öneri otomatik dağıtım DEĞİLDİR; test yalnız tüm tahmin prosedürü kilitlendikten sonra ve sahibinin açık onayıyla ölçülebilir."
+ },
+ "deployment_changed": false,
+ "test_partition_accessed": false
+}

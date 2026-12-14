@@ -1,0 +1,102 @@
+{
+ "not": "T02 dosyaları model kaydıyla karşılaştırıldı; diğerleri G80 anındaki tam özetlerdir (bkz. g70_butunluk 16 karakterlik önekler).",
+ "t02_tümü_eşleşiyor": true,
+ "dosyalar": [
+  {
+   "dosya": "artifacts/models/g092/T02/model/model.safetensors",
+   "sha256": "f35375362b6203eafacd020361fd34c75a367aa1210043f34eccf5b3e113b233",
+   "kayıttaki": "f35375362b6203eafacd020361fd34c75a367aa1210043f34eccf5b3e113b233",
+   "eşleşiyor": true
+  },
+  {
+   "dosya": "artifacts/models/g092/T02/model/config.json",
+   "sha256": "0607264bc48be204e09dcd83a71b3f34ff41bb9b105bccacfd4beb35b25edc17",
+   "kayıttaki": "0607264bc48be204e09dcd83a71b3f34ff41bb9b105bccacfd4beb35b25edc17",
+   "eşleşiyor": true
+  },
+  {
+   "dosya": "artifacts/models/g092/T02/tokenizer/tokenizer.json",
+   "sha256": "e82f3a65aa9fd24f6fa15d48fa477c77e5f523c7966c5aba7f1cc1b5f50f2588",
+   "kayıttaki": "e82f3a65aa9fd24f6fa15d48fa477c77e5f523c7966c5aba7f1cc1b5f50f2588",
+   "eşleşiyor": true
+  },
+  {
+   "dosya": "artifacts/models/g092/T02/tokenizer/vocab.txt",
+   "sha256": "ca72d2012b1e46ed42f5df2dc9675f9da0b37a481601785cb4dff91f67fcca65",
+   "kayıttaki": "ca72d2012b1e46ed42f5df2dc9675f9da0b37a481601785cb4dff91f67fcca65",
+   "eşleşiyor": true
+  },
+  {
+   "dosya": "artifacts/models/g092/T02/tokenizer/tokenizer_config.json",
+   "sha256": "a863b0d6fdec6d084c23c89f7d814cabbb263676e2717c3b300dd2084c79652c",
+   "kayıttaki": "a863b0d6fdec6d084c23c89f7d814cabbb263676e2717c3b300dd2084c79652c",
+   "eşleşiyor": true
+  },
+  {
+   "dosya": "artifacts/models/g092/T02/tokenizer/special_tokens_map.json",
+   "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+   "kayıttaki": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+   "eşleşiyor": true
+  },
+  {
+   "dosya": "artifacts/models/g092/T02/training_config.json",
+   "sha256": "efb28581ed6dfe043cb38487caf67ee7607dc8d13443bba9cb16f188b271f05b",
+   "kayıttaki": "efb28581ed6dfe043cb38487caf67ee7607dc8d13443bba9cb16f188b271f05b",
+   "eşleşiyor": true
+  },
+  {
+   "dosya": "artifacts/models/g092/T02/label_map.json",
+   "sha256": "7ad2291e2dc51d2623bd92f51b95fb2d2f77e6e00dee208f301929ae678efa4f",
+   "kayıttaki": "7ad2291e2dc51d2623bd92f51b95fb2d2f77e6e00dee208f301929ae678efa4f",
+   "eşleşiyor": true
+  },
+  {
+   "dosya": "artifacts/models/g092/T02/reliability_calibrator.joblib",
+   "sha256": "665ec4446608927a1321a34893363c4002a3d98176ad71fa3c323d14121d051c",
+   "kayıttaki": "665ec4446608927a1321a34893363c4002a3d98176ad71fa3c323d14121d051c",
+   "eşleşiyor": true
+  },
+  {
+   "dosya": "data/raw/trendyol.csv",
+   "sha256": "ff7bc62104b7351484a97e139df5d362b5a5284bdb31a46436056b19087f6b18",
+   "kayıttaki": null,
+   "eşleşiyor": null
+  },
+  {
+   "dosya": "data/processed/reviews_cleaned.csv",
+   "sha256": "200d96bc818db0eb527535386ef7899192afdbfece1cca838a0fbd251485a19e",
+   "kayıttaki": null,
+   "eşleşiyor": null
+  },
+  {
+   "dosya": "data/database/reviews.db",
+   "sha256": "72c54909c9c715a61363bcfe5baf315d41bbbefb9a98a2ce04e391e796e86b65",
+   "kayıttaki": null,
+   "eşleşiyor": null
+  },
+  {
+   "dosya": "reports/metrics/final_test_evaluation.json",
+   "sha256": "b2a649875b844e927287efce7d3a32c4ea0109aeb2b8dba5b440d07ad9eef03e",
+   "kayıttaki": null,
+   "eşleşiyor": null
+  },
+  {
+   "dosya": "reports/metrics/final_model_registry.json",
+   "sha256": "af105400952c5f0bd7f709315f3ae41002158c31ebfdd419736df7e2b5a0bf2c",
+   "kayıttaki": null,
+   "eşleşiyor": null
+  },
+  {
+   "dosya": "data/export/sentimenttr_g37_colab_paketi.zip",
+   "sha256": "b7ac7aa2cd2dd7e10201e665a5c355e540370be6e9e9eabf95932d65ecd17b6b",
+   "kayıttaki": null,
+   "eşleşiyor": null
+  },
+  {
+   "dosya": "data/export/sentimenttr_g57_colab_paketi.zip",
+   "sha256": "1f8c504d70e6d5f8385a6f762e98f3bcb85907db273b4ed60af72749e4a914ab",
+   "kayıttaki": null,
+   "eşleşiyor": null
+  }
+ ]
+}

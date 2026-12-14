@@ -1,0 +1,49 @@
+kimlik	kategori	beklenen	metin
+v2-01	olumlu_net	Olumlu	Bu fiyata bu kalite gerçekten şaşırtıcı, çok memnun kaldım.
+v2-02	olumlu_net	Olumlu	Annem çok sevdi, rengi de fotoğraftaki gibi.
+v2-03	olumlu_net	Olumlu	Kalıbı tam oturdu, kumaşı esnek ve rahat.
+v2-04	olumlu_net	Olumlu	İkinci kez alıyorum, yine çok beğendim.
+v2-05	olumlu_net	Olumlu	Paketleme özenliydi, ürün sorunsuz elime ulaştı, teşekkürler.
+v2-06	olumlu_net	Olumlu	Şarjı uzun gidiyor, sesi de gayet net.
+v2-07	olumsuz_net	Olumsuz	İki gün kullandım, fermuarı bozuldu. Hiç memnun değilim.
+v2-08	olumsuz_net	Olumsuz	Kesinlikle almayın, kumaşı naylon gibi ve terletiyor.
+v2-09	olumsuz_net	Olumsuz	Ürün kırık geldi, iade sürecinde de kimse ilgilenmedi.
+v2-10	olumsuz_net	Olumsuz	Görseldeki ürünle alakası yok, para çöpe gitti.
+v2-11	olumsuz_net	Olumsuz	Bir yıkamada tüylendi ve rengi soldu, çok kötü.
+v2-12	olumsuz_net	Olumsuz	Kokusu çok ağır, cildimde kızarıklık yaptı.
+v2-13	olumsuzlama	Olumsuz	Hiç beğenmedim, beklediğim gibi değil.
+v2-14	olumsuzlama	Olumsuz	Kaliteli değil, tavsiye etmiyorum.
+v2-15	olumsuzlama	Olumlu|Nötr	Kötü değil, idare eder hatta güzel sayılır.
+v2-16	olumsuzlama	Olumlu	Hiç pişman olmadım, iyi ki almışım.
+v2-17	olumsuzlama	Olumsuz	Ne rengi ne kalıbı istediğim gibi çıktı.
+v2-18	notr_cekinceli	Nötr|Olumsuz	Fena değil ama fiyatına göre biraz pahalı.
+v2-19	notr_cekinceli	Nötr	Ortalama bir ürün, ne iyi ne kötü.
+v2-20	notr_cekinceli	Nötr|Olumlu	Beklentimi kısmen karşıladı, kullanılabilir.
+v2-21	notr_cekinceli	Nötr|Olumsuz	Kumaşı ince, bir beden büyük alın, idare eder.
+v2-22	karisik	Nötr|Olumsuz|Olumlu	Ürün güzel ama kargo çok geç geldi.
+v2-23	karisik	Nötr|Olumsuz	Rengi çok hoş fakat ilk yıkamada çekti.
+v2-24	karisik	Nötr|Olumlu	Kalitesi orta ama fiyatına göre iyi.
+v2-25	kargo_vs_urun	Olumlu	Kargo biraz gecikti ama ürün mükemmel, çok sevdim.
+v2-26	kargo_vs_urun	Olumsuz	Kargo çok hızlıydı ama ürün tamamen defolu.
+v2-27	satici_vs_urun	Olumlu|Nötr	Satıcı ilgisizdi ama ürünün kendisi güzel.
+v2-28	gunluk_dil	Olumlu	efsane bişey ya bayıldımm
+v2-29	gunluk_dil	Olumsuz	rezalet ötesi, bi daha asla
+v2-30	gunluk_dil	Olumlu	tam aradığım şey, iyi ki almışım valla
+v2-31	ascii_yazim	Olumlu	cok begendim kumasi cok kaliteli
+v2-32	ascii_yazim	Olumsuz	hic begenmedim iade ettim berbat
+v2-33	yazim_hatasi	Olumlu	ürün çok güzl kalitesi süpr
+v2-34	yazim_hatasi	Olumsuz	berbt bir ürn kesinlikle almayn
+v2-35	emoji	Olumlu	Çok güzel 😍👍
+v2-36	emoji	Olumsuz	Berbat 😡 asla almayın
+v2-37	ironi	Olumsuz|Nötr	Harika, üç gün sonra parçalandı, tam bir başarı.
+v2-38	ironi	Olumsuz|Nötr	Süper kalite, ilk gün yırtıldı.
+v2-39	cok_kisa	Olumlu	Mükemmel
+v2-40	cok_kisa	Olumsuz	Rezalet
+v2-41	cok_kisa	Nötr|Olumlu|Olumsuz	Normal
+v2-42	alakasiz	Nötr|Olumlu|Olumsuz	Bugün hava çok yağmurlu.
+v2-43	olgusal	Nötr|Olumlu	Ürün 2 günde geldi, 38 beden aldım.
+v2-44	uzun	Olumlu	Uzun süredir böyle bir mont arıyordum. Kapüşonu çıkarılabiliyor, içi polar ve gerçekten sıcak tutuyor. Kollar biraz uzun ama katlayınca sorun olmuyor. Fiyatına göre çok başarılı, herkese tavsiye ederim.
+v2-45	uzun	Olumsuz	Siparişi verdikten sonra bir hafta bekledim. Gelen ürün yanlış renkti ve dikişleri sökülmüştü. Satıcıya yazdım, cevap vermedi. Müşteri hizmetleri de yardımcı olmadı. Çok kötü bir deneyimdi, bir daha buradan almayacağım.
+v2-46	gecersiz	GEÇERSİZ	12345
+v2-47	gecersiz	GEÇERSİZ	?!?!
+v2-48	desteklenmeyen	DESTEKLENMEYEN	qwxz plmk vbnt
