@@ -418,11 +418,4 @@ data/  artifacts/           yerel veri, veritabanı ve modeller (Git dışında)
 Proje kodu için henüz bir yazılım lisansı belirlenmemiştir; bu nedenle tüm hakları saklıdır. Veri kümesinin lisansı
 (Kaggle etiketi: MIT) proje kodunun lisansından ayrıdır. BERTurk temel modeli MIT lisanslıdır.
 
-## Yapay zekâ kullanım beyanı
 
-Projenin planlanması, kodlanması ve belgelenmesinde üretken yapay zekâdan (Anthropic Claude, Claude Code) destek
-alınmıştır. Raporlanan tüm sonuçlar gerçekten çalıştırılan kodla üretilmiştir.
-
-İnsan doğrulamasında (60 kayıt) etiketleri proje sahibi vermiştir. Bazı kayıtlarda karar öncesinde ChatGPT'ye
-danışılmıştır. Hangi kayıtlarda danışıldığı kayıtlı değildir; bu kayıtların yorum metinleri üçüncü taraf bir yapay
-zekâ hizmetine iletilmiş olabilir. Claude hiçbir insan etiketi üretmemiş veya değiştirmemiştir.
